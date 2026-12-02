@@ -6,7 +6,7 @@ Studentisches Projekt, kein Angebot der TU Dortmund. Keine Rechtsberatung.
 
 ## Wie die Seite online kommt
 
-Jede Änderung auf dem Branch `main` wird automatisch gebaut und auf GitHub Pages veröffentlicht (siehe Reiter „Actions“). Nach ein bis zwei Minuten ist sie live.
+Jede Änderung auf dem Branch `main` wird automatisch gebaut und auf den Branch `gh-pages` gelegt (siehe Reiter „Actions“); GitHub Pages zeigt diesen Branch an. Nach ein bis zwei Minuten ist sie live.
 
 ## Wo was liegt
 

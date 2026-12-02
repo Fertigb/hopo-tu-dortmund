@@ -1,6 +1,6 @@
 # HoPo-Website: Regeln für Änderungen
 
-Statische Seite mit Eleventy 3 (`src/` → `_site/`), veröffentlicht per GitHub Actions auf GitHub Pages. Sprache der Inhalte: Deutsch, du-Form, einfache Sätze.
+Statische Seite mit Eleventy 3 (`src/` → `_site/`), per GitHub Actions gebaut und auf den Branch `gh-pages` gelegt, den GitHub Pages anzeigt. `gh-pages` nie von Hand ändern. Sprache der Inhalte: Deutsch, du-Form, einfache Sätze.
 
 ## Seitentypen und Gliederung (aus dem Inhaltskonzept)
 
