@@ -1,0 +1,20 @@
+---
+layout: layouts/base.njk
+---
+{#- Layout für alle Inhaltsseiten (Gremium, Ordnung, FAQ, Playbook).
+    Frontmatter: title, kicker, farbe (a|s|b|w), lead, summary, aside (Liste aus {titel, punkte}), stand -#}
+<section class="wrap page" style="--c:var(--{{ farbe or 'a' }})">
+<article>
+  <p class="kicker">{{ kicker }}</p>
+  <h1>{{ title }}</h1>
+  {% if lead %}<p class="lead">{{ lead | safe }}</p>{% endif %}
+{{ content | safe }}
+</article>
+<aside>
+  {%- for box in aside %}
+  <h4>{{ box.titel }}</h4>
+  <ul>{% for p in box.punkte %}<li>{{ p | safe }}</li>{% endfor %}</ul>
+  {%- endfor %}
+  <h4>Stand</h4><p>{{ stand }}</p>
+</aside>
+</section>

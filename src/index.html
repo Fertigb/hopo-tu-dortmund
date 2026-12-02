@@ -1,0 +1,19 @@
+---
+layout: layouts/base.njk
+title: Wer entscheidet was an der TU Dortmund?
+eleventyExcludeFromCollections: true
+---
+<section class="wrap">
+  <div class="hero">
+    <h1>Wer entscheidet was an der TU Dortmund?</h1>
+    <p>Alle Gremien auf einen Blick. Fett umrandete Felder haben schon eine Seite. Mit dem Schalter darunter siehst du, welchen Weg eine Änderung nimmt.</p>
+  </div>
+  {% set weg = "anwesenheitspflicht" %}{% set aktiv = false %}{% set toggleId = "showpath" %}
+  {% include "raster.njk" %}
+  <p class="legend"><label><input type="checkbox" id="showpath"> Weg zeigen: {{ raster.wege[weg].titel }}</label></p>
+  <div class="cards">
+    {%- for name in ["gremien", "ordnungen", "faq", "playbooks"] %}{% for p in collections[name] | byTitle %}
+    <a class="card" href="{{ p.url }}" style="--c:var(--{{ p.data.farbe }})"><small>{{ p.data.typ }}</small><h3>{{ p.data.title }}</h3><p>{{ p.data.summary }}</p></a>
+    {%- endfor %}{% endfor %}
+  </div>
+</section>

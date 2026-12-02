@@ -1,0 +1,51 @@
+# HoPo-Website: Regeln für Änderungen
+
+Statische Seite mit Eleventy 3 (`src/` → `_site/`), veröffentlicht per GitHub Actions auf GitHub Pages. Sprache der Inhalte: Deutsch, du-Form, einfache Sätze.
+
+## Seitentypen und Gliederung (aus dem Inhaltskonzept)
+
+Jede Inhaltsseite ist eine `.html`-Datei mit Frontmatter im passenden Ordner. Ordner-Defaults (Layout, Tag, Typ, Farbe, Stand) stehen in `src/<ordner>/<ordner>.json`.
+
+- **Gremium** (`src/gremien/`): Abschnitte als `<h2>` mit genau diesen Titeln:
+  1. Kompakt · 2. Legitimation & Rechtsgrundlagen · 3. Zusammensetzung & Wahlmodus · 4. Aufgaben & Beschlusskompetenzen · 5. Studentische Einflussnahme & Hebel · 6. Verfahrens- & Genehmigungswege
+- **Ordnung** (`src/ordnungen/`): 1. Worum geht es? · 2. Rang und wer sie erlässt · 3. Die wichtigsten Regeln · 4. Wie sie geändert wird · 5. Welche Gremien sie anwenden · 6. Aktuelle Fassung
+- **FAQ** (`src/faq/`): Die Situation · Was gilt · Was du tun kannst · Wer hilft · Passiert das öfter? (Link zum Playbook)
+- **Playbook** (`src/playbooks/`): Wo entschieden wird (Raster mit Weg + Route) · Welche Regel im Weg steht · Mehrheiten · Schritte im Semester
+- Geplant: Glossar, Mitmachen (Hochschulgruppen). Menüpunkte in `src/_data/site.json` haben dann eine URL.
+
+Faustregel: FAQ = Einzelne*r setzt eine bestehende Regel durch. Playbook = Gruppe ändert eine Regel. Jede FAQ verlinkt ihr Playbook über die gemeinsame Ordnung.
+
+## Frontmatter
+
+```yaml
+title: "Fakultätsrat"
+kicker: "Gremium · Akademische Selbstverwaltung · Fakultät"
+farbe: a            # a akademisch, s studentisch, b Beschäftigte, w Studierendenwerk
+raster: Fakultätsrat  # nur Gremien: exakter Name im Raster -> Feld wird automatisch verlinkt
+summary: "Ein Satz für Karten und Suchmaschinen."
+lead: "Zwei bis drei Sätze, das Wichtigste zuerst."
+aside:
+  - titel: Auf einen Blick
+    punkte: ["…"]
+  - titel: Rechtsgrundlagen
+    punkte: ["…"]
+  - titel: Siehe auch
+    punkte: ["<a href=\"/ordnungen/pruefungsordnung/\">Prüfungsordnung</a>"]
+stand: "2. Dezember 2026"
+```
+
+## Bausteine (CSS-Klassen)
+
+- `table.stack` mit `data-l` an jeder Zelle: Tabelle, die auf dem Handy zu Karten wird.
+- `div.route` mit 4 `<div><b>Station</b><span>Was passiert</span></div>`: nummerierter Weg.
+- `p.note`: Hinweisbox. `span.ass`: Annahme / noch zu prüfen (kursiv, grau).
+- `ol.steps`: Schrittliste.
+- Raster mit Weg: `{% set weg = "<schlüssel>" %}{% set aktiv = true %}{% set toggleId = "" %}{% include "raster.njk" %}`; Wege stehen in `src/_data/raster.json`.
+
+## Inhaltliche Regeln
+
+- Interne Links immer absolut ohne Repo-Namen (`/gremien/studienbeirat/`); das Base-Plugin ergänzt den Pfad.
+- Jede Rechtsaussage mit Paragraf belegen. HG NRW verlinken: https://recht.nrw.de/lrgv/gesetz/04082026-hochschulgesetz-hg/
+- Ungeprüftes als `<span class="ass">` kennzeichnen, nichts erfinden.
+- Quellen der Studierendenschaft und TU (Satzung, Grundordnung, Ordnungen) liegen im Projektordner des Betreibers; neuere Fassung schlägt ältere.
+- Nach Änderungen `npm run build` ausführen; der Build muss fehlerfrei durchlaufen.

@@ -1,0 +1,29 @@
+{
+  "saeulen": {
+    "a": "Akademische Selbstverwaltung",
+    "s": "Studentische Selbstverwaltung",
+    "b": "Beschäftigte",
+    "w": "Studierendenwerk"
+  },
+  "ebenen": [
+    ["z", "Zentral (ganze TU)"],
+    ["d", "Dezentral (Fakultät, Fachschaft)"]
+  ],
+  "land": ["MKW (Ministerium)", "Landtag"],
+  "zellen": {
+    "a-z": ["Rektorat", "Hochschulrat", "Senat", "Senatskommissionen", "QV-Kommission", "Hochschulwahlversammlung", "Fakultätskonferenz", "Gleichstellungsbeauftragte", "Gleichstellungskommission", "Beauftragte*r Behinderung"],
+    "s-z": ["Studierendenparlament", "StuPa-Präsidium", "Haushaltsausschuss", "Wahlkommission", "AStA", "Autonome Referate", "FsRK", "Vollversammlung"],
+    "b-z": ["SHK-Vertretung", "Personalräte", "Schwerbehindertenvertretung"],
+    "w-z": ["Verwaltungsrat", "Geschäftsführung"],
+    "a-d": ["Dekanat", "Fakultätsrat", "Studienbeirat", "Prüfungsausschuss", "Promotionsausschuss", "Berufungskommissionen", "QV-Kommission der Fakultät"],
+    "s-d": ["Fachschaftsvollversammlung", "Fachschaftsrat"],
+    "b-d": [],
+    "w-d": []
+  },
+  "wege": {
+    "anwesenheitspflicht": {
+      "titel": "Anwesenheitspflichten in der Prüfungsordnung ändern",
+      "stationen": { "Fachschaftsrat": 1, "Studienbeirat": 2, "Fakultätsrat": 3, "Rektorat": 4 }
+    }
+  }
+}

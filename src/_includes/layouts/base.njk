@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title and page.url != "/" %}{{ title }} · {% endif %}{{ site.title }}</title>
+<meta name="description" content="{{ summary or 'Wer entscheidet was an der TU Dortmund? Gremien, Ordnungen, FAQ und Playbooks für Studierende.' }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt</a>
+<div class="draft"><div class="wrap">{{ site.hinweis }}</div></div>
+<header class="top wrap">
+  <a class="brand" href="/">{{ site.title }}</a>
+  <nav>
+    {%- for n in site.nav %}
+    {%- if n.url %}
+    {%- set on = (n.url == "/" and page.url == "/") or (n.url != "/" and page.url.startsWith(n.url)) %}
+    <a href="{{ n.url }}"{% if on %} class="on" aria-current="page"{% endif %}>{{ n.label }}</a>
+    {%- else %}
+    <span title="folgt">{{ n.label }}</span>
+    {%- endif %}
+    {%- endfor %}
+  </nav>
+</header>
+<main id="inhalt">
+{{ content | safe }}
+</main>
+<footer class="wrap">{{ site.footer }}</footer>
+<script src="/assets/raster.js" defer></script>
+</body>
+</html>
