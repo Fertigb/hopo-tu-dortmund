@@ -1,0 +1,20 @@
+{#- Raster der Gesetze und Ordnungen. Daten: _data/ordnungsraster.json.
+    Feld mit eigener Seite (Frontmatter "raster: <Name>") = volle Farbe; nur PDF = gestrichelt; sonst grau. -#}
+{%- set links = collections.all | rasterLinks -%}
+{%- macro chip(e, k) -%}
+{%- set d = dokumente.liste[e.doc] if e.doc else null -%}
+{%- if links[e.name] -%}<a class="chip" style="--c:var(--{{ k }})" href="{{ links[e.name] }}">{{ e.name }}</a>
+{%- elif d and d.datei -%}<a class="chip pdf" style="--c:var(--{{ k }})" href="{{ d.datei }}" target="_blank" rel="noopener" title="{{ d.titel }}, Stand {{ d.stand }} (PDF)">{{ e.name }}</a>
+{%- else -%}<span class="chip" style="--c:var(--{{ k }})" title="noch nicht in unserer Sammlung">{{ e.name }}</span>{%- endif -%}
+{%- endmacro -%}
+<div class="scroll"><div class="raster drei">
+<div></div>
+{%- for k, name in ordnungsraster.saeulen %}<div class="hd" style="--c:var(--{{ k }})">{{ name }}</div>{% endfor %}
+<div class="lv">Land NRW</div><div class="cell land">{% for e in ordnungsraster.land %}{{ chip(e, "l") }}{% endfor %}</div>
+{%- for lv in ordnungsraster.ebenen %}
+<div class="lv">{{ lv[1] }}</div>
+{%- for k, name in ordnungsraster.saeulen %}{% set cell = ordnungsraster.zellen[k + "-" + lv[0]] %}
+<div class="cell">{% if cell.length %}{% for e in cell %}{{ chip(e, k) }}{% endfor %}{% else %}<span class="chip dim" style="--c:var(--l)">–</span>{% endif %}</div>
+{%- endfor %}
+{%- endfor %}
+</div></div>
