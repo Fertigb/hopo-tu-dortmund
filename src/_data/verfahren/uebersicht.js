@@ -71,16 +71,16 @@ export default {
       info: "Organisiert die Wahl zum Studierendenparlament." },
 
     // Fakultät, Fachschaft
-    { id: "fr", name: "Fakultätsrat", typ: "gremium", ebene: "fak", spalte: 1, farbe: "a",
-      info: "Das gewählte Gremium der Fakultät. Erlässt die Prüfungsordnungen. <span class=\"ass\">Eine eigene Seite folgt.</span>" },
-    { id: "dekanat", name: "Dekanat", typ: "gremium", ebene: "fak", spalte: 2, farbe: "a",
-      info: "Leitet die Fakultät. <span class=\"ass\">Eine eigene Seite folgt.</span>" },
+    { id: "fr", name: "Fakultätsrat", typ: "gremium", ebene: "fak", spalte: 1, farbe: "a", url: "/gremien/fakultaetsrat/",
+      info: "Das gewählte Gremium der Fakultät. Erlässt die Prüfungsordnungen und wählt das Dekanat." },
+    { id: "dekanat", name: "Dekanat", typ: "gremium", ebene: "fak", spalte: 2, farbe: "a", url: "/gremien/dekanat/",
+      info: "Leitet die Fakultät, verteilt Stellen und Geld und schreibt die Entwürfe der Prüfungsordnungen." },
     { id: "sb", name: "Studienbeirat", typ: "gremium", ebene: "fak", spalte: 3, farbe: "a", url: "/gremien/studienbeirat/",
       info: "Das einzige Fakultätsgremium mit 50 % studentischen Stimmen." },
-    { id: "fsr", name: "Fachschaftsrat", typ: "gremium", ebene: "fak", spalte: 5, farbe: "s",
-      info: "Vertritt die Studierenden eines Fachs. <span class=\"ass\">Eine eigene Seite folgt.</span>" },
-    { id: "fvv", name: "Fachschafts­vollversammlung", typ: "gremium", ebene: "fak", spalte: 6, farbe: "s",
-      info: "Versammlung aller Studierenden eines Fachs. Wählt den Fachschaftsrat (§ 8 Abs. 1 FsRO). <span class=\"ass\">Eine eigene Seite folgt.</span>" },
+    { id: "fsr", name: "Fachschaftsrat", typ: "gremium", ebene: "fak", spalte: 5, farbe: "s", url: "/gremien/fachschaftsrat/",
+      info: "Vertritt die Studierenden eines Fachs und verwaltet das Geld der Fachschaft." },
+    { id: "fvv", name: "Fachschafts­vollversammlung", typ: "gremium", ebene: "fak", spalte: 6, farbe: "s", url: "/gremien/fachschaftsvollversammlung/",
+      info: "Versammlung aller Studierenden eines Fachs. Wählt den Fachschaftsrat (§ 8 Abs. 1 FsRO)." },
 
     // Alle Studierenden
     { id: "studis", name: "Studierende", typ: "person", ebene: "stud", spalte: 3, farbe: "s",
