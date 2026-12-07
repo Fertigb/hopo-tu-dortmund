@@ -128,7 +128,8 @@
       });
     }
 
-    var unten = root.dataset.inline ? document.querySelector(root.dataset.inline) : null;
+    var unten = root.dataset.inline && window.HoPoUnten ? window.HoPoUnten.element : null;
+    var gewaehlt = null;
     var cache = {};
     var steps = root.querySelectorAll("[data-step]");
     var texte = root.querySelectorAll(".netz-text");
@@ -181,6 +182,7 @@
     });
 
     function zeige(n) {
+      gewaehlt = null;
       liesteZeichnen(n);
       aktuell = n;
       info.hidden = true;
@@ -228,9 +230,9 @@
         zeichneKanten(eig, true, true);
         Object.keys(nodes).forEach(function (o) { nodes[o].classList.toggle("dim", !nah[o]); });
       }
-      var html = '<p class="netz-k">' + TYPNAME[k.typ] + '</p><h3>' + k.name.replace(/­/g, "") + "</h3><p>" + k.info + "</p>";
+      var html = '<p class="netz-k" style="--c:var(--' + k.farbe + ')">' + TYPNAME[k.typ] + '</p><h3>' + k.name.replace(/­/g, "") + "</h3><p>" + k.info + "</p>";
       var links = [];
-      if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
+      if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '" data-merken>Eigene Seite öffnen</a>');
       if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + (k.stelle ? ' data-stelle="' + esc(k.stelle) + '"' : "") + (k.bis ? ' data-bis="' + esc(k.bis) + '"' : "") + ">Im Dokument ansehen</a>");
       if (links.length) html += '<p class="netz-links">' + links.join(" · ") + "</p>";
       if (unten) html += k.url ? '<p><button type="button" class="netz-gross" data-unten>↓ Ganze Seite unter der Grafik</button></p>' : "";
@@ -296,59 +298,26 @@
     // Startseite: Ein Klick auf ein Feld lädt dessen Seite unter die Grafik (data-inline="#ziel").
     function eigeneKanten(id) { return (data.kanten || []).filter(function (x) { return x[0] === id || x[1] === id; }); }
     function aktiviere(id) {
+      // Erneuter Klick auf dasselbe Feld nimmt die Markierung wieder weg.
+      if (gewaehlt === id) { abwaehlen(); return; }
+      gewaehlt = id;
       knotenInfo(id);
       if (unten) seiteUnten(id);
     }
+    function abwaehlen() {
+      gewaehlt = null;
+      zeige(aktuell);
+      liste.querySelectorAll(".kn-chip.sel").forEach(function (x) { x.classList.remove("sel"); });
+    }
     function seiteUnten(id, still) {
       var k = pos[id].k;
-      var u = k.url ? base() + k.url.replace(/^\//, "") : null;
-      if (unten.dataset.id === id) return;
-      unten.dataset.id = id;
-      unten.hidden = false;
-      if (history.replaceState) history.replaceState(null, "", "?zeige=" + id);
-      var kopf = '<div class="unten-kopf" style="--c:var(--' + k.farbe + ')"><p class="netz-k">' + TYPNAME[k.typ] + " · in der Grafik ausgewählt</p>" +
-        (u ? '<a href="' + u + '">Als eigene Seite öffnen ↗</a>' : "") + '<button type="button" class="unten-zu" aria-label="Schließen">✕</button></div>';
-      var ziel = document.createElement("div");
-      ziel.className = "unten-inhalt";
-      unten.innerHTML = kopf;
-      unten.appendChild(ziel);
-      unten.querySelector(".unten-zu").addEventListener("click", function () {
-        unten.hidden = true; unten.dataset.id = "";
-        if (history.replaceState) history.replaceState(null, "", location.pathname);
-        root.scrollIntoView({ behavior: "smooth", block: "start" });
+      window.HoPoUnten.zeige({
+        key: id, still: still, farbe: k.farbe,
+        url: k.url ? base() + k.url.replace(/^\//, "") : null,
+        kicker: TYPNAME[k.typ] + " · in der Grafik ausgewählt",
+        html: "<h1>" + esc(nm(id)) + '</h1><p class="lead">' + k.info + "</p>" + (k.lang || "") + (k.lang ? "" : '<p class="ass">Eine ausführliche Seite dazu folgt.</p>'),
+        zu: function () { abwaehlen(); },
       });
-      if (!u) {
-        ziel.innerHTML = "<h1>" + esc(nm(id)) + '</h1><p class="lead">' + k.info + "</p>" + (k.lang || "") + (k.lang ? "" : '<p class="ass">Eine ausführliche Seite dazu folgt.</p>');
-        fertig(ziel);
-      } else {
-        ziel.innerHTML = '<p class="ass">Lädt die Seite …</p>';
-        var fuelle = function (html) {
-          if (unten.dataset.id !== id) return;
-          var doc = new DOMParser().parseFromString(html, "text/html");
-          var teile = doc.querySelectorAll(".breit-kopf, .breit-text, main > article, main > section, .text-seite");
-          ziel.innerHTML = "";
-          [].forEach.call(teile, function (t) {
-            if (t.closest(".text-seite") && t !== doc.querySelector(".text-seite")) return;
-            ziel.appendChild(document.importNode(t, true));
-          });
-          if (!ziel.children.length) ziel.innerHTML = '<p class="ass">Seite konnte nicht geladen werden.</p>';
-          fertig(ziel);
-        };
-        if (cache[u]) fuelle(cache[u]);
-        else fetch(u).then(function (r) { if (!r.ok) throw r; return r.text(); }).then(function (t) { cache[u] = t; fuelle(t); })
-          .catch(function () { ziel.innerHTML = '<p class="ass">Seite konnte nicht geladen werden.</p>'; });
-      }
-      // Den Anfang der Seite unten ins Bild holen, ohne die Grafik ganz wegzuschieben.
-      if (!still) {
-        var r = unten.getBoundingClientRect();
-        if (r.top > window.innerHeight - 140) window.scrollBy({ top: r.top - window.innerHeight + 220, behavior: "smooth" });
-      }
-    }
-    function fertig(ziel) {
-      verlinke(ziel);
-      if (window.HoPoTexte) window.HoPoTexte.init(ziel);
-      if (window.HoPoRaster) window.HoPoRaster.init(ziel);
-      if (window.HoPoVorschau) window.HoPoVorschau.verlinke(ziel);
     }
 
     // Großes Fenster: volle Erklärung + Zusammenhang im Verfahren.
@@ -383,7 +352,7 @@
       dlg.dataset.id = id;
       var kopf = '<header class="dlg-kopf" style="--c:var(--' + k.farbe + ')"><div><p class="netz-k">' + TYPNAME[k.typ] + "</p><h2>" + esc(nm(id)) + '</h2></div><button type="button" class="dlg-zu" aria-label="Schließen">✕</button></header>';
       var links = [];
-      if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
+      if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '" data-merken>Eigene Seite öffnen</a>');
       if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + (k.stelle ? ' data-stelle="' + esc(k.stelle) + '"' : "") + (k.bis ? ' data-bis="' + esc(k.bis) + '"' : "") + ">Im Dokument ansehen</a>");
       var links_html = links.length ? '<p class="netz-links">' + links.join(" · ") + "</p>" : "";
       var erkl = '<p class="dlg-kurz">' + k.info + "</p>" + (k.lang ? k.lang : "") + '<div class="dlg-seite"></div>';
@@ -448,8 +417,17 @@
     zeige(0);
     root.dataset.ready = "1";
     var vorwahl = /[?&]zeige=([\w-]+)/.exec(location.search);
-    if (unten && vorwahl && pos[vorwahl[1]]) { knotenInfo(vorwahl[1]); seiteUnten(vorwahl[1], true); }
+    if (unten && vorwahl && pos[vorwahl[1]]) { gewaehlt = vorwahl[1]; knotenInfo(vorwahl[1]); seiteUnten(vorwahl[1], true); }
   }
 
-  document.querySelectorAll("[data-netz]").forEach(init);
+  // Steckt die Grafik in einem zugeklappten <details>, erst beim Aufklappen zeichnen (sonst fehlen Maße).
+  document.querySelectorAll("[data-netz]").forEach(function (root) {
+    var klapp = root.closest("details");
+    if (!klapp || klapp.open) { init(root); return; }
+    klapp.addEventListener("toggle", function los() {
+      if (!klapp.open) return;
+      klapp.removeEventListener("toggle", los);
+      init(root);
+    });
+  });
 })();

@@ -72,7 +72,7 @@
   box.className = "vorschau";
   box.hidden = true;
   box.setAttribute("aria-label", "Vorschau");
-  box.innerHTML = '<div class="vs-kopf"><span class="vs-k">Vorschau</span><a class="vs-gross" href="#">⤢ Ganze Seite öffnen</a><button type="button" class="vs-zu" aria-label="Vorschau schließen">✕</button></div><div class="vs-inhalt"></div>';
+  box.innerHTML = '<div class="vs-kopf"><span class="vs-k">Vorschau</span><a class="vs-gross" href="#" data-merken>⤢ Ganze Seite öffnen</a><button type="button" class="vs-zu" aria-label="Vorschau schließen">✕</button></div><div class="vs-inhalt"></div>';
   document.body.appendChild(box);
   var inhalt = box.querySelector(".vs-inhalt"), gross = box.querySelector(".vs-gross");
   var cache = {}, offenUrl = null, quelle = null;
@@ -152,6 +152,44 @@
     e.preventDefault();
     oeffne(a.pathname, a);
   });
+
+  // ---- Zurück an die vorige Stelle nach "Ganze Seite öffnen" ----
+  // Vor dem Sprung merken wir Adresse und Scrollstelle; auf der neuen Seite erscheint ein Zurück-Knopf.
+  var SPEICHER = "hopoZurueck", WIEDER = "hopoWieder";
+  function lies(k) { try { return JSON.parse(sessionStorage.getItem(k) || "null"); } catch (e) { return null; } }
+  function schreib(k, v) { try { if (v) sessionStorage.setItem(k, JSON.stringify(v)); else sessionStorage.removeItem(k); } catch (e) {} }
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[data-merken]");
+    if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || a.target === "_blank") return;
+    var titel = (document.querySelector("h1") || {}).textContent || document.title;
+    var unten = document.querySelector("#seite-unten:not([hidden]) h1");
+    if (unten) titel = unten.textContent;
+    var y = window.scrollY, offen = document.querySelector(".vorschau:not([hidden])");
+    schreib(SPEICHER, { von: location.href, titel: titel.trim().slice(0, 60), y: y, ziel: a.pathname, vs: offen ? offenUrl : null });
+  }, true);
+  var z = lies(SPEICHER);
+  if (z && z.ziel === location.pathname && z.von !== location.href) {
+    var knopf = document.createElement("button");
+    knopf.type = "button";
+    knopf.className = "zurueck-knopf";
+    knopf.textContent = "← Zurück zu: " + z.titel;
+    document.body.appendChild(knopf);
+    knopf.addEventListener("click", function () {
+      schreib(WIEDER, { url: z.von, y: z.y, vs: z.vs });
+      schreib(SPEICHER, null);
+      if (document.referrer === z.von && history.length > 1) history.back();
+      else location.href = z.von;
+    });
+  }
+  // Zurück angekommen: Scrollstelle wiederherstellen, auch wenn Inhalte erst nachladen.
+  function wiederher() {
+    var w = lies(WIEDER);
+    if (!w || w.url !== location.href) return;
+    schreib(WIEDER, null);
+    [50, 600, 1400].forEach(function (t) { setTimeout(function () { window.scrollTo(0, w.y); }, t); });
+    if (w.vs) oeffne(w.vs);
+  }
+  window.addEventListener("pageshow", wiederher);
 
   window.HoPoVorschau = { verlinke: verlinke, oeffne: oeffne };
 })();

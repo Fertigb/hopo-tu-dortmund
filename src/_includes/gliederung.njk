@@ -1,0 +1,12 @@
+{#- Gliederung eines Dokuments mit Sprungmarken ins PDF daneben. Vorher: {% set glDoc = "<id>" %} -#}
+{%- set gl = gliederung.liste[glDoc] -%}
+{%- if gl and gl.length %}
+<details class="gliederung"{% if glOffen %} open{% endif %}>
+  <summary>Alle Paragrafen ({{ gl.length }}) · ein Klick zeigt die Stelle im Text daneben</summary>
+  <ol>
+    {%- for p in gl %}
+    <li><a data-doc="{{ glDoc }}" data-seite="{{ p.seite }}" data-stelle="{{ p.stelle }}">§ {{ p.nr }}</a> {{ p.titel }}</li>
+    {%- endfor %}
+  </ol>
+</details>
+{%- endif %}

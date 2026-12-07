@@ -1,7 +1,8 @@
 ---js
 {
-  // Eine Seite je Dokument mit eigener PDF-Datei: /texte/<id>/. Der Text steht eingebettet im Mittelpunkt,
-  // der Link zum Original nur klein daneben. Daten: src/_data/dokumente.json.
+  // Eine Seite je Dokument mit eigener PDF-Datei: /texte/<id>/. Links: kurze Erklärung und alle Paragrafen
+  // als Sprungmarken, rechts das PDF (eigener Betrachter, Stelle gelb markiert). Daten: src/_data/dokumente.json,
+  // src/_data/gliederung.json. Gibt es eine Erklärseite (src/ordnungen/*.html mit "doc: <id>"), wird sie verlinkt.
   pagination: {
     data: "dokumente.liste",
     size: 1,
@@ -10,32 +11,33 @@
     before: function (ids, data) { return ids.filter(function (id) { return data.dokumente.liste[id].datei; }); }
   },
   permalink: function (data) { return "/texte/" + data.docId + "/"; },
-  layout: "layouts/base.njk",
+  layout: "layouts/breit.njk",
   tags: ["texte"],
-  skripte: ["doku-pdf.js", "texte.js"],
   eleventyComputed: {
     title: function (data) { return data.dokumente.liste[data.docId].titel; },
-    summary: function (data) { var d = data.dokumente.liste[data.docId]; return d.info || (d.titel + ", Stand " + d.stand + ", zum Lesen eingebettet."); },
+    kicker: function (data) { return "Text · " + data.dokumente.liste[data.docId].gruppe; },
+    lead: function (data) { var d = data.dokumente.liste[data.docId]; return d.info || ""; },
+    summary: function (data) { var d = data.dokumente.liste[data.docId]; return d.info || (d.titel + ", Stand " + d.stand + "."); },
     farbe: function (data) { return { "Gesetze": "l", "Ordnungen der Studierendenschaft": "s" }[data.dokumente.liste[data.docId].gruppe] || "a"; },
-    typ: function (data) { return data.dokumente.liste[data.docId].gruppe; }
+    typ: function (data) { return data.dokumente.liste[data.docId].gruppe; },
+    doku_start: function (data) { return data.docId; },
+    stand: function (data) { return data.dokumente.liste[data.docId].stand; },
+    aside: function (data) {
+      var d = data.dokumente.liste[data.docId];
+      var p = ["<a href=\"" + d.datei + "\" target=\"_blank\" rel=\"noopener\">PDF herunterladen</a>"];
+      if (d.url) p.push("<a href=\"" + d.url + "\" target=\"_blank\" rel=\"noopener\">Amtliche Quelle ↗</a>");
+      return [{ titel: "Original", punkte: p }];
+    }
   }
 }
 ---
-{%- set d = dokumente.liste[docId] -%}
 {%- set erkl = null -%}
 {%- for p in collections.ordnungen %}{% if p.data.doc == docId %}{% set erkl = p %}{% endif %}{% endfor -%}
-<article class="text-seite" style="--c:var(--{{ farbe }})" data-text-id="{{ docId }}">
-  <header class="text-kopf">
-    <div>
-      <p class="kicker">{{ d.gruppe }}</p>
-      <h1>{{ d.titel }}</h1>
-      {% if d.info %}<p class="lead">{{ d.info | safe }}</p>{% endif %}
-    </div>
-    <p class="text-meta">
-      <span>Stand: {{ d.stand }}</span>
-      {%- if erkl %}<a href="{{ erkl.url }}">Erklärt: {{ erkl.data.title }}</a>{% endif %}
-      <a class="text-original" href="{{ d.url or d.datei }}" target="_blank" rel="noopener">{% if d.url %}Amtliche Quelle ↗{% else %}Original-PDF ↗{% endif %}</a>
-    </p>
-  </header>
-  <div class="doku-pdf text-pdf" data-text-pdf="{{ d.datei }}" tabindex="0" aria-label="{{ d.titel }}"></div>
-</article>
+<div class="text-seite" data-text-id="{{ docId }}"></div>
+{%- if erkl %}
+<p class="note">Eine Erklärung in einfachen Worten findest du auf der Seite <a href="{{ erkl.url }}">{{ erkl.data.title }}</a>.</p>
+{%- else %}
+<p class="note">Zu diesem Text gibt es noch keine Erklärseite. Unten findest du alle Paragrafen: Ein Klick zeigt die Stelle im Text daneben, gelb markiert.</p>
+{%- endif %}
+<h2>Gliederung</h2>
+{% set glDoc = docId %}{% set glOffen = true %}{% include "gliederung.njk" %}

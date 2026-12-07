@@ -1,0 +1,2365 @@
+{
+ "_hinweis": "Paragrafen je Dokument, automatisch aus dem PDF-Text gezogen (Seite = physische PDF-Seite). Bei neuer Fassung neu erzeugen und mit dem Prüfskript kontrollieren.",
+ "liste": {
+  "ag-richtlinie": [
+   {
+    "nr": "1",
+    "titel": "Begriffsbestimmung",
+    "seite": 1,
+    "stelle": "§ 1 Begriffsbestimmung"
+   },
+   {
+    "nr": "2",
+    "titel": "Öffentlichkeit",
+    "seite": 1,
+    "stelle": "§ 2 Öffentlichkeit"
+   },
+   {
+    "nr": "3",
+    "titel": "Zusammenwirkungs- und Rechenschaftspflicht",
+    "seite": 1,
+    "stelle": "§ 3 Zusammenwirkungs- und Rechenschaftspflicht"
+   },
+   {
+    "nr": "4",
+    "titel": "Finanzen",
+    "seite": 2,
+    "stelle": "§ 4 Finanzen"
+   },
+   {
+    "nr": "5",
+    "titel": "Auflösen einer AG",
+    "seite": 2,
+    "stelle": "§ 5 Auflösen einer AG"
+   }
+  ],
+  "asta-go": [
+   {
+    "nr": "1",
+    "titel": "Grundsätze",
+    "seite": 2,
+    "stelle": "§ 1 Grundsätze"
+   },
+   {
+    "nr": "2",
+    "titel": "Öffentlichkeit",
+    "seite": 2,
+    "stelle": "§ 2 Öffentlichkeit"
+   },
+   {
+    "nr": "3",
+    "titel": "Antragsrecht",
+    "seite": 3,
+    "stelle": "§ 3 Antragsrecht"
+   },
+   {
+    "nr": "4",
+    "titel": "Stimmrecht",
+    "seite": 3,
+    "stelle": "§ 4 Stimmrecht"
+   },
+   {
+    "nr": "5",
+    "titel": "Beschlussfähigkeit",
+    "seite": 3,
+    "stelle": "§ 5 Beschlussfähigkeit"
+   },
+   {
+    "nr": "6",
+    "titel": "Protokoll",
+    "seite": 3,
+    "stelle": "§ 6 Protokoll"
+   },
+   {
+    "nr": "7",
+    "titel": "Tagesordnung und Ablauf der Sitzung",
+    "seite": 3,
+    "stelle": "§ 7 Tagesordnung und Ablauf der Sitzung"
+   },
+   {
+    "nr": "8",
+    "titel": "Mehrheiten",
+    "seite": 4,
+    "stelle": "§ 8 Mehrheiten"
+   },
+   {
+    "nr": "9",
+    "titel": "Anwesenheitspflicht",
+    "seite": 4,
+    "stelle": "§ 9 Anwesenheitspflicht"
+   },
+   {
+    "nr": "10",
+    "titel": "Arbeitszeiten",
+    "seite": 4,
+    "stelle": "§ 10 Arbeitszeiten"
+   },
+   {
+    "nr": "11",
+    "titel": "Veranstaltungen des AStA",
+    "seite": 4,
+    "stelle": "§ 11 Veranstaltungen des AStA"
+   },
+   {
+    "nr": "12",
+    "titel": "Beschlussbuch",
+    "seite": 4,
+    "stelle": "§ 12 Beschlussbuch"
+   },
+   {
+    "nr": "13",
+    "titel": "Ausgabengrenzen",
+    "seite": 5,
+    "stelle": "§ 13 Ausgabengrenzen"
+   },
+   {
+    "nr": "14",
+    "titel": "Fahrtkosten",
+    "seite": 5,
+    "stelle": "§ 14 Fahrtkosten"
+   },
+   {
+    "nr": "15",
+    "titel": "Studierendenparlament",
+    "seite": 5,
+    "stelle": "§ 15 Studierendenparlament"
+   },
+   {
+    "nr": "16",
+    "titel": "Übergabe an einen neuen AStA",
+    "seite": 5,
+    "stelle": "§ 16 Übergabe an einen neuen AStA"
+   },
+   {
+    "nr": "17",
+    "titel": "Schlussbestimmungen",
+    "seite": 6,
+    "stelle": "§ 17 Schlussbestimmungen"
+   }
+  ],
+  "asta-richtlinie": [
+   {
+    "nr": "1",
+    "titel": "Fortbildungspflicht für den AStA-Vorsitz",
+    "seite": 1,
+    "stelle": "§ 1 Fortbildungspflicht für den AStA-Vorsitz"
+   },
+   {
+    "nr": "2",
+    "titel": "Durchführung der AStA-Klausurtagungen",
+    "seite": 1,
+    "stelle": "§ 2 Durchführung der AStA-Klausurtagungen"
+   },
+   {
+    "nr": "3",
+    "titel": "Awareness-Schulung des AStA",
+    "seite": 1,
+    "stelle": "§ 3 Awareness-Schulung des AStA"
+   },
+   {
+    "nr": "4",
+    "titel": "Ortsgebundene Amtsverpflichtungen im AStA",
+    "seite": 2,
+    "stelle": "§ 4 Ortsgebundene Amtsverpflichtungen im AStA"
+   },
+   {
+    "nr": "5",
+    "titel": "Inkrafttreten",
+    "seite": 2,
+    "stelle": "§ 5 Inkrafttreten"
+   }
+  ],
+  "beitragsordnung": [
+   {
+    "nr": "1",
+    "titel": "Beiträge",
+    "seite": 1,
+    "stelle": "§ 1 Beiträge"
+   },
+   {
+    "nr": "2",
+    "titel": "Beitragspflicht",
+    "seite": 1,
+    "stelle": "§ 2 Beitragspflicht"
+   },
+   {
+    "nr": "3",
+    "titel": "Beitragshöhe und Zweckbestimmung",
+    "seite": 2,
+    "stelle": "§ 3 Beitragshöhe und Zweckbestimmung"
+   },
+   {
+    "nr": "4",
+    "titel": "Einziehen der Beiträge",
+    "seite": 2,
+    "stelle": "§ 4 Einziehen der Beiträge"
+   },
+   {
+    "nr": "5",
+    "titel": "Schlussbestimmungen",
+    "seite": 2,
+    "stelle": "§ 5 Schlussbestimmungen"
+   }
+  ],
+  "finanzrichtlinie": [
+   {
+    "nr": "1",
+    "titel": "Geltungsbereich",
+    "seite": 3,
+    "stelle": "§ 1 Geltungsbereich"
+   },
+   {
+    "nr": "2",
+    "titel": "Grundlegendes",
+    "seite": 3,
+    "stelle": "§ 2 Grundlegendes"
+   },
+   {
+    "nr": "3",
+    "titel": "AStA",
+    "seite": 3,
+    "stelle": "§ 3 AStA"
+   },
+   {
+    "nr": "4",
+    "titel": "Autonome Referate und Arbeitsgemeinschaften der Studierendenschaften",
+    "seite": 3,
+    "stelle": "§ 4 Autonome Referate und Arbeitsgemeinschaften der Studierendenschaften"
+   },
+   {
+    "nr": "5",
+    "titel": "Honorare",
+    "seite": 4,
+    "stelle": "§ 5 Honorare"
+   },
+   {
+    "nr": "6",
+    "titel": "Fahrtkosten",
+    "seite": 4,
+    "stelle": "§ 6 Fahrtkosten"
+   },
+   {
+    "nr": "7",
+    "titel": "Bewirtung",
+    "seite": 4,
+    "stelle": "§ 7 Bewirtung"
+   },
+   {
+    "nr": "8",
+    "titel": "Teambildung",
+    "seite": 4,
+    "stelle": "§ 8 Teambildung"
+   },
+   {
+    "nr": "9",
+    "titel": "Verträge",
+    "seite": 4,
+    "stelle": "§ 9 Verträge"
+   },
+   {
+    "nr": "10",
+    "titel": "Inkrafttreten",
+    "seite": 5,
+    "stelle": "§ 10 Inkrafttreten"
+   }
+  ],
+  "fsro": [
+   {
+    "nr": "1",
+    "titel": "Geltungsbereich",
+    "seite": 1,
+    "stelle": "§ 1 Geltungsbereich"
+   },
+   {
+    "nr": "2",
+    "titel": "Fachschaftsgliederung",
+    "seite": 1,
+    "stelle": "§ 2 Fachschaftsgliederung"
+   },
+   {
+    "nr": "3",
+    "titel": "Aufgaben",
+    "seite": 3,
+    "stelle": "§ 3 Aufgaben"
+   },
+   {
+    "nr": "4",
+    "titel": "Organe der Fachschaft",
+    "seite": 3,
+    "stelle": "§ 4 Organe der Fachschaft"
+   },
+   {
+    "nr": "5",
+    "titel": "Aufgaben des Fachschaftsrats",
+    "seite": 3,
+    "stelle": "§ 5 Aufgaben des Fachschaftsrats"
+   },
+   {
+    "nr": "6",
+    "titel": "Zusammensetzung",
+    "seite": 3,
+    "stelle": "§ 6 Zusammensetzung"
+   },
+   {
+    "nr": "7",
+    "titel": "Beschlussfähigkeit",
+    "seite": 4,
+    "stelle": "§ 7 Beschlussfähigkeit"
+   },
+   {
+    "nr": "8",
+    "titel": "Wahl",
+    "seite": 4,
+    "stelle": "§ 8 Wahl"
+   },
+   {
+    "nr": "9",
+    "titel": "Amtszeit",
+    "seite": 4,
+    "stelle": "§ 9 Amtszeit"
+   },
+   {
+    "nr": "10",
+    "titel": "Ausscheiden von Mitgliedern",
+    "seite": 4,
+    "stelle": "§ 10 Ausscheiden von Mitgliedern"
+   },
+   {
+    "nr": "11",
+    "titel": "Vorsitz und Finanzen",
+    "seite": 4,
+    "stelle": "§ 11 Vorsitz und Finanzen"
+   },
+   {
+    "nr": "12",
+    "titel": "Abwahl",
+    "seite": 5,
+    "stelle": "§ 12 Abwahl"
+   },
+   {
+    "nr": "13",
+    "titel": "Verfahren",
+    "seite": 5,
+    "stelle": "§ 13 Verfahren"
+   },
+   {
+    "nr": "14",
+    "titel": "Fachschaftsvollversammlung",
+    "seite": 5,
+    "stelle": "§ 14 Fachschaftsvollversammlung"
+   },
+   {
+    "nr": "15",
+    "titel": "Ausschüsse, Kommissionen, studentische Arbeitsgemeinschaften",
+    "seite": 6,
+    "stelle": "§ 15 Ausschüsse, Kommissionen, studentische Arbeitsgemeinschaften"
+   },
+   {
+    "nr": "16",
+    "titel": "Fachschaftssatzung",
+    "seite": 6,
+    "stelle": "§ 16 Fachschaftssatzung"
+   },
+   {
+    "nr": "17",
+    "titel": "Zuweisung von Mitteln an Fachschaften",
+    "seite": 7,
+    "stelle": "§ 17 Zuweisung von Mitteln an Fachschaften"
+   },
+   {
+    "nr": "18",
+    "titel": "Grundsätze",
+    "seite": 7,
+    "stelle": "§ 18 Grundsätze"
+   },
+   {
+    "nr": "19",
+    "titel": "Haushaltsplan",
+    "seite": 7,
+    "stelle": "§ 19 Haushaltsplan"
+   },
+   {
+    "nr": "20",
+    "titel": "Finanzverwaltung",
+    "seite": 8,
+    "stelle": "§ 20 Finanzverwaltung"
+   },
+   {
+    "nr": "21",
+    "titel": "Finanzreferentin oder Finanzreferent",
+    "seite": 8,
+    "stelle": "§ 21 Finanzreferentin oder Finanzreferent"
+   },
+   {
+    "nr": "22",
+    "titel": "Zustimmung der Fachschaftsvollversammlung",
+    "seite": 8,
+    "stelle": "§ 22 Zustimmung der Fachschaftsvollversammlung"
+   },
+   {
+    "nr": "23",
+    "titel": "Rücklagen",
+    "seite": 8,
+    "stelle": "§ 23 Rücklagen"
+   },
+   {
+    "nr": "24",
+    "titel": "Zuwendung an Dritte",
+    "seite": 9,
+    "stelle": "§ 24 Zuwendung an Dritte"
+   },
+   {
+    "nr": "25",
+    "titel": "Zahlungsverkehr",
+    "seite": 9,
+    "stelle": "§ 25 Zahlungsverkehr"
+   },
+   {
+    "nr": "26",
+    "titel": "Gegenstandsverzeichnis",
+    "seite": 9,
+    "stelle": "§ 26 Gegenstandsverzeichnis"
+   },
+   {
+    "nr": "27",
+    "titel": "Kassenverwaltung",
+    "seite": 9,
+    "stelle": "§ 27 Kassenverwaltung"
+   },
+   {
+    "nr": "28",
+    "titel": "Kassen- und Rechnungsprüfung",
+    "seite": 10,
+    "stelle": "§ 28 Kassen- und Rechnungsprüfung"
+   },
+   {
+    "nr": "29",
+    "titel": "Geschäftsordnung",
+    "seite": 10,
+    "stelle": "§ 29 Geschäftsordnung"
+   },
+   {
+    "nr": "30",
+    "titel": "Finanzen",
+    "seite": 11,
+    "stelle": "§ 30 Finanzen"
+   },
+   {
+    "nr": "31",
+    "titel": "Änderungen der Fachschaftsrahmenordnung",
+    "seite": 11,
+    "stelle": "§ 31 Änderungen der Fachschaftsrahmenordnung"
+   },
+   {
+    "nr": "32",
+    "titel": "Übergangsbestimmungen",
+    "seite": 11,
+    "stelle": "§ 32 Übergangsbestimmungen"
+   },
+   {
+    "nr": "33",
+    "titel": "Inkrafttreten",
+    "seite": 11,
+    "stelle": "§ 33 Inkrafttreten"
+   }
+  ],
+  "grundordnung": [
+   {
+    "nr": "1",
+    "titel": "Rechtsstellung und Aufgaben",
+    "seite": 5,
+    "stelle": "§ 1 Rechtsstellung und Aufgaben"
+   },
+   {
+    "nr": "1a",
+    "titel": "Verantwortung gegenüber Gesellschaft und Umwelt",
+    "seite": 6,
+    "stelle": "§ 1a Verantwortung gegenüber Gesellschaft und Umwelt"
+   },
+   {
+    "nr": "2",
+    "titel": "Zentrale Organe der Universität",
+    "seite": 6,
+    "stelle": "§ 2 Zentrale Organe der Universität"
+   },
+   {
+    "nr": "3",
+    "titel": "Rektorat",
+    "seite": 7,
+    "stelle": "§ 3 Rektorat"
+   },
+   {
+    "nr": "3a",
+    "titel": "Wahlen des Rektorats",
+    "seite": 8,
+    "stelle": "§ 3a Wahlen des Rektorats"
+   },
+   {
+    "nr": "4",
+    "titel": "Die Rektorin/der Rektor",
+    "seite": 9,
+    "stelle": "§ 4 Die Rektorin/der Rektor"
+   },
+   {
+    "nr": "5",
+    "titel": "Hochschulrat",
+    "seite": 9,
+    "stelle": "§ 5 Hochschulrat"
+   },
+   {
+    "nr": "6",
+    "titel": "Der Senat",
+    "seite": 10,
+    "stelle": "§ 6 Der Senat"
+   },
+   {
+    "nr": "7",
+    "titel": "Ständige Kommissionen",
+    "seite": 11,
+    "stelle": "§ 7 Ständige Kommissionen"
+   },
+   {
+    "nr": "7a",
+    "titel": "Hochschulwahlversammlung",
+    "seite": 13,
+    "stelle": "§ 7a Hochschulwahlversammlung"
+   },
+   {
+    "nr": "8",
+    "titel": "Gleichstellungsbeauftragte",
+    "seite": 13,
+    "stelle": "§ 8 Gleichstellungsbeauftragte"
+   },
+   {
+    "nr": "8a",
+    "titel": "Beauftragte/Beauftragter für die Belange von Studierenden mit Behinderung oder chronischer",
+    "seite": 13,
+    "stelle": "§ 8a Beauftragte/Beauftragter für die Belange von Studierenden mit Behinderung oder chronischer"
+   },
+   {
+    "nr": "9",
+    "titel": "Fakultätskonferenz",
+    "seite": 14,
+    "stelle": "§ 9 Fakultätskonferenz"
+   },
+   {
+    "nr": "10",
+    "titel": "(gestrichen)",
+    "seite": 14,
+    "stelle": "§ 10 (gestrichen)"
+   },
+   {
+    "nr": "11",
+    "titel": "Fakultäten",
+    "seite": 14,
+    "stelle": "§ 11 Fakultäten"
+   },
+   {
+    "nr": "12",
+    "titel": "Einrichtungen",
+    "seite": 16,
+    "stelle": "§ 12 Einrichtungen"
+   },
+   {
+    "nr": "13",
+    "titel": "Mitglieder und Angehörige",
+    "seite": 16,
+    "stelle": "§ 13 Mitglieder und Angehörige"
+   },
+   {
+    "nr": "13a",
+    "titel": "Vertretung der Belange studentischer Hilfskräfte",
+    "seite": 16,
+    "stelle": "§ 13a Vertretung der Belange studentischer Hilfskräfte"
+   },
+   {
+    "nr": "14",
+    "titel": "Allgemeine Regeln für die Hochschulselbstverwaltung und die Gremien",
+    "seite": 17,
+    "stelle": "§ 14 Allgemeine Regeln für die Hochschulselbstverwaltung und die Gremien"
+   },
+   {
+    "nr": "15",
+    "titel": "Verfahrensregeln für Gremien",
+    "seite": 18,
+    "stelle": "§ 15 Verfahrensregeln für Gremien"
+   },
+   {
+    "nr": "16",
+    "titel": "Verkündungsblatt",
+    "seite": 19,
+    "stelle": "§ 16 Verkündungsblatt"
+   },
+   {
+    "nr": "17",
+    "titel": "Jahresabschluss",
+    "seite": 19,
+    "stelle": "§ 17 Jahresabschluss"
+   },
+   {
+    "nr": "18",
+    "titel": "Anpassung internen Rechts",
+    "seite": 19,
+    "stelle": "§ 18 Anpassung internen Rechts"
+   },
+   {
+    "nr": "19",
+    "titel": "(gestrichen)",
+    "seite": 19,
+    "stelle": "§ 19 (gestrichen)"
+   },
+   {
+    "nr": "20",
+    "titel": "Inkrafttreten",
+    "seite": 19,
+    "stelle": "§ 20 Inkrafttreten"
+   }
+  ],
+  "haertefall": [
+   {
+    "nr": "1",
+    "titel": "Antrag",
+    "seite": 2,
+    "stelle": "§ 1 Antrag"
+   },
+   {
+    "nr": "2",
+    "titel": "Fristen",
+    "seite": 2,
+    "stelle": "§ 2 Fristen"
+   },
+   {
+    "nr": "3",
+    "titel": "Bedarf",
+    "seite": 2,
+    "stelle": "§ 3 Bedarf"
+   },
+   {
+    "nr": "4",
+    "titel": "Einkommen",
+    "seite": 4,
+    "stelle": "§ 4 Einkommen"
+   },
+   {
+    "nr": "5",
+    "titel": "Entscheidung",
+    "seite": 4,
+    "stelle": "§ 5 Entscheidung"
+   },
+   {
+    "nr": "6",
+    "titel": "Widerspruch",
+    "seite": 5,
+    "stelle": "§ 6 Widerspruch"
+   },
+   {
+    "nr": "7",
+    "titel": "Inkrafttreten und Außerkrafttreten",
+    "seite": 5,
+    "stelle": "§ 7 Inkrafttreten und Außerkrafttreten"
+   }
+  ],
+  "hg": [
+   {
+    "nr": "2",
+    "titel": "Rechtsstellung",
+    "seite": 13,
+    "stelle": "§ 2 Rechtsstellung"
+   },
+   {
+    "nr": "3",
+    "titel": "Aufgaben",
+    "seite": 14,
+    "stelle": "§ 3 Aufgaben"
+   },
+   {
+    "nr": "4",
+    "titel": "Freiheit in Wissenschaft, Forschung, Lehre und Studium; gute wissenschaftliche",
+    "seite": 16,
+    "stelle": "§ 4 Freiheit in Wissenschaft, Forschung, Lehre und Studium; gute wissenschaftliche"
+   },
+   {
+    "nr": "5",
+    "titel": "Finanzierung und Wirtschaftsführung",
+    "seite": 17,
+    "stelle": "§ 5 Finanzierung und Wirtschaftsführung"
+   },
+   {
+    "nr": "6",
+    "titel": "Strategische Ziele; Hochschulverträge",
+    "seite": 19,
+    "stelle": "§ 6 Strategische Ziele; Hochschulverträge"
+   },
+   {
+    "nr": "7",
+    "titel": "Qualitätssicherung durch Akkreditierung und Evaluation",
+    "seite": 20,
+    "stelle": "§ 7 Qualitätssicherung durch Akkreditierung und Evaluation"
+   },
+   {
+    "nr": "8",
+    "titel": "Berichtswesen, Datenschutz, Datenverarbeitung",
+    "seite": 21,
+    "stelle": "§ 8 Berichtswesen, Datenschutz, Datenverarbeitung"
+   },
+   {
+    "nr": "8a",
+    "titel": "Digitalisierung in der Hochschule",
+    "seite": 23,
+    "stelle": "§ 8a Digitalisierung in der Hochschule"
+   },
+   {
+    "nr": "8b",
+    "titel": "Informations- und Cybersicherheit",
+    "seite": 25,
+    "stelle": "§ 8b Informations- und Cybersicherheit"
+   },
+   {
+    "nr": "8c",
+    "titel": "Digitale Hochschule NRW",
+    "seite": 26,
+    "stelle": "§ 8c Digitale Hochschule NRW"
+   },
+   {
+    "nr": "9",
+    "titel": "Mitglieder und Angehörige",
+    "seite": 27,
+    "stelle": "§ 9 Mitglieder und Angehörige"
+   },
+   {
+    "nr": "10",
+    "titel": "Rechte und Pflichten der Mitglieder und Angehörigen",
+    "seite": 28,
+    "stelle": "§ 10 Rechte und Pflichten der Mitglieder und Angehörigen"
+   },
+   {
+    "nr": "11",
+    "titel": "Zusammensetzung der Gremien",
+    "seite": 29,
+    "stelle": "§ 11 Zusammensetzung der Gremien"
+   },
+   {
+    "nr": "11a",
+    "titel": "Mitgliederinitiative",
+    "seite": 31,
+    "stelle": "§ 11a Mitgliederinitiative"
+   },
+   {
+    "nr": "11b",
+    "titel": "Geschlechtergerechte Zusammensetzung von Gremien",
+    "seite": 31,
+    "stelle": "§ 11b Geschlechtergerechte Zusammensetzung von Gremien"
+   },
+   {
+    "nr": "12",
+    "titel": "Verfahrensgrundsätze",
+    "seite": 33,
+    "stelle": "§ 12 Verfahrensgrundsätze"
+   },
+   {
+    "nr": "13",
+    "titel": "Wahlen zu den Gremien",
+    "seite": 34,
+    "stelle": "§ 13 Wahlen zu den Gremien"
+   },
+   {
+    "nr": "14",
+    "titel": "Zentrale Organe",
+    "seite": 36,
+    "stelle": "§ 14 Zentrale Organe"
+   },
+   {
+    "nr": "15",
+    "titel": "Rektorat",
+    "seite": 36,
+    "stelle": "§ 15 Rektorat"
+   },
+   {
+    "nr": "16",
+    "titel": "Aufgaben und Befugnisse des Rektorats",
+    "seite": 37,
+    "stelle": "§ 16 Aufgaben und Befugnisse des Rektorats"
+   },
+   {
+    "nr": "17",
+    "titel": "Wahl der Mitglieder des Rektorats; Abwahl durch die Hochschulwahlversammlung",
+    "seite": 38,
+    "stelle": "§ 17 Wahl der Mitglieder des Rektorats; Abwahl durch die Hochschulwahlversammlung"
+   },
+   {
+    "nr": "17a",
+    "titel": "Abwahl der Mitglieder des Rektorats durch die Hochschullehrerinnen und Hochschullehrer",
+    "seite": 39,
+    "stelle": "§ 17a Abwahl der Mitglieder des Rektorats durch die Hochschullehrerinnen und Hochschullehrer"
+   },
+   {
+    "nr": "18",
+    "titel": "Die Rektorin oder der Rektor",
+    "seite": 41,
+    "stelle": "§ 18 Die Rektorin oder der Rektor"
+   },
+   {
+    "nr": "19",
+    "titel": "Die Kanzlerin oder der Kanzler",
+    "seite": 41,
+    "stelle": "§ 19 Die Kanzlerin oder der Kanzler"
+   },
+   {
+    "nr": "20",
+    "titel": "Die Rechtsstellung der hauptberuflichen Mitglieder des Rektorats",
+    "seite": 42,
+    "stelle": "§ 20 Die Rechtsstellung der hauptberuflichen Mitglieder des Rektorats"
+   },
+   {
+    "nr": "21",
+    "titel": "Hochschulrat",
+    "seite": 43,
+    "stelle": "§ 21 Hochschulrat"
+   },
+   {
+    "nr": "22",
+    "titel": "Senat",
+    "seite": 46,
+    "stelle": "§ 22 Senat"
+   },
+   {
+    "nr": "22a",
+    "titel": "Hochschulwahlversammlung",
+    "seite": 47,
+    "stelle": "§ 22a Hochschulwahlversammlung"
+   },
+   {
+    "nr": "22b",
+    "titel": "Hochschulkonferenz",
+    "seite": 48,
+    "stelle": "§ 22b Hochschulkonferenz"
+   },
+   {
+    "nr": "23",
+    "titel": "Fachbereichskonferenz",
+    "seite": 48,
+    "stelle": "§ 23 Fachbereichskonferenz"
+   },
+   {
+    "nr": "24",
+    "titel": "Gleichstellungsbeauftragte; gleichstellungsbezogene Mittelvergabe",
+    "seite": 49,
+    "stelle": "§ 24 Gleichstellungsbeauftragte; gleichstellungsbezogene Mittelvergabe"
+   },
+   {
+    "nr": "25",
+    "titel": "Hochschulverwaltung",
+    "seite": 50,
+    "stelle": "§ 25 Hochschulverwaltung"
+   },
+   {
+    "nr": "26",
+    "titel": "Die Binneneinheiten der Hochschule",
+    "seite": 50,
+    "stelle": "§ 26 Die Binneneinheiten der Hochschule"
+   },
+   {
+    "nr": "27",
+    "titel": "Dekanin oder Dekan",
+    "seite": 51,
+    "stelle": "§ 27 Dekanin oder Dekan"
+   },
+   {
+    "nr": "28",
+    "titel": "Fachbereichsrat; Studienbeirat",
+    "seite": 53,
+    "stelle": "§ 28 Fachbereichsrat; Studienbeirat"
+   },
+   {
+    "nr": "29",
+    "titel": "Wissenschaftliche Einrichtungen und Betriebseinheiten; Bibliotheksgebühren; Einrichtungen",
+    "seite": 54,
+    "stelle": "§ 29 Wissenschaftliche Einrichtungen und Betriebseinheiten; Bibliotheksgebühren; Einrichtungen"
+   },
+   {
+    "nr": "30",
+    "titel": "Lehrerinnen- und Lehrerbildung",
+    "seite": 55,
+    "stelle": "§ 30 Lehrerinnen- und Lehrerbildung"
+   },
+   {
+    "nr": "31",
+    "titel": "Fachbereich Medizin",
+    "seite": 56,
+    "stelle": "§ 31 Fachbereich Medizin"
+   },
+   {
+    "nr": "31a",
+    "titel": "Universitätsklinikum",
+    "seite": 58,
+    "stelle": "§ 31a Universitätsklinikum"
+   },
+   {
+    "nr": "31b",
+    "titel": "Finanzierung",
+    "seite": 61,
+    "stelle": "§ 31b Finanzierung"
+   },
+   {
+    "nr": "31c",
+    "titel": "Erfindungen im Bereich der Universitätsmedizin",
+    "seite": 62,
+    "stelle": "§ 31c Erfindungen im Bereich der Universitätsmedizin"
+   },
+   {
+    "nr": "32",
+    "titel": "Medizinische Einrichtungen außerhalb der Hochschule",
+    "seite": 63,
+    "stelle": "§ 32 Medizinische Einrichtungen außerhalb der Hochschule"
+   },
+   {
+    "nr": "33",
+    "titel": "Beamtinnen und Beamte der Hochschule",
+    "seite": 64,
+    "stelle": "§ 33 Beamtinnen und Beamte der Hochschule"
+   },
+   {
+    "nr": "34",
+    "titel": "Arbeitnehmerinnen und Arbeitnehmer der Hochschule",
+    "seite": 65,
+    "stelle": "§ 34 Arbeitnehmerinnen und Arbeitnehmer der Hochschule"
+   },
+   {
+    "nr": "35",
+    "titel": "Dienstaufgaben der Hochschullehrerinnen und Hochschullehrer",
+    "seite": 66,
+    "stelle": "§ 35 Dienstaufgaben der Hochschullehrerinnen und Hochschullehrer"
+   },
+   {
+    "nr": "36",
+    "titel": "Einstellungsvoraussetzungen für Hochschullehrerinnen und Hochschullehrer",
+    "seite": 68,
+    "stelle": "§ 36 Einstellungsvoraussetzungen für Hochschullehrerinnen und Hochschullehrer"
+   },
+   {
+    "nr": "37",
+    "titel": "Berufung von Hochschullehrerinnen und Hochschullehrern",
+    "seite": 69,
+    "stelle": "§ 37 Berufung von Hochschullehrerinnen und Hochschullehrern"
+   },
+   {
+    "nr": "37a",
+    "titel": "Gewährleistung der Chancengerechtigkeit von Frauen und Männern bei der Berufung von",
+    "seite": 70,
+    "stelle": "§ 37a Gewährleistung der Chancengerechtigkeit von Frauen und Männern bei der Berufung von"
+   },
+   {
+    "nr": "38",
+    "titel": "Berufungsverfahren",
+    "seite": 71,
+    "stelle": "§ 38 Berufungsverfahren"
+   },
+   {
+    "nr": "38a",
+    "titel": "Tenure Track",
+    "seite": 73,
+    "stelle": "§ 38a Tenure Track"
+   },
+   {
+    "nr": "38b",
+    "titel": "Tandemprofessur",
+    "seite": 74,
+    "stelle": "§ 38b Tandemprofessur"
+   },
+   {
+    "nr": "39",
+    "titel": "Dienstrechtliche Stellung der Hochschullehrerinnen und Hochschullehrer",
+    "seite": 75,
+    "stelle": "§ 39 Dienstrechtliche Stellung der Hochschullehrerinnen und Hochschullehrer"
+   },
+   {
+    "nr": "39a",
+    "titel": "Höchstaltersgrenze für die Einstellung in ein Beamtenverhältnis",
+    "seite": 77,
+    "stelle": "§ 39a Höchstaltersgrenze für die Einstellung in ein Beamtenverhältnis"
+   },
+   {
+    "nr": "39b",
+    "titel": "Gemeinsame Berufungen mit außeruniversitären Forschungseinrichtungen",
+    "seite": 78,
+    "stelle": "§ 39b Gemeinsame Berufungen mit außeruniversitären Forschungseinrichtungen"
+   },
+   {
+    "nr": "40",
+    "titel": "Freistellung und Beurlaubung",
+    "seite": 79,
+    "stelle": "§ 40 Freistellung und Beurlaubung"
+   },
+   {
+    "nr": "40a",
+    "titel": "Freistellung wegen Unternehmensgründungen",
+    "seite": 80,
+    "stelle": "§ 40a Freistellung wegen Unternehmensgründungen"
+   },
+   {
+    "nr": "41",
+    "titel": "Außerplanmäßige Professorinnen und Professoren, Honorarprofessorinnen und Honorarprofessoren",
+    "seite": 81,
+    "stelle": "§ 41 Außerplanmäßige Professorinnen und Professoren, Honorarprofessorinnen und Honorarprofessoren"
+   },
+   {
+    "nr": "42",
+    "titel": "Lehrkräfte für besondere Aufgaben",
+    "seite": 81,
+    "stelle": "§ 42 Lehrkräfte für besondere Aufgaben"
+   },
+   {
+    "nr": "43",
+    "titel": "Lehrbeauftragte",
+    "seite": 82,
+    "stelle": "§ 43 Lehrbeauftragte"
+   },
+   {
+    "nr": "44",
+    "titel": "Wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter an Universitäten",
+    "seite": 82,
+    "stelle": "§ 44 Wissenschaftliche und künstlerische Mitarbeiterinnen und Mitarbeiter an Universitäten"
+   },
+   {
+    "nr": "45",
+    "titel": "Wissenschaftliche Mitarbeiterinnen und Mitarbeiter an Hochschulen für angewandte Wissenschaften",
+    "seite": 85,
+    "stelle": "§ 45 Wissenschaftliche Mitarbeiterinnen und Mitarbeiter an Hochschulen für angewandte Wissenschaften"
+   },
+   {
+    "nr": "46",
+    "titel": "Wissenschaftliche und künstlerische Hilfskräfte",
+    "seite": 86,
+    "stelle": "§ 46 Wissenschaftliche und künstlerische Hilfskräfte"
+   },
+   {
+    "nr": "46a",
+    "titel": "Vertretung der Belange studentischer Hilfskräfte",
+    "seite": 86,
+    "stelle": "§ 46a Vertretung der Belange studentischer Hilfskräfte"
+   },
+   {
+    "nr": "47",
+    "titel": "Mitarbeiterinnen und Mitarbeiter in Technik und Verwaltung",
+    "seite": 87,
+    "stelle": "§ 47 Mitarbeiterinnen und Mitarbeiter in Technik und Verwaltung"
+   },
+   {
+    "nr": "48",
+    "titel": "Einschreibung",
+    "seite": 87,
+    "stelle": "§ 48 Einschreibung"
+   },
+   {
+    "nr": "49",
+    "titel": "Zugang zum Hochschulstudium",
+    "seite": 90,
+    "stelle": "§ 49 Zugang zum Hochschulstudium"
+   },
+   {
+    "nr": "50",
+    "titel": "Einschreibungshindernisse",
+    "seite": 92,
+    "stelle": "§ 50 Einschreibungshindernisse"
+   },
+   {
+    "nr": "51",
+    "titel": "Exmatrikulation",
+    "seite": 93,
+    "stelle": "§ 51 Exmatrikulation"
+   },
+   {
+    "nr": "51a",
+    "titel": "Ordnungsverstöße; Ordnungsmaßnahmen",
+    "seite": 94,
+    "stelle": "§ 51a Ordnungsverstöße; Ordnungsmaßnahmen"
+   },
+   {
+    "nr": "52",
+    "titel": "Zweithörerinnen und Zweithörer, Gasthörerinnen und Gasthörer",
+    "seite": 96,
+    "stelle": "§ 52 Zweithörerinnen und Zweithörer, Gasthörerinnen und Gasthörer"
+   },
+   {
+    "nr": "52a",
+    "titel": "Europäische und internationale Kooperationen; Internationalstudierende",
+    "seite": 97,
+    "stelle": "§ 52a Europäische und internationale Kooperationen; Internationalstudierende"
+   },
+   {
+    "nr": "53",
+    "titel": "Studierendenschaft",
+    "seite": 97,
+    "stelle": "§ 53 Studierendenschaft"
+   },
+   {
+    "nr": "54",
+    "titel": "Studierendenparlament",
+    "seite": 99,
+    "stelle": "§ 54 Studierendenparlament"
+   },
+   {
+    "nr": "55",
+    "titel": "Allgemeiner Studierendenausschuss",
+    "seite": 100,
+    "stelle": "§ 55 Allgemeiner Studierendenausschuss"
+   },
+   {
+    "nr": "56",
+    "titel": "Fachschaften",
+    "seite": 101,
+    "stelle": "§ 56 Fachschaften"
+   },
+   {
+    "nr": "57",
+    "titel": "Ordnung des Vermögens und des Haushalts",
+    "seite": 101,
+    "stelle": "§ 57 Ordnung des Vermögens und des Haushalts"
+   },
+   {
+    "nr": "58",
+    "titel": "Ziel von Lehre und Studium, Lehrangebot",
+    "seite": 102,
+    "stelle": "§ 58 Ziel von Lehre und Studium, Lehrangebot"
+   },
+   {
+    "nr": "58a",
+    "titel": "Studienberatung; Studienverlaufsvereinbarung",
+    "seite": 103,
+    "stelle": "§ 58a Studienberatung; Studienverlaufsvereinbarung"
+   },
+   {
+    "nr": "58b",
+    "titel": "Reformmodelle des Studiums",
+    "seite": 104,
+    "stelle": "§ 58b Reformmodelle des Studiums"
+   },
+   {
+    "nr": "59",
+    "titel": "Besuch von Lehrveranstaltungen",
+    "seite": 106,
+    "stelle": "§ 59 Besuch von Lehrveranstaltungen"
+   },
+   {
+    "nr": "60",
+    "titel": "Studiengänge",
+    "seite": 107,
+    "stelle": "§ 60 Studiengänge"
+   },
+   {
+    "nr": "60a",
+    "titel": "Studienangebote außerhalb eines Studienganges; Microcredentials",
+    "seite": 107,
+    "stelle": "§ 60a Studienangebote außerhalb eines Studienganges; Microcredentials"
+   },
+   {
+    "nr": "61",
+    "titel": "Regelstudienzeit",
+    "seite": 108,
+    "stelle": "§ 61 Regelstudienzeit"
+   },
+   {
+    "nr": "62",
+    "titel": "Wissenschaftliche und künstlerische Weiterbildung",
+    "seite": 109,
+    "stelle": "§ 62 Wissenschaftliche und künstlerische Weiterbildung"
+   },
+   {
+    "nr": "62a",
+    "titel": "Studium in Teilzeit; Teilzeitstudium",
+    "seite": 111,
+    "stelle": "§ 62a Studium in Teilzeit; Teilzeitstudium"
+   },
+   {
+    "nr": "62b",
+    "titel": "Vertretung der Belange von Studierenden mit Behinderungen oder chronischer Erkrankung",
+    "seite": 112,
+    "stelle": "§ 62b Vertretung der Belange von Studierenden mit Behinderungen oder chronischer Erkrankung"
+   },
+   {
+    "nr": "63",
+    "titel": "Prüfungen",
+    "seite": 113,
+    "stelle": "§ 63 Prüfungen"
+   },
+   {
+    "nr": "63a",
+    "titel": "Anerkennung von Prüfungsleistungen und Studienabschlüssen",
+    "seite": 114,
+    "stelle": "§ 63a Anerkennung von Prüfungsleistungen und Studienabschlüssen"
+   },
+   {
+    "nr": "64",
+    "titel": "Prüfungsordnungen",
+    "seite": 116,
+    "stelle": "§ 64 Prüfungsordnungen"
+   },
+   {
+    "nr": "65",
+    "titel": "Prüferinnen und Prüfer",
+    "seite": 119,
+    "stelle": "§ 65 Prüferinnen und Prüfer"
+   },
+   {
+    "nr": "66",
+    "titel": "Hochschulgrade, Leistungszeugnis",
+    "seite": 120,
+    "stelle": "§ 66 Hochschulgrade, Leistungszeugnis"
+   },
+   {
+    "nr": "67",
+    "titel": "Promotion",
+    "seite": 123,
+    "stelle": "§ 67 Promotion"
+   },
+   {
+    "nr": "67a",
+    "titel": "Kooperative Promotion",
+    "seite": 124,
+    "stelle": "§ 67a Kooperative Promotion"
+   },
+   {
+    "nr": "67b",
+    "titel": "Promotionskolleg für angewandte Forschung der Hochschulen für angewandte",
+    "seite": 125,
+    "stelle": "§ 67b Promotionskolleg für angewandte Forschung der Hochschulen für angewandte"
+   },
+   {
+    "nr": "68",
+    "titel": "Habilitation",
+    "seite": 126,
+    "stelle": "§ 68 Habilitation"
+   },
+   {
+    "nr": "69",
+    "titel": "Verleihung und Führung von Graden und von Bezeichnungen",
+    "seite": 127,
+    "stelle": "§ 69 Verleihung und Führung von Graden und von Bezeichnungen"
+   },
+   {
+    "nr": "70",
+    "titel": "Aufgaben und Koordinierung der Forschung, Veröffentlichung",
+    "seite": 129,
+    "stelle": "§ 70 Aufgaben und Koordinierung der Forschung, Veröffentlichung"
+   },
+   {
+    "nr": "71",
+    "titel": "Forschung mit Mitteln Dritter",
+    "seite": 130,
+    "stelle": "§ 71 Forschung mit Mitteln Dritter"
+   },
+   {
+    "nr": "71a",
+    "titel": "Transparenz bei der Forschung mit Mitteln Dritter",
+    "seite": 131,
+    "stelle": "§ 71a Transparenz bei der Forschung mit Mitteln Dritter"
+   },
+   {
+    "nr": "71b",
+    "titel": "Förderung von Ausgründungen",
+    "seite": 132,
+    "stelle": "§ 71b Förderung von Ausgründungen"
+   },
+   {
+    "nr": "72",
+    "titel": "Übersicht über Formen hochschulischer Bildung",
+    "seite": 132,
+    "stelle": "§ 72 Übersicht über Formen hochschulischer Bildung"
+   },
+   {
+    "nr": "73",
+    "titel": "Voraussetzungen der Anerkennung",
+    "seite": 133,
+    "stelle": "§ 73 Voraussetzungen der Anerkennung"
+   },
+   {
+    "nr": "74",
+    "titel": "Anerkennungsverfahren; Akkreditierungsverfahren; Gebühren; Kostentragung",
+    "seite": 135,
+    "stelle": "§ 74 Anerkennungsverfahren; Akkreditierungsverfahren; Gebühren; Kostentragung"
+   },
+   {
+    "nr": "75",
+    "titel": "Folgen der Anerkennung",
+    "seite": 137,
+    "stelle": "§ 75 Folgen der Anerkennung"
+   },
+   {
+    "nr": "76",
+    "titel": "Kirchliche Hochschulen",
+    "seite": 139,
+    "stelle": "§ 76 Kirchliche Hochschulen"
+   },
+   {
+    "nr": "77",
+    "titel": "Aufsicht über nichtstaatliche Hochschulen",
+    "seite": 140,
+    "stelle": "§ 77 Aufsicht über nichtstaatliche Hochschulen"
+   },
+   {
+    "nr": "78",
+    "titel": "Aufhebung und Erlöschen der staatlichen Anerkennung",
+    "seite": 141,
+    "stelle": "§ 78 Aufhebung und Erlöschen der staatlichen Anerkennung"
+   },
+   {
+    "nr": "79",
+    "titel": "Zulässiger und unzulässiger Betrieb von Hochschulen; Informationspflichten;",
+    "seite": 142,
+    "stelle": "§ 79 Zulässiger und unzulässiger Betrieb von Hochschulen; Informationspflichten;"
+   },
+   {
+    "nr": "80",
+    "titel": "Niederlassungen von Hochschulen",
+    "seite": 143,
+    "stelle": "§ 80 Niederlassungen von Hochschulen"
+   },
+   {
+    "nr": "81",
+    "titel": "Franchising mit Hochschulen im europäischen Hochschulraum",
+    "seite": 144,
+    "stelle": "§ 81 Franchising mit Hochschulen im europäischen Hochschulraum"
+   },
+   {
+    "nr": "82",
+    "titel": "Franchising mit Hochschulen außerhalb der Europäischen Union",
+    "seite": 146,
+    "stelle": "§ 82 Franchising mit Hochschulen außerhalb der Europäischen Union"
+   },
+   {
+    "nr": "83",
+    "titel": "Ordnungswidrigkeiten",
+    "seite": 147,
+    "stelle": "§ 83 Ordnungswidrigkeiten"
+   },
+   {
+    "nr": "84",
+    "titel": "Sicherer und redlicher Hochschulraum",
+    "seite": 149,
+    "stelle": "§ 84 Sicherer und redlicher Hochschulraum"
+   },
+   {
+    "nr": "85",
+    "titel": "Sicherheit in der Hochschule; Ansprechpersonen",
+    "seite": 150,
+    "stelle": "§ 85 Sicherheit in der Hochschule; Ansprechpersonen"
+   },
+   {
+    "nr": "86",
+    "titel": "Redlichkeitsverstöße und Redlichkeitsmaßnahmen",
+    "seite": 151,
+    "stelle": "§ 86 Redlichkeitsverstöße und Redlichkeitsmaßnahmen"
+   },
+   {
+    "nr": "87",
+    "titel": "Anwendungsbereich, Integritätsverstöße und Integritätsmaßnahmen",
+    "seite": 154,
+    "stelle": "§ 87 Anwendungsbereich, Integritätsverstöße und Integritätsmaßnahmen"
+   },
+   {
+    "nr": "88",
+    "titel": "Redlichkeits- und Integritätsverfahren",
+    "seite": 156,
+    "stelle": "§ 88 Redlichkeits- und Integritätsverfahren"
+   },
+   {
+    "nr": "89",
+    "titel": "Zusammenarbeit im Redlichkeits- und Integritätsverfahren; Täter-Opfer-Ausgleich",
+    "seite": 157,
+    "stelle": "§ 89 Zusammenarbeit im Redlichkeits- und Integritätsverfahren; Täter-Opfer-Ausgleich"
+   },
+   {
+    "nr": "90",
+    "titel": "Rechte der verletzten Person",
+    "seite": 157,
+    "stelle": "§ 90 Rechte der verletzten Person"
+   },
+   {
+    "nr": "91",
+    "titel": "Kosten und Auslagen der verletzten Person",
+    "seite": 159,
+    "stelle": "§ 91 Kosten und Auslagen der verletzten Person"
+   },
+   {
+    "nr": "92",
+    "titel": "Hinweisgeberschutz; Auskünfte",
+    "seite": 160,
+    "stelle": "§ 92 Hinweisgeberschutz; Auskünfte"
+   },
+   {
+    "nr": "93",
+    "titel": "Sicherheit im Universitätsklinikum",
+    "seite": 161,
+    "stelle": "§ 93 Sicherheit im Universitätsklinikum"
+   },
+   {
+    "nr": "94",
+    "titel": "Verhältnis zum Disziplinarrecht",
+    "seite": 162,
+    "stelle": "§ 94 Verhältnis zum Disziplinarrecht"
+   },
+   {
+    "nr": "95",
+    "titel": "Bürokratieabbau durch Zusammenarbeit im Disziplinarverfahren",
+    "seite": 162,
+    "stelle": "§ 95 Bürokratieabbau durch Zusammenarbeit im Disziplinarverfahren"
+   },
+   {
+    "nr": "96",
+    "titel": "Sonderregelung betreffend die Kürzung der Dienstbezüge",
+    "seite": 163,
+    "stelle": "§ 96 Sonderregelung betreffend die Kürzung der Dienstbezüge"
+   },
+   {
+    "nr": "97",
+    "titel": "Sonderregelung betreffend die Zurückstufung",
+    "seite": 163,
+    "stelle": "§ 97 Sonderregelung betreffend die Zurückstufung"
+   },
+   {
+    "nr": "99",
+    "titel": "Hochschulische Gefahrenabwehr bei dem Verdacht eines studentischen Ordnungsverstoßes",
+    "seite": 165,
+    "stelle": "§ 99 Hochschulische Gefahrenabwehr bei dem Verdacht eines studentischen Ordnungsverstoßes"
+   },
+   {
+    "nr": "100",
+    "titel": "Verhältnismäßigkeit bei der Gefahrenabwehr; Aufhebung",
+    "seite": 166,
+    "stelle": "§ 100 Verhältnismäßigkeit bei der Gefahrenabwehr; Aufhebung"
+   },
+   {
+    "nr": "101",
+    "titel": "Aufsicht über staatlich getragene Hochschulen",
+    "seite": 166,
+    "stelle": "§ 101 Aufsicht über staatlich getragene Hochschulen"
+   },
+   {
+    "nr": "103",
+    "titel": "Errichtung juristischer Personen des öffentlichen Rechts durch Hochschulen",
+    "seite": 170,
+    "stelle": "§ 103 Errichtung juristischer Personen des öffentlichen Rechts durch Hochschulen"
+   },
+   {
+    "nr": "104",
+    "titel": "Besondere Vorschriften betreffend die Fernuniversität in Hagen",
+    "seite": 172,
+    "stelle": "§ 104 Besondere Vorschriften betreffend die Fernuniversität in Hagen"
+   },
+   {
+    "nr": "105",
+    "titel": "Landesarbeitsgemeinschaft der Schwerbehindertenvertretungen",
+    "seite": 173,
+    "stelle": "§ 105 Landesarbeitsgemeinschaft der Schwerbehindertenvertretungen"
+   },
+   {
+    "nr": "106",
+    "titel": "Studium eines Erweiterungsfaches nach abgeschlossenem Lehramtsstudium",
+    "seite": 174,
+    "stelle": "§ 106 Studium eines Erweiterungsfaches nach abgeschlossenem Lehramtsstudium"
+   },
+   {
+    "nr": "107",
+    "titel": "Überleitung des wissenschaftlichen Personals",
+    "seite": 175,
+    "stelle": "§ 107 Überleitung des wissenschaftlichen Personals"
+   },
+   {
+    "nr": "108",
+    "titel": "Mitgliedschaftsrechtliche Sonderregelungen",
+    "seite": 176,
+    "stelle": "§ 108 Mitgliedschaftsrechtliche Sonderregelungen"
+   },
+   {
+    "nr": "109",
+    "titel": "Kirchenverträge, kirchliche Mitwirkung bei Stellenbesetzung und Studiengängen",
+    "seite": 177,
+    "stelle": "§ 109 Kirchenverträge, kirchliche Mitwirkung bei Stellenbesetzung und Studiengängen"
+   },
+   {
+    "nr": "110",
+    "titel": "Zuschüsse",
+    "seite": 178,
+    "stelle": "§ 110 Zuschüsse"
+   },
+   {
+    "nr": "111",
+    "titel": "Deutsche Hochschule der Polizei",
+    "seite": 178,
+    "stelle": "§ 111 Deutsche Hochschule der Polizei"
+   },
+   {
+    "nr": "112",
+    "titel": "Ministerium; Verwaltungsvorschriften; Geltung von Gesetzen",
+    "seite": 179,
+    "stelle": "§ 112 Ministerium; Verwaltungsvorschriften; Geltung von Gesetzen"
+   },
+   {
+    "nr": "113",
+    "titel": "Hochschulbetrieb im Falle einer Epidemie, einer Großeinsatzlage oder einer Katastrophe",
+    "seite": 180,
+    "stelle": "§ 113 Hochschulbetrieb im Falle einer Epidemie, einer Großeinsatzlage oder einer Katastrophe"
+   },
+   {
+    "nr": "114",
+    "titel": "Regelung betreffend die Finanzströme zwischen dem Land und den verselbständigten Hochschulen",
+    "seite": 182,
+    "stelle": "§ 114 Regelung betreffend die Finanzströme zwischen dem Land und den verselbständigten Hochschulen"
+   },
+   {
+    "nr": "115",
+    "titel": "Regelung betreffend Zuweisung von Leistungen zur ausschließlichen Wahrnehmung",
+    "seite": 183,
+    "stelle": "§ 115 Regelung betreffend Zuweisung von Leistungen zur ausschließlichen Wahrnehmung"
+   },
+   {
+    "nr": "116",
+    "titel": "Inkrafttreten, Übergangsregelungen",
+    "seite": 184,
+    "stelle": "§ 116 Inkrafttreten, Übergangsregelungen"
+   }
+  ],
+  "satzung": [
+   {
+    "nr": "1",
+    "titel": "Begriffsbestimmung und Rechtsstellung",
+    "seite": 4,
+    "stelle": "§ 1 Begriffsbestimmung und Rechtsstellung"
+   },
+   {
+    "nr": "2",
+    "titel": "Aufgaben",
+    "seite": 4,
+    "stelle": "§ 2 Aufgaben"
+   },
+   {
+    "nr": "3",
+    "titel": "Rechte und Pflichten der Mitglieder",
+    "seite": 5,
+    "stelle": "§ 3 Rechte und Pflichten der Mitglieder"
+   },
+   {
+    "nr": "4",
+    "titel": "Organe der Studierendenschaft",
+    "seite": 6,
+    "stelle": "§ 4 Organe der Studierendenschaft"
+   },
+   {
+    "nr": "5",
+    "titel": "Aufgaben",
+    "seite": 6,
+    "stelle": "§ 5 Aufgaben"
+   },
+   {
+    "nr": "6",
+    "titel": "Zusammensetzung und Wahl",
+    "seite": 7,
+    "stelle": "§ 6 Zusammensetzung und Wahl"
+   },
+   {
+    "nr": "7",
+    "titel": "Zusammentritt und Wahlperiode",
+    "seite": 8,
+    "stelle": "§ 7 Zusammentritt und Wahlperiode"
+   },
+   {
+    "nr": "8",
+    "titel": "Ausscheiden und Nachrücken von Mitgliedern des",
+    "seite": 8,
+    "stelle": "§ 8 Ausscheiden und Nachrücken von Mitgliedern des"
+   },
+   {
+    "nr": "9",
+    "titel": "Rechte und Pflichten der Mitglieder des Studierendenparlaments",
+    "seite": 8,
+    "stelle": "§ 9 Rechte und Pflichten der Mitglieder des Studierendenparlaments"
+   },
+   {
+    "nr": "10",
+    "titel": "Besondere Verfahrensregelungen für das Studierendenparlament",
+    "seite": 9,
+    "stelle": "§ 10 Besondere Verfahrensregelungen für das Studierendenparlament"
+   },
+   {
+    "nr": "11",
+    "titel": "Präsidium",
+    "seite": 9,
+    "stelle": "§ 11 Präsidium"
+   },
+   {
+    "nr": "12",
+    "titel": "Ausschüsse und Kommissionen",
+    "seite": 10,
+    "stelle": "§ 12 Ausschüsse und Kommissionen"
+   },
+   {
+    "nr": "13",
+    "titel": "Haushaltsausschuss",
+    "seite": 11,
+    "stelle": "§ 13 Haushaltsausschuss"
+   },
+   {
+    "nr": "14",
+    "titel": "Rechnungsprüfungsausschuss",
+    "seite": 11,
+    "stelle": "§ 14 Rechnungsprüfungsausschuss"
+   },
+   {
+    "nr": "15",
+    "titel": "Hilfsfondausschuss",
+    "seite": 12,
+    "stelle": "§ 15 Hilfsfondausschuss"
+   },
+   {
+    "nr": "16",
+    "titel": "Wahlkommission",
+    "seite": 12,
+    "stelle": "§ 16 Wahlkommission"
+   },
+   {
+    "nr": "17",
+    "titel": "Satzungskommission",
+    "seite": 12,
+    "stelle": "§ 17 Satzungskommission"
+   },
+   {
+    "nr": "18",
+    "titel": "Auflösung des Studierendenparlaments",
+    "seite": 13,
+    "stelle": "§ 18 Auflösung des Studierendenparlaments"
+   },
+   {
+    "nr": "19",
+    "titel": "Archivierung",
+    "seite": 13,
+    "stelle": "§ 19 Archivierung"
+   },
+   {
+    "nr": "20",
+    "titel": "Aufgaben",
+    "seite": 13,
+    "stelle": "§ 20 Aufgaben"
+   },
+   {
+    "nr": "21",
+    "titel": "Referent*innen",
+    "seite": 13,
+    "stelle": "§ 21 Referent*innen"
+   },
+   {
+    "nr": "22",
+    "titel": "Wahl",
+    "seite": 14,
+    "stelle": "§ 22 Wahl"
+   },
+   {
+    "nr": "23",
+    "titel": "Amtszeit",
+    "seite": 14,
+    "stelle": "§ 23 Amtszeit"
+   },
+   {
+    "nr": "24",
+    "titel": "Rechte und Pflichten der AStA-Referent*innen",
+    "seite": 15,
+    "stelle": "§ 24 Rechte und Pflichten der AStA-Referent*innen"
+   },
+   {
+    "nr": "25",
+    "titel": "Besondere Verfahrensregelungen für den AStA",
+    "seite": 16,
+    "stelle": "§ 25 Besondere Verfahrensregelungen für den AStA"
+   },
+   {
+    "nr": "26",
+    "titel": "Gliederung der Studierendenschaft",
+    "seite": 16,
+    "stelle": "§ 26 Gliederung der Studierendenschaft"
+   },
+   {
+    "nr": "27",
+    "titel": "Aufgaben und Rechtsstellung",
+    "seite": 16,
+    "stelle": "§ 27 Aufgaben und Rechtsstellung"
+   },
+   {
+    "nr": "28",
+    "titel": "Organe und Gremien der Fachschaft",
+    "seite": 16,
+    "stelle": "§ 28 Organe und Gremien der Fachschaft"
+   },
+   {
+    "nr": "29",
+    "titel": "Fachschaftsrahmenordnung",
+    "seite": 17,
+    "stelle": "§ 29 Fachschaftsrahmenordnung"
+   },
+   {
+    "nr": "30",
+    "titel": "Fachschaftssatzung",
+    "seite": 17,
+    "stelle": "§ 30 Fachschaftssatzung"
+   },
+   {
+    "nr": "31",
+    "titel": "Fachschaftsrätekonferenz (FsRK)",
+    "seite": 17,
+    "stelle": "§ 31 Fachschaftsrätekonferenz (FsRK)"
+   },
+   {
+    "nr": "32",
+    "titel": "Die Fachschaftenbeauftragten (FsB)",
+    "seite": 18,
+    "stelle": "§ 32 Die Fachschaftenbeauftragten (FsB)"
+   },
+   {
+    "nr": "33",
+    "titel": "Autonome Referate",
+    "seite": 18,
+    "stelle": "§ 33 Autonome Referate"
+   },
+   {
+    "nr": "34",
+    "titel": "Studentische Arbeitsgruppen/Initiativgruppen",
+    "seite": 19,
+    "stelle": "§ 34 Studentische Arbeitsgruppen/Initiativgruppen"
+   },
+   {
+    "nr": "35",
+    "titel": "Urabstimmung",
+    "seite": 20,
+    "stelle": "§ 35 Urabstimmung"
+   },
+   {
+    "nr": "36",
+    "titel": "Vollversammlung",
+    "seite": 20,
+    "stelle": "§ 36 Vollversammlung"
+   },
+   {
+    "nr": "37",
+    "titel": "Grundsätze",
+    "seite": 21,
+    "stelle": "§ 37 Grundsätze"
+   },
+   {
+    "nr": "38",
+    "titel": "Beiträge",
+    "seite": 21,
+    "stelle": "§ 38 Beiträge"
+   },
+   {
+    "nr": "39",
+    "titel": "Haushaltsjahr",
+    "seite": 21,
+    "stelle": "§ 39 Haushaltsjahr"
+   },
+   {
+    "nr": "40",
+    "titel": "Aufwandsentschädigungen",
+    "seite": 21,
+    "stelle": "§ 40 Aufwandsentschädigungen"
+   },
+   {
+    "nr": "40a",
+    "titel": "Kurzfristige Anlage von Festgeldern",
+    "seite": 21,
+    "stelle": "§ 40a Kurzfristige Anlage von Festgeldern"
+   },
+   {
+    "nr": "40b",
+    "titel": "Haushaltsplan",
+    "seite": 22,
+    "stelle": "§ 40b Haushaltsplan"
+   },
+   {
+    "nr": "40c",
+    "titel": "Beratung des Haushaltsplanes",
+    "seite": 22,
+    "stelle": "§ 40c Beratung des Haushaltsplanes"
+   },
+   {
+    "nr": "40d",
+    "titel": "Beauftragung weiterer Referent*innen",
+    "seite": 22,
+    "stelle": "§ 40d Beauftragung weiterer Referent*innen"
+   },
+   {
+    "nr": "40e",
+    "titel": "Kassenführung",
+    "seite": 22,
+    "stelle": "§ 40e Kassenführung"
+   },
+   {
+    "nr": "40f",
+    "titel": "Rechnungslegung",
+    "seite": 23,
+    "stelle": "§ 40f Rechnungslegung"
+   },
+   {
+    "nr": "41",
+    "titel": "Geltungsbereich der Gemeinsamen Vorschriften",
+    "seite": 23,
+    "stelle": "§ 41 Geltungsbereich der Gemeinsamen Vorschriften"
+   },
+   {
+    "nr": "42",
+    "titel": "Einberufung und Sitzungsleitung",
+    "seite": 23,
+    "stelle": "§ 42 Einberufung und Sitzungsleitung"
+   },
+   {
+    "nr": "43",
+    "titel": "Öffentlichkeit und Transparenz",
+    "seite": 23,
+    "stelle": "§ 43 Öffentlichkeit und Transparenz"
+   },
+   {
+    "nr": "44",
+    "titel": "Beschlussfähigkeit",
+    "seite": 24,
+    "stelle": "§ 44 Beschlussfähigkeit"
+   },
+   {
+    "nr": "45",
+    "titel": "Antrags- und Rederecht",
+    "seite": 24,
+    "stelle": "§ 45 Antrags- und Rederecht"
+   },
+   {
+    "nr": "46",
+    "titel": "Beratungs- und Abstimmungsverfahren",
+    "seite": 24,
+    "stelle": "§ 46 Beratungs- und Abstimmungsverfahren"
+   },
+   {
+    "nr": "47",
+    "titel": "Mehrheiten",
+    "seite": 25,
+    "stelle": "§ 47 Mehrheiten"
+   },
+   {
+    "nr": "48",
+    "titel": "Wahlen",
+    "seite": 25,
+    "stelle": "§ 48 Wahlen"
+   },
+   {
+    "nr": "49",
+    "titel": "Aufgaben der Vorsitzenden der Organe und Gremien",
+    "seite": 27,
+    "stelle": "§ 49 Aufgaben der Vorsitzenden der Organe und Gremien"
+   },
+   {
+    "nr": "50",
+    "titel": "Elektronische Kommunikation und Hybrid-Formate",
+    "seite": 27,
+    "stelle": "§ 50 Elektronische Kommunikation und Hybrid-Formate"
+   },
+   {
+    "nr": "51",
+    "titel": "Umlaufverfahren",
+    "seite": 28,
+    "stelle": "§ 51 Umlaufverfahren"
+   },
+   {
+    "nr": "52",
+    "titel": "Dringlichkeitsentscheidung",
+    "seite": 29,
+    "stelle": "§ 52 Dringlichkeitsentscheidung"
+   },
+   {
+    "nr": "53",
+    "titel": "Geschäftsordnungen",
+    "seite": 29,
+    "stelle": "§ 53 Geschäftsordnungen"
+   },
+   {
+    "nr": "54",
+    "titel": "Ergänzungsordnungen",
+    "seite": 29,
+    "stelle": "§ 54 Ergänzungsordnungen"
+   },
+   {
+    "nr": "55",
+    "titel": "Veröffentlichung",
+    "seite": 30,
+    "stelle": "§ 55 Veröffentlichung"
+   },
+   {
+    "nr": "56",
+    "titel": "Satzungsänderung; Änderung einer Ergänzungsordnung",
+    "seite": 30,
+    "stelle": "§ 56 Satzungsänderung; Änderung einer Ergänzungsordnung"
+   },
+   {
+    "nr": "57",
+    "titel": "Übergangsbestimmungen",
+    "seite": 30,
+    "stelle": "§ 57 Übergangsbestimmungen"
+   },
+   {
+    "nr": "58",
+    "titel": "Inkrafttreten und Außerkrafttreten",
+    "seite": 31,
+    "stelle": "§ 58 Inkrafttreten und Außerkrafttreten"
+   }
+  ],
+  "stupa-go": [
+   {
+    "nr": "1",
+    "titel": "Aufgaben des Präsidium",
+    "seite": 1,
+    "stelle": "§ 1 Aufgaben des Präsidium"
+   },
+   {
+    "nr": "2",
+    "titel": "Vorbereitung der StuPa-Sitzungen",
+    "seite": 1,
+    "stelle": "§ 2 Vorbereitung der StuPa-Sitzungen"
+   },
+   {
+    "nr": "3",
+    "titel": "Anträge zur Tagesordnung",
+    "seite": 2,
+    "stelle": "§ 3 Anträge zur Tagesordnung"
+   },
+   {
+    "nr": "4",
+    "titel": "Einberufung von StuPa-Sitzungen",
+    "seite": 2,
+    "stelle": "§ 4 Einberufung von StuPa-Sitzungen"
+   },
+   {
+    "nr": "5",
+    "titel": "Nachhaltigkeit",
+    "seite": 2,
+    "stelle": "§ 5 Nachhaltigkeit"
+   },
+   {
+    "nr": "6",
+    "titel": "Beschlussfähigkeit",
+    "seite": 3,
+    "stelle": "§ 6 Beschlussfähigkeit"
+   },
+   {
+    "nr": "7",
+    "titel": "Dauer der StuPa-Sitzungen",
+    "seite": 3,
+    "stelle": "§ 7 Dauer der StuPa-Sitzungen"
+   },
+   {
+    "nr": "8",
+    "titel": "Eintritt in die Beratungen",
+    "seite": 4,
+    "stelle": "§ 8 Eintritt in die Beratungen"
+   },
+   {
+    "nr": "9",
+    "titel": "Leitung und Ordnung der Beratungen",
+    "seite": 4,
+    "stelle": "§ 9 Leitung und Ordnung der Beratungen"
+   },
+   {
+    "nr": "10",
+    "titel": "Mehrheiten und Sondervoten",
+    "seite": 5,
+    "stelle": "§ 10 Mehrheiten und Sondervoten"
+   },
+   {
+    "nr": "11",
+    "titel": "Abstimmungen",
+    "seite": 5,
+    "stelle": "§ 11 Abstimmungen"
+   },
+   {
+    "nr": "12",
+    "titel": "Meldung zur Geschäftsordnung",
+    "seite": 6,
+    "stelle": "§ 12 Meldung zur Geschäftsordnung"
+   },
+   {
+    "nr": "13",
+    "titel": "Schlussbestimmungen",
+    "seite": 7,
+    "stelle": "§ 13 Schlussbestimmungen"
+   }
+  ],
+  "stupa-wo": [
+   {
+    "nr": "1",
+    "titel": "Geltungsbereich",
+    "seite": 2,
+    "stelle": "§ 1 Geltungsbereich"
+   },
+   {
+    "nr": "2",
+    "titel": "Wahlgrundsätze und Wahlsystem",
+    "seite": 2,
+    "stelle": "§ 2 Wahlgrundsätze und Wahlsystem"
+   },
+   {
+    "nr": "3",
+    "titel": "Wahlrecht und Wählbarkeit",
+    "seite": 2,
+    "stelle": "§ 3 Wahlrecht und Wählbarkeit"
+   },
+   {
+    "nr": "4",
+    "titel": "Wahlorgane",
+    "seite": 2,
+    "stelle": "§ 4 Wahlorgane"
+   },
+   {
+    "nr": "5",
+    "titel": "Wähler*innenverzeichnis",
+    "seite": 3,
+    "stelle": "§ 5 Wähler*innenverzeichnis"
+   },
+   {
+    "nr": "6",
+    "titel": "Wahlbekanntmachung",
+    "seite": 4,
+    "stelle": "§ 6 Wahlbekanntmachung"
+   },
+   {
+    "nr": "7",
+    "titel": "Wahlvorschläge",
+    "seite": 5,
+    "stelle": "§ 7 Wahlvorschläge"
+   },
+   {
+    "nr": "8",
+    "titel": "Wahlwerbung",
+    "seite": 6,
+    "stelle": "§ 8 Wahlwerbung"
+   },
+   {
+    "nr": "9",
+    "titel": "Wahlzeitung",
+    "seite": 7,
+    "stelle": "§ 9 Wahlzeitung"
+   },
+   {
+    "nr": "10",
+    "titel": "Stimmzettel",
+    "seite": 7,
+    "stelle": "§ 10 Stimmzettel"
+   },
+   {
+    "nr": "11",
+    "titel": "Wahlverfahren in Sonderfällen",
+    "seite": 8,
+    "stelle": "§ 11 Wahlverfahren in Sonderfällen"
+   },
+   {
+    "nr": "12",
+    "titel": "Geltungsgebiete der Abschnitte II und III",
+    "seite": 8,
+    "stelle": "§ 12 Geltungsgebiete der Abschnitte II und III"
+   },
+   {
+    "nr": "13",
+    "titel": "Urnenwahl",
+    "seite": 8,
+    "stelle": "§ 13 Urnenwahl"
+   },
+   {
+    "nr": "14",
+    "titel": "Stimmabgabe bei Urnenwahl",
+    "seite": 8,
+    "stelle": "§ 14 Stimmabgabe bei Urnenwahl"
+   },
+   {
+    "nr": "15",
+    "titel": "Briefwahl bei Urnenwahl",
+    "seite": 9,
+    "stelle": "§ 15 Briefwahl bei Urnenwahl"
+   },
+   {
+    "nr": "16",
+    "titel": "Wahlsicherung bei Urnenwahl",
+    "seite": 9,
+    "stelle": "§ 16 Wahlsicherung bei Urnenwahl"
+   },
+   {
+    "nr": "18",
+    "titel": "Stimmabgabe bei elektronischer Wahl",
+    "seite": 10,
+    "stelle": "§ 18 Stimmabgabe bei elektronischer Wahl"
+   },
+   {
+    "nr": "19",
+    "titel": "Beginn und Ende der elektronischen Wahl",
+    "seite": 11,
+    "stelle": "§ 19 Beginn und Ende der elektronischen Wahl"
+   },
+   {
+    "nr": "20",
+    "titel": "Störungen der elektronischen Wahl",
+    "seite": 11,
+    "stelle": "§ 20 Störungen der elektronischen Wahl"
+   },
+   {
+    "nr": "21",
+    "titel": "Technische Anforderungen an die elektronische Wahl",
+    "seite": 12,
+    "stelle": "§ 21 Technische Anforderungen an die elektronische Wahl"
+   },
+   {
+    "nr": "22",
+    "titel": "Stimmauszählung",
+    "seite": 13,
+    "stelle": "§ 22 Stimmauszählung"
+   },
+   {
+    "nr": "23",
+    "titel": "Verteilung der Sitze",
+    "seite": 14,
+    "stelle": "§ 23 Verteilung der Sitze"
+   },
+   {
+    "nr": "24",
+    "titel": "Bekanntmachung des Wahlergebnisses",
+    "seite": 15,
+    "stelle": "§ 24 Bekanntmachung des Wahlergebnisses"
+   },
+   {
+    "nr": "25",
+    "titel": "Wahlprüfung",
+    "seite": 15,
+    "stelle": "§ 25 Wahlprüfung"
+   },
+   {
+    "nr": "26",
+    "titel": "Nach- und Wiederholungswahlen",
+    "seite": 16,
+    "stelle": "§ 26 Nach- und Wiederholungswahlen"
+   },
+   {
+    "nr": "27",
+    "titel": "Zusammentritt des StuPas",
+    "seite": 16,
+    "stelle": "§ 27 Zusammentritt des StuPas"
+   },
+   {
+    "nr": "28",
+    "titel": "Verwaltungshilfe durch die Hochschulverwaltung",
+    "seite": 17,
+    "stelle": "§ 28 Verwaltungshilfe durch die Hochschulverwaltung"
+   },
+   {
+    "nr": "29",
+    "titel": "Inkrafttreten",
+    "seite": 17,
+    "stelle": "§ 29 Inkrafttreten"
+   }
+  ],
+  "wahlordnung-tu": [
+   {
+    "nr": "1",
+    "titel": "Geltungsbereich",
+    "seite": 2,
+    "stelle": "§ 1 Geltungsbereich"
+   },
+   {
+    "nr": "2",
+    "titel": "Amtszeiten",
+    "seite": 2,
+    "stelle": "§ 2 Amtszeiten"
+   },
+   {
+    "nr": "3",
+    "titel": "Wahlgrundsätze",
+    "seite": 2,
+    "stelle": "§ 3 Wahlgrundsätze"
+   },
+   {
+    "nr": "4",
+    "titel": "Wahlberechtigung und Wählbarkeit",
+    "seite": 2,
+    "stelle": "§ 4 Wahlberechtigung und Wählbarkeit"
+   },
+   {
+    "nr": "5",
+    "titel": "Wahlkreise",
+    "seite": 3,
+    "stelle": "§ 5 Wahlkreise"
+   },
+   {
+    "nr": "6",
+    "titel": "Wahlsystem und Stellvertretung für die Wahlen zu den Kollegialorganen",
+    "seite": 3,
+    "stelle": "§ 6 Wahlsystem und Stellvertretung für die Wahlen zu den Kollegialorganen"
+   },
+   {
+    "nr": "6a",
+    "titel": "Wahlsystem für die Wahl der zentralen",
+    "seite": 4,
+    "stelle": "§ 6a Wahlsystem für die Wahl der zentralen"
+   },
+   {
+    "nr": "6b",
+    "titel": "Wahlsystem und Stellvertretung für die Wahlen zur Vertretung der",
+    "seite": 5,
+    "stelle": "§ 6b Wahlsystem und Stellvertretung für die Wahlen zur Vertretung der"
+   },
+   {
+    "nr": "7",
+    "titel": "Festlegung des Wahltermins",
+    "seite": 6,
+    "stelle": "§ 7 Festlegung des Wahltermins"
+   },
+   {
+    "nr": "8",
+    "titel": "Wahlvorstand, Fakultätsbeauftragte",
+    "seite": 6,
+    "stelle": "§ 8 Wahlvorstand, Fakultätsbeauftragte"
+   },
+   {
+    "nr": "9",
+    "titel": "Verzeichnis der Wahlberechtigten",
+    "seite": 7,
+    "stelle": "§ 9 Verzeichnis der Wahlberechtigten"
+   },
+   {
+    "nr": "10",
+    "titel": "Wahlbekanntmachung",
+    "seite": 8,
+    "stelle": "§ 10 Wahlbekanntmachung"
+   },
+   {
+    "nr": "11",
+    "titel": "Wahlvorschläge",
+    "seite": 9,
+    "stelle": "§ 11 Wahlvorschläge"
+   },
+   {
+    "nr": "12",
+    "titel": "Prüfung der Wahlvorschläge",
+    "seite": 10,
+    "stelle": "§ 12 Prüfung der Wahlvorschläge"
+   },
+   {
+    "nr": "12a",
+    "titel": "Nachfrist für das Einreichen von Wahlvorschlägen",
+    "seite": 11,
+    "stelle": "§ 12a Nachfrist für das Einreichen von Wahlvorschlägen"
+   },
+   {
+    "nr": "13",
+    "titel": "Wahlunterlagen",
+    "seite": 11,
+    "stelle": "§ 13 Wahlunterlagen"
+   },
+   {
+    "nr": "14",
+    "titel": "Wahlhandlung, Wahlwerbung",
+    "seite": 12,
+    "stelle": "§ 14 Wahlhandlung, Wahlwerbung"
+   },
+   {
+    "nr": "15",
+    "titel": "Stimmabgabe",
+    "seite": 12,
+    "stelle": "§ 15 Stimmabgabe"
+   },
+   {
+    "nr": "16",
+    "titel": "Briefwahl",
+    "seite": 13,
+    "stelle": "§ 16 Briefwahl"
+   },
+   {
+    "nr": "16a",
+    "titel": "Stimmabgabe bei der elektronischen Wahl",
+    "seite": 13,
+    "stelle": "§ 16a Stimmabgabe bei der elektronischen Wahl"
+   },
+   {
+    "nr": "16b",
+    "titel": "Beginn und Ende der elektronischen Wahl",
+    "seite": 15,
+    "stelle": "§ 16b Beginn und Ende der elektronischen Wahl"
+   },
+   {
+    "nr": "16c",
+    "titel": "Störungen der elektronischen Wahl",
+    "seite": 15,
+    "stelle": "§ 16c Störungen der elektronischen Wahl"
+   },
+   {
+    "nr": "16d",
+    "titel": "Briefwahl bei elektronischer Wahl",
+    "seite": 15,
+    "stelle": "§ 16d Briefwahl bei elektronischer Wahl"
+   },
+   {
+    "nr": "16e",
+    "titel": "Technische",
+    "seite": 16,
+    "stelle": "§ 16e Technische"
+   },
+   {
+    "nr": "17",
+    "titel": "Wahlsicherung",
+    "seite": 17,
+    "stelle": "§ 17 Wahlsicherung"
+   },
+   {
+    "nr": "18",
+    "titel": "Auszählung der Stimmen",
+    "seite": 17,
+    "stelle": "§ 18 Auszählung der Stimmen"
+   },
+   {
+    "nr": "19",
+    "titel": "Wahlniederschrift",
+    "seite": 19,
+    "stelle": "§ 19 Wahlniederschrift"
+   },
+   {
+    "nr": "20",
+    "titel": "Bekanntmachung des Wahlergebnisses",
+    "seite": 20,
+    "stelle": "§ 20 Bekanntmachung des Wahlergebnisses"
+   },
+   {
+    "nr": "21",
+    "titel": "Wahlprüfung",
+    "seite": 20,
+    "stelle": "§ 21 Wahlprüfung"
+   },
+   {
+    "nr": "22",
+    "titel": "Nach- und Wiederholungswahlen",
+    "seite": 21,
+    "stelle": "§ 22 Nach- und Wiederholungswahlen"
+   },
+   {
+    "nr": "23",
+    "titel": "Zusammentritt der Kollegialorgane",
+    "seite": 22,
+    "stelle": "§ 23 Zusammentritt der Kollegialorgane"
+   },
+   {
+    "nr": "24",
+    "titel": "Übergangsregelung",
+    "seite": 22,
+    "stelle": "§ 24 Übergangsregelung"
+   },
+   {
+    "nr": "25",
+    "titel": "Änderung der Wahlordnung",
+    "seite": 22,
+    "stelle": "§ 25 Änderung der Wahlordnung"
+   },
+   {
+    "nr": "26",
+    "titel": "Inkrafttreten",
+    "seite": 22,
+    "stelle": "§ 26 Inkrafttreten"
+   }
+  ]
+ }
+}
