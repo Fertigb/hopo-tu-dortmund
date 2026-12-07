@@ -15,6 +15,8 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("rasterLinks", (pages) =>
     Object.fromEntries(pages.filter((p) => p.data.raster).map((p) => [p.data.raster, p.url]))
   );
+  // Eingebettete Texte (/texte/<id>/) einer Gruppe aus dokumente.json, in der Reihenfolge der Liste.
+  eleventyConfig.addFilter("textGruppe", (pages, gruppe) => pages.filter((p) => p.data.typ === gruppe));
   // Seiten einer Rubrik, sortiert nach Titel.
   eleventyConfig.addFilter("byTitle", (pages) =>
     [...pages].sort((a, b) => a.data.title.localeCompare(b.data.title, "de"))

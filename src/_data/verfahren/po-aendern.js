@@ -44,25 +44,23 @@ export default {
       info: "Rechtsaufsicht über die Hochschule. Muss nur bei Studiengängen mit Staatsprüfung zustimmen (§ 64 Abs. 4 HG)." },
 
     // TU zentral
-    { id: "qvk", name: "QV-Kommission des Senats", typ: "gremium", ebene: "zentral", spalte: 1, farbe: "a",
+    { id: "qvk", name: "QV-Kommission des Senats", typ: "gremium", ebene: "zentral", spalte: 1, farbe: "a", url: "/gremien/qv-kommission/",
       info: "6 von 11 Stimmen haben Studierende. Kann sich selbst mit Themen befassen; ihre Vorlagen muss der Senat behandeln (Grundordnung § 7 Abs. 2 Nr. 6)." },
-    { id: "senat", name: "Senat", typ: "gremium", ebene: "zentral", spalte: 2, farbe: "a",
+    { id: "senat", name: "Senat", typ: "gremium", ebene: "zentral", spalte: 2, farbe: "a", url: "/gremien/senat/",
       info: "Erlässt Rahmenordnungen und Rahmenprüfungsordnungen (§ 22 Abs. 1 Nr. 3 HG). 5 von 27 Sitzen für Studierende. Die Stimmen sind so gewichtet, dass jede Gruppe gleich stark ist: Studierende haben ein Viertel (Grundordnung § 6 Abs. 1).",
       lang: `<h4>Was er entscheidet</h4>
 <p>Der Senat erlässt und ändert die Grundordnung (mit zwei Dritteln), Rahmenordnungen und Rahmenprüfungsordnungen sowie die Ordnungen der Hochschule, soweit nicht andere zuständig sind. Er gibt Empfehlungen und Stellungnahmen zu Fragen von Lehre und Studium, die die ganze Hochschule betreffen (<a data-doc="hg" data-seite="46" data-stelle="Der Senat ist für die nachfolgend aufgeführten Angelegenheiten zuständig" data-bis="von grundsätzlicher Bedeutung sind.">§ 22 Abs. 1 HG</a>, <a data-doc="grundordnung" data-seite="10" data-stelle="Der Senat ist zuständig für" data-bis="Mehrheit von zwei Dritteln seiner gewichteten Stimmen.">Grundordnung § 6 Abs. 3–4</a>).</p>
 <h4>Wer drin sitzt</h4>
 <p>12 Professor*innen, je 5 akademische Mitarbeitende, Mitarbeitende aus Technik und Verwaltung und Studierende. Die Stimmen werden so gewichtet, dass alle vier Gruppen gleich stark sind. Ohne Stimmrecht sitzen u. a. Rektorat, Dekan*innen und die AStA-Sprecher*in dabei (<a data-doc="grundordnung" data-seite="10" data-stelle="Mitglieder des Senats sind:" data-bis="dem Faktor 5 dividiert wird.">Grundordnung § 6</a>).</p>
 <h4>Rolle bei der Prüfungsordnung</h4>
-<p>Über einzelne Prüfungsordnungen entscheidet der Senat nicht. Wichtig wird er, wenn ein Problem viele Studiengänge betrifft: über eine Rahmenprüfungsordnung oder eine Empfehlung. Seit August 2026 kann die Grundordnung den studentischen Senatsmitgliedern oder dem AStA ein Vorschlagsrecht für Rahmenprüfungsordnungen geben (<a data-doc="hg" data-seite="117" data-stelle="Die Grundordnung kann vorsehen, dass Rahmenprüfungsordnungen" data-bis="des Allgemeinen Studierendenausschusses">§ 64 Abs. 1a HG</a>). Die Grundordnung der TU tut das bisher nicht.</p>
-<p class="ass">Eine eigene Seite zum Senat folgt.</p>` },
-    { id: "rektorat", name: "Rektorat", typ: "gremium", ebene: "zentral", spalte: 4, farbe: "a",
+<p>Über einzelne Prüfungsordnungen entscheidet der Senat nicht. Wichtig wird er, wenn ein Problem viele Studiengänge betrifft: über eine Rahmenprüfungsordnung oder eine Empfehlung. Seit August 2026 kann die Grundordnung den studentischen Senatsmitgliedern oder dem AStA ein Vorschlagsrecht für Rahmenprüfungsordnungen geben (<a data-doc="hg" data-seite="117" data-stelle="Die Grundordnung kann vorsehen, dass Rahmenprüfungsordnungen" data-bis="des Allgemeinen Studierendenausschusses">§ 64 Abs. 1a HG</a>). Die Grundordnung der TU tut das bisher nicht.</p>` },
+    { id: "rektorat", name: "Rektorat", typ: "gremium", ebene: "zentral", spalte: 4, farbe: "a", url: "/gremien/rektorat/",
       info: "Prüft jede PO auf Rechtmäßigkeit und Vereinbarkeit mit dem Hochschulentwicklungsplan (§ 2 Abs. 4, § 64 Abs. 1 HG). Kann Gremien eine Frist zur Entscheidung setzen (§ 16 Abs. 5 HG).",
       lang: `<h4>Rolle bei der Prüfungsordnung</h4>
 <p>Keine PO ohne das Rektorat: Es prüft jede Prüfungsordnung vor dem Erlass und vor der Veröffentlichung auf ihre Rechtmäßigkeit und darauf, ob sie zum Hochschulentwicklungsplan passt (<a data-doc="hg" data-seite="116" data-stelle="Hochschulprüfungen werden auf Grund von Prüfungsordnungen abgelegt" data-bis="des Studienbeirats zu erlassen sind.">§ 64 Abs. 1 HG</a>, <a data-doc="hg" data-seite="13" data-stelle="Prüfungsordnungen sind vor ihrer Veröffentlichung vom Rektorat" data-bis="Hochschulentwicklungsplan zu überprüfen.">§ 2 Abs. 4 HG</a>). Über den Inhalt entscheidet es nicht, das tun Studienbeirat und Fakultätsrat.</p>
 <h4>Hebel für Studierende</h4>
 <ul><li>Das Rektorat kann von jedem Gremium verlangen, dass es in einer angemessenen Frist über eine Sache berät und entscheidet (<a data-doc="hg" data-seite="38" data-stelle="Das Rektorat kann von allen übrigen Organen" data-bis="beraten und entscheiden.">§ 16 Abs. 5 Satz 3 HG</a>). Hilfreich, wenn ein Antrag liegen bleibt.</li>
-<li>Einmal im Semester muss es den studentischen Senatsmitgliedern Gelegenheit zur Information und Beratung über Fragen des Studiums geben (<a data-doc="hg" data-seite="38" data-stelle="Das Rektorat gibt den Vertreterinnen oder Vertretern der Gruppe der Studierenden im Senat" data-bis="in Angelegenheiten des Studiums.">§ 16 Abs. 5 Satz 4 HG</a>).</li></ul>
-<p class="ass">Eine eigene Seite zum Rektorat folgt.</p>` },
+<li>Einmal im Semester muss es den studentischen Senatsmitgliedern Gelegenheit zur Information und Beratung über Fragen des Studiums geben (<a data-doc="hg" data-seite="38" data-stelle="Das Rektorat gibt den Vertreterinnen oder Vertretern der Gruppe der Studierenden im Senat" data-bis="in Angelegenheiten des Studiums.">§ 16 Abs. 5 Satz 4 HG</a>).</li></ul>` },
     { id: "rektorin", name: "Rektor*in", typ: "person", ebene: "zentral", spalte: 5, farbe: "a",
       info: "Fertigt alle Ordnungen aus, also unterschreibt sie (Grundordnung § 16 Abs. 2)." },
     { id: "am", name: "Amtliche Mitteilungen", typ: "stelle", ebene: "zentral", spalte: 6, farbe: "l",

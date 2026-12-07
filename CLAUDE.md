@@ -13,6 +13,9 @@ Jede Inhaltsseite ist eine `.html`-Datei mit Frontmatter im passenden Ordner. Or
 - **Playbook** (`src/playbooks/`): Wo entschieden wird (Raster mit Weg + Route) · Welche Regel im Weg steht · Mehrheiten · Schritte im Semester
 - Geplant: Glossar, Mitmachen (Hochschulgruppen). Menüpunkte in `src/_data/site.json` haben dann eine URL.
 
+- **Texte** (`src/texte/texte.njk`): Für jedes Dokument mit `datei` in `src/_data/dokumente.json` entsteht automatisch `/texte/<id>/` mit dem PDF eingebettet (Link zum Original nur klein). Das Ordnungs-Raster verlinkt dorthin, solange es keine Erklärseite gibt. Sprung zu einer Seite: `/texte/satzung/#seite=9`.
+- **Gremium, Abschnitt 5** enthält immer zusätzlich `<h3>Wie es im Alltag läuft</h3>` (mit `<p class="note">Aus der Praxis, keine Vorschrift.</p>`) und `<h3>Wenn du drin sitzt: worauf achten</h3>`: ein realistisches Bild von Routine und echtem Spielraum, tauglich für eine öffentliche Seite. Rechtsaussagen darin trotzdem mit Paragraf.
+
 Faustregel: FAQ = Einzelne*r setzt eine bestehende Regel durch. Playbook = Gruppe ändert eine Regel. Jede FAQ verlinkt ihr Playbook über die gemeinsame Ordnung.
 
 ## Frontmatter
@@ -32,7 +35,10 @@ aside:
   - titel: Siehe auch
     punkte: ["<a href=\"/ordnungen/pruefungsordnung/\">Prüfungsordnung</a>"]
 stand: "2. Dezember 2026"
+namen: ["Fakultätsrat", "Fakultätsrats"]  # Schreibweisen, die im Text automatisch zur Vorschau verlinkt werden
 ```
+
+Namen aus Titel und `namen:` (und `namen` in `dokumente.json`) werden auf allen Seiten im Lesetext beim ersten Vorkommen verlinkt; ein Klick öffnet seitlich eine Vorschau (`src/assets/vorschau.js`, Liste: `/namen.json`). Die Startseite zeigt `src/_data/verfahren/uebersicht.js` (ohne Schritte, mit `kanten`); ein Klick auf ein Feld lädt dessen `url` unter die Grafik.
 
 ## Bausteine (CSS-Klassen)
 

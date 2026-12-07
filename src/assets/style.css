@@ -297,3 +297,54 @@ mark.stelle{background:rgb(255 214 0/.5);color:transparent;border-radius:2px;pad
   .start-netz .hero h1{font-size:30px}
 }
 @media(max-width:800px){.dlg-body{display:block;overflow:auto}.dlg-body>section{overflow:visible;min-height:auto}.dlg-kopf{padding:12px 16px}.dlg-kopf h2{font-size:24px}.dlg-body>section{padding:14px 16px 24px}.dlg-doku-kopf{padding:8px 12px}}
+
+/* Eingebettete Gesetze und Ordnungen (/texte/<id>/) */
+.text-seite{padding:0 max(3vw,16px) 24px}
+.text-kopf{display:flex;flex-wrap:wrap;gap:8px 32px;align-items:flex-end;justify-content:space-between;padding:20px 0 12px;border-bottom:3px solid var(--c)}
+.text-kopf h1{margin:2px 0 4px}
+.text-kopf .lead{margin:0;max-width:70ch}
+.text-meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0;font-size:13px;color:var(--mute)}
+.text-meta a{color:var(--mute)}
+.text-meta a:hover{color:var(--ink)}
+.text-pdf{height:calc(100vh - 120px);min-height:420px;border:0;border-radius:0 0 6px 6px}
+.text-karten .card h3{font-size:17px}
+
+/* Startseite: Übersicht ohne Schritte, Seite unter der Grafik */
+.netz-ohne-schritte .netz-main{border-top:0}
+.netz-bez{list-style:none;padding:0;margin:4px 0 8px;font-size:14px;display:grid;gap:4px}
+.netz-bez .dlg-kn,.netz-alle{font:inherit;font-size:14px;background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:2px 8px;cursor:pointer;color:var(--ink)}
+.netz-bez .dlg-kn:hover,.netz-alle:hover{border-color:var(--c)}
+.start-text{padding-top:8px}
+.seite-unten{margin:8px 0 40px;border:1px solid var(--rule);border-radius:8px;background:var(--bg);box-shadow:0 2px 12px rgb(0 0 0/.06);overflow:hidden}
+.seite-unten[hidden]{display:none}
+.unten-kopf{display:flex;gap:16px;align-items:center;padding:8px 14px;background:color-mix(in srgb,var(--c) 12%,var(--bg));border-bottom:3px solid var(--c);font-size:14px}
+.unten-kopf .netz-k{margin:0;flex:1}
+.unten-kopf a{color:var(--ink)}
+.unten-zu{font:inherit;background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:4px 10px;cursor:pointer}
+.unten-inhalt{padding:0 0 24px}
+.unten-inhalt>.unten-eigen,.unten-inhalt>h1,.unten-inhalt>p,.unten-inhalt>h4{margin-left:var(--pad);margin-right:var(--pad)}
+.unten-inhalt .breit-text{padding-bottom:0}
+.unten-inhalt .text-seite{padding-bottom:0}
+.unten-inhalt .text-pdf{height:80vh}
+.unten-inhalt section.page{padding-top:8px}
+
+/* Vorschau neben dem Text (assets/vorschau.js) */
+a.vs-auto{color:inherit;text-decoration:underline dotted color-mix(in srgb,var(--ink) 45%,transparent);text-underline-offset:3px}
+a.vs-auto:hover,a.vs-an{background:color-mix(in srgb,var(--c,var(--a)) 14%,transparent);text-decoration-color:currentColor}
+.vorschau{position:fixed;right:18px;top:84px;width:min(380px,calc(100vw - 36px));max-height:calc(100vh - 110px);display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--rule);border-top:4px solid var(--c,var(--a));border-radius:8px;box-shadow:0 10px 32px rgb(0 0 0/.18);z-index:45;font-size:15px}
+.vorschau[hidden]{display:none}
+.vs-kopf{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--rule)}
+.vs-k{flex:1;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.vs-gross{font-weight:600;font-size:14px;color:var(--bg);background:var(--c,var(--a));padding:5px 10px;border-radius:999px;text-decoration:none}
+.vs-zu{font:inherit;background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:3px 9px;cursor:pointer}
+.vs-inhalt{overflow:auto;padding:10px 16px 16px}
+.vs-inhalt .kicker{margin:0;font-size:12px}
+.vs-inhalt h3{margin:2px 0 8px;font-size:22px}
+.vs-lead{margin:0 0 10px}
+.vs-h{margin:12px 0 4px;font-size:12px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.vs-inhalt ul{margin:0;padding-left:18px}
+.vs-text p,.vs-text li{font-size:14px}
+.vs-doku{font:600 14px Inter,system-ui,sans-serif;background:var(--c,var(--a));color:var(--bg);border:0;border-radius:999px;padding:7px 14px;cursor:pointer}
+@media(max-width:700px){.vorschau{left:0;right:0;top:auto;bottom:0;width:auto;max-height:62vh;border-radius:12px 12px 0 0}}
+.start-netz .netz-ohne-schritte .netz-svg{min-width:900px}
+.netz-ohne-schritte .ka:not(.an) path{opacity:.4}

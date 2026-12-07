@@ -128,6 +128,8 @@
       });
     }
 
+    var unten = root.dataset.inline ? document.querySelector(root.dataset.inline) : null;
+    var cache = {};
     var steps = root.querySelectorAll("[data-step]");
     var texte = root.querySelectorAll(".netz-text");
     var info = root.querySelector(".netz-info");
@@ -173,7 +175,7 @@
     liste.addEventListener("click", function (e) {
       var c = e.target.closest("[data-chip]");
       if (!c) return;
-      knotenInfo(c.dataset.chip);
+      aktiviere(c.dataset.chip);
       liste.querySelectorAll(".kn-chip").forEach(function (x) { x.classList.toggle("sel", x.dataset.chip === c.dataset.chip); });
       if (window.matchMedia("(max-width: 700px)").matches) info.scrollIntoView({ behavior: "smooth", block: "start" });
     });
@@ -191,6 +193,7 @@
           if (s.gesamtbild === false) return;
           s.kanten.forEach(function (k) { alle.push(Object.assign(k.slice(), { nr: String(i + 1) })); });
         });
+        (data.kanten || []).forEach(function (k) { alle.push(k.slice()); });
         zeichneKanten(alle, false, false);
       } else {
         var s = data.schritte[n - 1];
@@ -217,12 +220,24 @@
         var dabei = s.wer.indexOf(id) >= 0 || s.normen.indexOf(id) >= 0 || s.kanten.some(function (x) { return x[0] === id || x[1] === id; });
         if (dabei) inSchritten.push(i + 1);
       });
+      if (data.kanten && !data.schritte.length) {
+        // Übersicht ohne Schritte: nur die Beziehungen dieses Feldes beschriftet zeigen.
+        var eig = data.kanten.filter(function (x) { return x[0] === id || x[1] === id; }), nah = {};
+        nah[id] = 1;
+        eig.forEach(function (x) { nah[x[0]] = nah[x[1]] = 1; });
+        zeichneKanten(eig, true, true);
+        Object.keys(nodes).forEach(function (o) { nodes[o].classList.toggle("dim", !nah[o]); });
+      }
       var html = '<p class="netz-k">' + TYPNAME[k.typ] + '</p><h3>' + k.name.replace(/­/g, "") + "</h3><p>" + k.info + "</p>";
       var links = [];
       if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
       if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + (k.stelle ? ' data-stelle="' + esc(k.stelle) + '"' : "") + (k.bis ? ' data-bis="' + esc(k.bis) + '"' : "") + ">Im Dokument ansehen</a>");
       if (links.length) html += '<p class="netz-links">' + links.join(" · ") + "</p>";
-      html += '<p><button type="button" class="netz-gross" data-gross="' + id + '">⤢ Ganze Erklärung öffnen</button></p>';
+      if (unten) html += k.url ? '<p><button type="button" class="netz-gross" data-unten>↓ Ganze Seite unter der Grafik</button></p>' : "";
+      else html += '<p><button type="button" class="netz-gross" data-gross="' + id + '">⤢ Ganze Erklärung öffnen</button></p>';
+      if (unten && eigeneKanten(id).length) html += '<ul class="netz-bez">' + eigeneKanten(id).map(function (x) {
+        return "<li>" + (x[0] === id ? esc(x[2]) + ' → <button type="button" class="dlg-kn" data-kn="' + x[1] + '">' + esc(nm(x[1])) + "</button>" : '<button type="button" class="dlg-kn" data-kn="' + x[0] + '">' + esc(nm(x[0])) + "</button> " + esc(x[2])) + "</li>";
+      }).join("") + "</ul>" + '<p><button type="button" class="netz-alle" data-goto="0">◎ Alle Linien zeigen</button></p>';
       if (inSchritten.length) html += '<p class="netz-in">Beteiligt in Schritt ' + inSchritten.map(function (i) { return '<button type="button" data-goto="' + i + '">' + i + "</button>"; }).join(" ") + "</p>";
       info.innerHTML = html;
       texte.forEach(function (t) { t.hidden = true; });
@@ -252,30 +267,94 @@
         zeige(n);
       });
     });
-    root.querySelector(".netz-steps").addEventListener("keydown", function (e) {
+    var stepBar = root.querySelector(".netz-steps");
+    if (stepBar) stepBar.addEventListener("keydown", function (e) {
       if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
       var n = Math.max(0, Math.min(data.schritte.length, aktuell + (e.key === "ArrowRight" ? 1 : -1)));
       zeige(n); root.querySelector('[data-step="' + n + '"]').focus();
     });
     Object.keys(nodes).forEach(function (id) {
-      nodes[id].addEventListener("click", function () { knotenInfo(id); });
-      nodes[id].addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); knotenInfo(id); } });
+      nodes[id].addEventListener("click", function () { aktiviere(id); });
+      nodes[id].addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); aktiviere(id); } });
     });
     info.addEventListener("click", function (e) {
       var b = e.target.closest("[data-goto]");
       if (b) zeige(+b.dataset.goto);
       var g = e.target.closest("[data-gross]");
       if (g) gross(g.dataset.gross);
+      var kn = e.target.closest("[data-kn]");
+      if (kn) aktiviere(kn.dataset.kn);
+      if (e.target.closest("[data-unten]") && unten) unten.scrollIntoView({ behavior: "smooth", block: "start" });
     });
     Object.keys(nodes).forEach(function (id) {
-      nodes[id].addEventListener("dblclick", function () { gross(id); });
+      nodes[id].addEventListener("dblclick", function () {
+        if (unten) unten.scrollIntoView({ behavior: "smooth", block: "start" });
+        else gross(id);
+      });
     });
+
+    // Startseite: Ein Klick auf ein Feld lädt dessen Seite unter die Grafik (data-inline="#ziel").
+    function eigeneKanten(id) { return (data.kanten || []).filter(function (x) { return x[0] === id || x[1] === id; }); }
+    function aktiviere(id) {
+      knotenInfo(id);
+      if (unten) seiteUnten(id);
+    }
+    function seiteUnten(id, still) {
+      var k = pos[id].k;
+      var u = k.url ? base() + k.url.replace(/^\//, "") : null;
+      if (unten.dataset.id === id) return;
+      unten.dataset.id = id;
+      unten.hidden = false;
+      if (history.replaceState) history.replaceState(null, "", "?zeige=" + id);
+      var kopf = '<div class="unten-kopf" style="--c:var(--' + k.farbe + ')"><p class="netz-k">' + TYPNAME[k.typ] + " · in der Grafik ausgewählt</p>" +
+        (u ? '<a href="' + u + '">Als eigene Seite öffnen ↗</a>' : "") + '<button type="button" class="unten-zu" aria-label="Schließen">✕</button></div>';
+      var ziel = document.createElement("div");
+      ziel.className = "unten-inhalt";
+      unten.innerHTML = kopf;
+      unten.appendChild(ziel);
+      unten.querySelector(".unten-zu").addEventListener("click", function () {
+        unten.hidden = true; unten.dataset.id = "";
+        if (history.replaceState) history.replaceState(null, "", location.pathname);
+        root.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      if (!u) {
+        ziel.innerHTML = "<h1>" + esc(nm(id)) + '</h1><p class="lead">' + k.info + "</p>" + (k.lang || "") + (k.lang ? "" : '<p class="ass">Eine ausführliche Seite dazu folgt.</p>');
+        fertig(ziel);
+      } else {
+        ziel.innerHTML = '<p class="ass">Lädt die Seite …</p>';
+        var fuelle = function (html) {
+          if (unten.dataset.id !== id) return;
+          var doc = new DOMParser().parseFromString(html, "text/html");
+          var teile = doc.querySelectorAll(".breit-kopf, .breit-text, main > article, main > section, .text-seite");
+          ziel.innerHTML = "";
+          [].forEach.call(teile, function (t) {
+            if (t.closest(".text-seite") && t !== doc.querySelector(".text-seite")) return;
+            ziel.appendChild(document.importNode(t, true));
+          });
+          if (!ziel.children.length) ziel.innerHTML = '<p class="ass">Seite konnte nicht geladen werden.</p>';
+          fertig(ziel);
+        };
+        if (cache[u]) fuelle(cache[u]);
+        else fetch(u).then(function (r) { if (!r.ok) throw r; return r.text(); }).then(function (t) { cache[u] = t; fuelle(t); })
+          .catch(function () { ziel.innerHTML = '<p class="ass">Seite konnte nicht geladen werden.</p>'; });
+      }
+      // Den Anfang der Seite unten ins Bild holen, ohne die Grafik ganz wegzuschieben.
+      if (!still) {
+        var r = unten.getBoundingClientRect();
+        if (r.top > window.innerHeight - 140) window.scrollBy({ top: r.top - window.innerHeight + 220, behavior: "smooth" });
+      }
+    }
+    function fertig(ziel) {
+      verlinke(ziel);
+      if (window.HoPoTexte) window.HoPoTexte.init(ziel);
+      if (window.HoPoRaster) window.HoPoRaster.init(ziel);
+      if (window.HoPoVorschau) window.HoPoVorschau.verlinke(ziel);
+    }
 
     // Großes Fenster: volle Erklärung + Zusammenhang im Verfahren.
     var dlg = document.createElement("dialog");
     dlg.className = "netz-dlg";
     document.body.appendChild(dlg);
-    var cache = {};
     function nm(id) { return pos[id] ? pos[id].k.name.replace(/\u00ad/g, "") : id; }
     function kontext(id) {
       // Alle Schritte zum Durchscrollen; aufgeklappt nur die, in denen das Feld vorkommt.
@@ -368,6 +447,8 @@
     });
     zeige(0);
     root.dataset.ready = "1";
+    var vorwahl = /[?&]zeige=([\w-]+)/.exec(location.search);
+    if (unten && vorwahl && pos[vorwahl[1]]) { knotenInfo(vorwahl[1]); seiteUnten(vorwahl[1], true); }
   }
 
   document.querySelectorAll("[data-netz]").forEach(init);

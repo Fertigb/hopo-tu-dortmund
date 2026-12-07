@@ -1,6 +1,11 @@
 {
   "_hinweis": "Dokumente für die Seitenansicht neben dem Text. 'datei' = Kopie im Ordner src/dokumente/ (lässt sich immer einbetten, Seitensprünge klappen). 'url' = Original im Netz. Neue Fassung: PDF austauschen oder url ändern, 'stand' anpassen. Fertig.",
-  "gruppen": ["Gesetze", "Ordnungen der TU", "Ordnungen der Studierendenschaft", "Prüfungsordnungen"],
+  "gruppen": [
+    "Gesetze",
+    "Ordnungen der TU",
+    "Ordnungen der Studierendenschaft",
+    "Prüfungsordnungen"
+  ],
   "liste": {
     "hg": {
       "titel": "Hochschulgesetz NRW",
@@ -8,28 +13,45 @@
       "gruppe": "Gesetze",
       "stand": "4. August 2026",
       "datei": "/dokumente/hg-nrw-2026-08-04.pdf",
-      "url": "https://recht.nrw.de/lrgv/gesetz/04082026-hochschulgesetz-hg/"
+      "url": "https://recht.nrw.de/lrgv/gesetz/04082026-hochschulgesetz-hg/",
+      "info": "Das Gesetz des Landes für alle Hochschulen in NRW. Es steht über allen Ordnungen der TU und der Studierendenschaft.",
+      "namen": [
+        "Hochschulgesetz",
+        "HG NRW"
+      ]
     },
     "stwg": {
       "titel": "Studierendenwerksgesetz NRW",
       "kurz": "StWG",
       "gruppe": "Gesetze",
       "stand": "16. September 2014 (spätere Änderungen noch zu prüfen)",
-      "datei": "/dokumente/stwg-2014-09-16.pdf"
+      "datei": "/dokumente/stwg-2014-09-16.pdf",
+      "info": "Das Gesetz des Landes für die Studierendenwerke: Aufgaben, Organe und Beiträge.",
+      "namen": [
+        "Studierendenwerksgesetz"
+      ]
     },
     "grundordnung": {
       "titel": "Grundordnung der TU Dortmund",
       "kurz": "Grundordnung",
       "gruppe": "Ordnungen der TU",
       "stand": "25. November 2025 (AM 40/2025)",
-      "datei": "/dokumente/grundordnung-2025-11-25.pdf"
+      "datei": "/dokumente/grundordnung-2025-11-25.pdf",
+      "info": "Die Verfassung der TU Dortmund. Sie regelt Senat, Rektorat, Fakultäten und die Wahlen.",
+      "namen": [
+        "Grundordnung"
+      ]
     },
     "wahlordnung-tu": {
       "titel": "Wahlordnung der TU Dortmund",
       "kurz": "Wahlordnung TU",
       "gruppe": "Ordnungen der TU",
       "stand": "13. Juli 2021 (AM 18/2021)",
-      "datei": "/dokumente/wahlordnung-tu-2021-07-13.pdf"
+      "datei": "/dokumente/wahlordnung-tu-2021-07-13.pdf",
+      "info": "Regeln für die Wahlen zu Senat, Fakultätsräten und anderen Gremien der TU.",
+      "namen": [
+        "Wahlordnung der TU"
+      ]
     },
     "merkblatt-kommissionen": {
       "titel": "Merkblatt: Wahl zu den ständigen Kommissionen des Senats",
@@ -43,35 +65,56 @@
       "kurz": "FsRO",
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "Juni 2026 (AM 22/2026)",
-      "datei": "/dokumente/fachschaftsrahmenordnung-2026.pdf"
+      "datei": "/dokumente/fachschaftsrahmenordnung-2026.pdf",
+      "info": "Rahmen für alle Fachschaften: Fachschaftsrat, Fachschaftsvollversammlung, Wahlen und Geld.",
+      "namen": [
+        "Fachschaftsrahmenordnung",
+        "FsRO"
+      ]
     },
     "satzung": {
       "titel": "Satzung der Studierendenschaft der TU Dortmund",
       "kurz": "Satzung Studierendenschaft",
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "30. Juni 2026, genehmigt 12. Oktober 2026 (nichtamtliche Lesefassung)",
-      "datei": "/dokumente/satzung-studierendenschaft-2026-06-30.pdf"
+      "datei": "/dokumente/satzung-studierendenschaft-2026-06-30.pdf",
+      "info": "Die Verfassung der Studierendenschaft. Sie regelt StuPa, AStA, Fachschaften, Urabstimmung und Vollversammlung.",
+      "namen": [
+        "Satzung der Studierendenschaft"
+      ]
     },
     "stupa-go": {
       "titel": "Geschäftsordnung des Studierendenparlaments",
       "kurz": "GO StuPa",
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "30. Juni 2026",
-      "datei": "/dokumente/stupa-geschaeftsordnung-2026-06-30.pdf"
+      "datei": "/dokumente/stupa-geschaeftsordnung-2026-06-30.pdf",
+      "info": "Wie das Studierendenparlament arbeitet: Sitzungen, Anträge, Abstimmungen.",
+      "namen": [
+        "Geschäftsordnung des StuPa"
+      ]
     },
     "stupa-wo": {
       "titel": "Wahlordnung für die Wahlen zum StuPa",
       "kurz": "Wahlordnung StuPa",
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "Neufassung 7. April 2026",
-      "datei": "/dokumente/stupa-wahlordnung-2026-04-07.pdf"
+      "datei": "/dokumente/stupa-wahlordnung-2026-04-07.pdf",
+      "info": "Wie das Studierendenparlament gewählt wird.",
+      "namen": [
+        "Wahlordnung des StuPa"
+      ]
     },
     "beitragsordnung": {
       "titel": "Beitragsordnung der Studierendenschaft",
       "kurz": "Beitragsordnung",
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "12. Mai 2026 (AM 15/2026)",
-      "datei": "/dokumente/beitragsordnung-2026-05-12.pdf"
+      "datei": "/dokumente/beitragsordnung-2026-05-12.pdf",
+      "info": "Wie hoch der Beitrag zur Studierendenschaft ist und wofür er verwendet wird.",
+      "namen": [
+        "Beitragsordnung"
+      ]
     },
     "verfo-svv": {
       "titel": "Verfahrensordnung für Studierendenvollversammlungen",
@@ -85,7 +128,11 @@
       "kurz": "GO AStA",
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "21. September 2026",
-      "datei": "/dokumente/asta-geschaeftsordnung-2026-09-21.pdf"
+      "datei": "/dokumente/asta-geschaeftsordnung-2026-09-21.pdf",
+      "info": "Wie der AStA arbeitet: Referate, Sitzungen, Zuständigkeiten.",
+      "namen": [
+        "Geschäftsordnung des AStA"
+      ]
     },
     "asta-richtlinie": {
       "titel": "Richtlinie zur Amtsausübung des AStA",
@@ -99,14 +146,21 @@
       "kurz": "Finanzrichtlinie",
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "30. Juli 2024",
-      "datei": "/dokumente/finanzrichtlinie-2024-07-30.pdf"
+      "datei": "/dokumente/finanzrichtlinie-2024-07-30.pdf",
+      "info": "Regeln für Haushalt, Ausgaben und Abrechnung in der Studierendenschaft.",
+      "namen": [
+        "Finanzrichtlinie"
+      ]
     },
     "haertefall": {
       "titel": "Härtefallrichtlinie (Erlass des Sozialbeitrags)",
       "kurz": "Härtefallrichtlinie",
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "12. Mai 2026",
-      "datei": "/dokumente/haertefallrichtlinie-2026-05-12.pdf"
+      "datei": "/dokumente/haertefallrichtlinie-2026-05-12.pdf",
+      "namen": [
+        "Härtefallrichtlinie"
+      ]
     },
     "semesterticket": {
       "titel": "Semesterticketrichtlinie der Studierendenschaft",
@@ -120,7 +174,10 @@
       "kurz": "Hilfsfonds-Richtlinie",
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "12. Januar 2025",
-      "datei": "/dokumente/hilfsfonds-richtlinie-2025-01-12.pdf"
+      "datei": "/dokumente/hilfsfonds-richtlinie-2025-01-12.pdf",
+      "namen": [
+        "Hilfsfonds-Richtlinie"
+      ]
     },
     "ag-richtlinie": {
       "titel": "Richtlinie für Arbeitsgruppen der Studierendenschaft",

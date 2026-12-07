@@ -1,10 +1,10 @@
 {#- Raster der Gesetze und Ordnungen. Daten: _data/ordnungsraster.json.
-    Feld mit eigener Seite (Frontmatter "raster: <Name>") = volle Farbe; nur PDF = gestrichelt; sonst grau. -#}
+    Feld mit eigener Seite (Frontmatter "raster: <Name>") = volle Farbe; nur Text (/texte/<id>/) = gestrichelt; sonst grau. -#}
 {%- set links = collections.all | rasterLinks -%}
 {%- macro chip(e, k) -%}
 {%- set d = dokumente.liste[e.doc] if e.doc else null -%}
 {%- if links[e.name] -%}<a class="chip" style="--c:var(--{{ k }})" href="{{ links[e.name] }}">{{ e.name }}</a>
-{%- elif d and d.datei -%}<a class="chip pdf" style="--c:var(--{{ k }})" href="{{ d.datei }}" target="_blank" rel="noopener" title="{{ d.titel }}, Stand {{ d.stand }} (PDF)">{{ e.name }}</a>
+{%- elif d and d.datei -%}<a class="chip pdf" style="--c:var(--{{ k }})" href="/texte/{{ e.doc }}/" title="{{ d.titel }}, Stand {{ d.stand }}: Text lesen">{{ e.name }}</a>
 {%- else -%}<span class="chip" style="--c:var(--{{ k }})" title="noch nicht in unserer Sammlung">{{ e.name }}</span>{%- endif -%}
 {%- endmacro -%}
 <div class="scroll"><div class="raster drei">
