@@ -5,7 +5,9 @@
 // ebenen:  Zeilen der Grafik (von oben nach unten).
 // knoten:  typ = norm (Gesetz/Ordnung), gremium, person (gewählte Person/Amt), stelle (Verwaltung, Medium).
 //          spalte = Position von links (0 bis 6). farbe = a, s, b, w oder l (Land/neutral).
-//          url = Seite auf dieser Website (falls es sie gibt). doc + seite = Dokument in der Seitenansicht.
+//          url = Seite auf dieser Website (falls es sie gibt; ihr Text erscheint im großen Fenster).
+//          lang = ausführliche Erklärung (HTML) für das große Fenster, solange es keine eigene Seite gibt.
+//          doc + seite = Dokument in der Seitenansicht.
 // schritte: wer = beteiligte Knoten, normen = Regeln, die in diesem Schritt gelten,
 //          kanten = Pfeile [von, nach, Beschriftung]. text = Erklärung (HTML erlaubt).
 //          gesamtbild: false = Pfeile dieses Schritts nicht im Gesamtbild zeigen (Nebenwege).
@@ -45,9 +47,22 @@ export default {
     { id: "qvk", name: "QV-Kommission des Senats", typ: "gremium", ebene: "zentral", spalte: 1, farbe: "a",
       info: "6 von 11 Stimmen haben Studierende. Kann sich selbst mit Themen befassen; ihre Vorlagen muss der Senat behandeln (Grundordnung § 7 Abs. 2 Nr. 6)." },
     { id: "senat", name: "Senat", typ: "gremium", ebene: "zentral", spalte: 2, farbe: "a",
-      info: "Erlässt Rahmenordnungen und Rahmenprüfungsordnungen (§ 22 Abs. 1 Nr. 3 HG). 5 von 27 Sitzen für Studierende. Die Stimmen sind so gewichtet, dass jede Gruppe gleich stark ist: Studierende haben ein Viertel (Grundordnung § 6 Abs. 1)." },
+      info: "Erlässt Rahmenordnungen und Rahmenprüfungsordnungen (§ 22 Abs. 1 Nr. 3 HG). 5 von 27 Sitzen für Studierende. Die Stimmen sind so gewichtet, dass jede Gruppe gleich stark ist: Studierende haben ein Viertel (Grundordnung § 6 Abs. 1).",
+      lang: `<h4>Was er entscheidet</h4>
+<p>Der Senat erlässt und ändert die Grundordnung (mit zwei Dritteln), Rahmenordnungen und Rahmenprüfungsordnungen sowie die Ordnungen der Hochschule, soweit nicht andere zuständig sind. Er gibt Empfehlungen und Stellungnahmen zu Fragen von Lehre und Studium, die die ganze Hochschule betreffen (<a data-doc="hg" data-seite="46">§ 22 Abs. 1 HG</a>, <a data-doc="grundordnung" data-seite="10">Grundordnung § 6 Abs. 3–4</a>).</p>
+<h4>Wer drin sitzt</h4>
+<p>12 Professor*innen, je 5 akademische Mitarbeitende, Mitarbeitende aus Technik und Verwaltung und Studierende. Die Stimmen werden so gewichtet, dass alle vier Gruppen gleich stark sind. Ohne Stimmrecht sitzen u. a. Rektorat, Dekan*innen und die AStA-Sprecher*in dabei (<a data-doc="grundordnung" data-seite="10">Grundordnung § 6</a>).</p>
+<h4>Rolle bei der Prüfungsordnung</h4>
+<p>Über einzelne Prüfungsordnungen entscheidet der Senat nicht. Wichtig wird er, wenn ein Problem viele Studiengänge betrifft: über eine Rahmenprüfungsordnung oder eine Empfehlung. Seit August 2026 kann die Grundordnung den studentischen Senatsmitgliedern oder dem AStA ein Vorschlagsrecht für Rahmenprüfungsordnungen geben (<a data-doc="hg" data-seite="117">§ 64 Abs. 1a HG</a>). Die Grundordnung der TU tut das bisher nicht.</p>
+<p class="ass">Eine eigene Seite zum Senat folgt.</p>` },
     { id: "rektorat", name: "Rektorat", typ: "gremium", ebene: "zentral", spalte: 4, farbe: "a",
-      info: "Prüft jede PO auf Rechtmäßigkeit und Vereinbarkeit mit dem Hochschulentwicklungsplan (§ 2 Abs. 4, § 64 Abs. 1 HG). Kann Gremien eine Frist zur Entscheidung setzen (§ 16 Abs. 5 HG)." },
+      info: "Prüft jede PO auf Rechtmäßigkeit und Vereinbarkeit mit dem Hochschulentwicklungsplan (§ 2 Abs. 4, § 64 Abs. 1 HG). Kann Gremien eine Frist zur Entscheidung setzen (§ 16 Abs. 5 HG).",
+      lang: `<h4>Rolle bei der Prüfungsordnung</h4>
+<p>Keine PO ohne das Rektorat: Es prüft jede Prüfungsordnung vor dem Erlass und vor der Veröffentlichung auf ihre Rechtmäßigkeit und darauf, ob sie zum Hochschulentwicklungsplan passt (<a data-doc="hg" data-seite="116">§ 64 Abs. 1 HG</a>, <a data-doc="hg" data-seite="13">§ 2 Abs. 4 HG</a>). Über den Inhalt entscheidet es nicht, das tun Studienbeirat und Fakultätsrat.</p>
+<h4>Hebel für Studierende</h4>
+<ul><li>Das Rektorat kann von jedem Gremium verlangen, dass es in einer angemessenen Frist über eine Sache berät und entscheidet (<a data-doc="hg" data-seite="38">§ 16 Abs. 5 Satz 3 HG</a>). Hilfreich, wenn ein Antrag liegen bleibt.</li>
+<li>Einmal im Semester muss es den studentischen Senatsmitgliedern Gelegenheit zur Information und Beratung über Fragen des Studiums geben (<a data-doc="hg" data-seite="38">§ 16 Abs. 5 Satz 4 HG</a>).</li></ul>
+<p class="ass">Eine eigene Seite zum Rektorat folgt.</p>` },
     { id: "rektorin", name: "Rektor*in", typ: "person", ebene: "zentral", spalte: 5, farbe: "a",
       info: "Fertigt alle Ordnungen aus, also unterschreibt sie (Grundordnung § 16 Abs. 2)." },
     { id: "am", name: "Amtliche Mitteilungen", typ: "stelle", ebene: "zentral", spalte: 6, farbe: "l",
@@ -61,7 +76,15 @@ export default {
     { id: "qvkf", name: "QV-Kommission der Fakultät", typ: "gremium", ebene: "fak", spalte: 3, farbe: "a",
       info: "Kommission zur Qualitätsverbesserung (Grundordnung § 11 Abs. 10). <span class=\"ass\">Zusammensetzung wie bei der Senatskommission (dort 6 von 11 Studierende), wenn die Fakultätsordnung nichts anderes regelt. Noch zu prüfen.</span>" },
     { id: "fr", name: "Fakultätsrat", typ: "gremium", ebene: "fak", spalte: 4, farbe: "a",
-      info: "Erlässt die PO (§ 64 Abs. 1 HG). 15 Stimmen: 8 Professor*innen, 3 akademische Mitarbeitende, 1 Technik/Verwaltung, 3 Studierende (Grundordnung § 11 Abs. 7)." },
+      info: "Erlässt die PO (§ 64 Abs. 1 HG). 15 Stimmen: 8 Professor*innen, 3 akademische Mitarbeitende, 1 Technik/Verwaltung, 3 Studierende (Grundordnung § 11 Abs. 7).",
+      lang: `<h4>Was er entscheidet</h4>
+<p>Der Fakultätsrat beschließt über alle Angelegenheiten der Fakultät, für die nicht das Dekanat oder ein anderes Organ zuständig ist. Dazu gehören die Fakultätsordnung und alle anderen Ordnungen der Fakultät, also auch die Prüfungsordnungen (<a data-doc="hg" data-seite="53">§ 28 Abs. 1 HG</a>).</p>
+<h4>Wer drin sitzt</h4>
+<p>Höchstens 15 stimmberechtigte Mitglieder (<a data-doc="hg" data-seite="53">§ 28 Abs. 2 HG</a>). An der TU: 8 Professor*innen, 3 akademische Mitarbeitende, 1 Person aus Technik und Verwaltung, 3 Studierende. In Fakultäten mit weniger als 16 wahlberechtigten Professor*innen 6 : 2 : 1 : 2. Studierende werden für ein Jahr gewählt, die anderen für zwei. Die Dekanin oder der Dekan leitet die Sitzungen, ohne Stimmrecht (<a data-doc="grundordnung" data-seite="15">Grundordnung § 11 Abs. 7–8</a>).</p>
+<h4>Wo Studierende Gewicht haben</h4>
+<p>Bei einer Prüfungsordnung gilt der Vorschlag des Studienbeirats. Bei organisatorischen Regeln (Zahl der Prüfungen und Module, Prüfungsverfahren, Anwesenheitspflichten) braucht der Fakultätsrat zwei Drittel seiner Stimmen, um davon abzuweichen (<a data-doc="hg" data-seite="116">§ 64 Abs. 1 HG</a>). Das sind 10 von 15. Studierende und akademische Mitarbeitende haben zusammen 6 und können das verhindern.</p>
+<p>Ein Drittel der stimmberechtigten Mitglieder kann eine Sitzung mit eigener Tagesordnung verlangen (<a data-doc="grundordnung" data-seite="17">Grundordnung § 14 Abs. 3</a>). Die Studierenden allein haben dafür nicht genug Stimmen, gemeinsam mit einer weiteren Gruppe schon.</p>
+<p class="ass">Eine eigene Seite zum Fakultätsrat folgt.</p>` },
     { id: "pa", name: "Prüfungsausschuss", typ: "gremium", ebene: "fak", spalte: 6, farbe: "a",
       info: "Wendet die PO an und entscheidet Einzelfälle. Zusammensetzung steht in der PO selbst (Grundordnung § 14 Abs. 1)." },
 
