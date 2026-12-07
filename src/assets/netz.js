@@ -133,7 +133,53 @@
     var info = root.querySelector(".netz-info");
     var aktuell = 0;
 
+    // Listenansicht fürs Handy: dieselben Daten als farbige Felder, ohne waagerechtes Scrollen.
+    var canvas = root.querySelector(".netz-canvas");
+    var liste = document.createElement("div");
+    liste.className = "netz-liste";
+    canvas.parentNode.insertBefore(liste, canvas);
+    var umschalter = document.createElement("button");
+    umschalter.type = "button";
+    umschalter.className = "netz-umschalter";
+    umschalter.textContent = "Als Grafik ansehen";
+    canvas.parentNode.insertBefore(umschalter, canvas);
+    umschalter.addEventListener("click", function () {
+      var g = root.classList.toggle("netz-grafik");
+      umschalter.textContent = g ? "Als Liste ansehen" : "Als Grafik ansehen";
+    });
+    function chip(id) {
+      var k = pos[id].k;
+      return '<button type="button" class="kn-chip typ-' + k.typ + '" data-chip="' + id + '" style="--c:var(--' + k.farbe + ')">' + esc(nm(id)) + "</button>";
+    }
+    function nachEbene(ids) {
+      return data.ebenen.map(function (e) {
+        var drin = ids.filter(function (id) { return pos[id].k.ebene === e.id; });
+        return drin.length ? '<div class="nl-ebene"><span>' + esc(e.label) + "</span><div>" + drin.map(chip).join("") + "</div></div>" : "";
+      }).join("");
+    }
+    function liesteZeichnen(n) {
+      if (n === 0) {
+        liste.innerHTML = nachEbene(data.knoten.map(function (k) { return k.id; }));
+        return;
+      }
+      var s = data.schritte[n - 1], ids = [];
+      s.wer.concat(s.normen).forEach(function (id) { if (ids.indexOf(id) < 0) ids.push(id); });
+      s.kanten.forEach(function (k) { [k[0], k[1]].forEach(function (id) { if (ids.indexOf(id) < 0) ids.push(id); }); });
+      liste.innerHTML = '<p class="nl-k">Beteiligt</p>' + nachEbene(ids) +
+        (s.kanten.length ? '<p class="nl-k">Was passiert</p><ol class="nl-kanten">' + s.kanten.map(function (k) {
+          return "<li>" + chip(k[0]) + ' <span class="nl-pfeil">→</span> ' + chip(k[1]) + ' <span class="nl-was">' + esc(k[2]) + "</span></li>";
+        }).join("") + "</ol>" : "");
+    }
+    liste.addEventListener("click", function (e) {
+      var c = e.target.closest("[data-chip]");
+      if (!c) return;
+      knotenInfo(c.dataset.chip);
+      liste.querySelectorAll(".kn-chip").forEach(function (x) { x.classList.toggle("sel", x.dataset.chip === c.dataset.chip); });
+      if (window.matchMedia("(max-width: 700px)").matches) info.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
     function zeige(n) {
+      liesteZeichnen(n);
       aktuell = n;
       info.hidden = true;
       steps.forEach(function (b) { b.setAttribute("aria-selected", String(+b.dataset.step === n)); });
@@ -232,28 +278,30 @@
     var cache = {};
     function nm(id) { return pos[id] ? pos[id].k.name.replace(/\u00ad/g, "") : id; }
     function kontext(id) {
-      var html = "", nachbarn = {};
+      // Alle Schritte zum Durchscrollen; aufgeklappt nur die, in denen das Feld vorkommt.
+      var html = "", treffer = 0;
       data.schritte.forEach(function (s, i) {
         var ka = s.kanten.filter(function (x) { return x[0] === id || x[1] === id; });
         var dabei = ka.length || s.wer.indexOf(id) >= 0 || s.normen.indexOf(id) >= 0;
-        if (!dabei) return;
-        html += '<li><button type="button" class="dlg-schritt" data-goto="' + (i + 1) + '"><b>' + (i + 1) + "</b> " + esc(s.titel) + "</button>";
+        if (dabei) treffer++;
+        html += '<li><details class="dlg-schritt-box' + (dabei ? " dabei" : "") + '"' + (dabei ? " open" : "") + "><summary><b>" + (i + 1) + "</b> " + esc(s.titel) + (dabei ? ' <span class="dlg-dabei">beteiligt</span>' : "") + "</summary>";
         if (ka.length) {
           html += "<ul>" + ka.map(function (x) {
             var anderer = x[0] === id ? x[1] : x[0];
-            nachbarn[anderer] = 1;
             var pfeil = x[0] === id ? "→ an " : "← von ";
             return "<li>" + pfeil + '<button type="button" class="dlg-kn" data-kn="' + anderer + '">' + esc(nm(anderer)) + "</button>: " + esc(x[2]) + "</li>";
           }).join("") + "</ul>";
         } else if (s.normen.indexOf(id) >= 0) {
           html += "<ul><li>Gilt in diesem Schritt als Regel.</li></ul>";
         }
-        html += '<div class="dlg-text">' + s.text + "</div></li>";
+        html += '<div class="dlg-text">' + s.text + '</div><button type="button" class="dlg-schritt" data-goto="' + (i + 1) + '">In der Grafik zeigen</button></details></li>';
       });
-      return html ? "<ol class=\"dlg-schritte\">" + html + "</ol>" : "<p>In diesem Verfahren nicht direkt beteiligt.</p>";
+      var hinweis = treffer ? '<p class="dlg-hinweis">Aufgeklappt: die ' + treffer + " Schritte, in denen " + esc(nm(id)) + " vorkommt. Die anderen lassen sich mit einem Klick öffnen.</p>" : "<p class=\"dlg-hinweis\">In diesem Verfahren nicht direkt beteiligt.</p>";
+      return hinweis + '<ol class="dlg-schritte">' + html + "</ol>";
     }
     function gross(id) {
       var k = pos[id].k;
+      dlg.dataset.id = id;
       var kopf = '<header class="dlg-kopf" style="--c:var(--' + k.farbe + ')"><div><p class="netz-k">' + TYPNAME[k.typ] + "</p><h2>" + esc(nm(id)) + '</h2></div><button type="button" class="dlg-zu" aria-label="Schließen">✕</button></header>';
       var links = [];
       if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
@@ -265,7 +313,7 @@
       verlinke(dlg);
       if (!dlg.open) dlg.showModal();
       dlg.scrollTop = 0;
-      dlg.querySelector(".dlg-body").scrollTop = 0;
+      dlg.querySelectorAll(".dlg-body>section").forEach(function (x) { x.scrollTop = 0; });
       if (k.url) {
         var ziel = dlg.querySelector(".dlg-seite");
         var u = base() + k.url.replace(/^\//, "");
@@ -289,6 +337,33 @@
       var st = e.target.closest("[data-goto]");
       if (st) { dlg.close(); zeige(+st.dataset.goto); root.scrollIntoView({ block: "start" }); return; }
       var d = e.target.closest("a[data-doc]");
+      var dd = d && docs[d.dataset.doc];
+      if (d && window.HoPoPdf && dd && dd.datei && !(e.metaKey || e.ctrlKey || e.shiftKey)) {
+        // Dokument im großen Fenster zeigen, mit Zurück-Knopf zur Lesestelle.
+        e.preventDefault();
+        var offen2 = dlg.dataset.id, b0 = dlg.querySelector(".dlg-body");
+        var y0 = [].map.call(b0.querySelectorAll("section"), function (x) { return x.scrollTop; });
+        var auf = [].map.call(b0.querySelectorAll("details"), function (x) { return x.open; });
+        var yb = b0.scrollTop;
+        var u = base() + dd.datei.replace(/^\//, "");
+        var ansicht = document.createElement("div");
+        ansicht.className = "dlg-doku";
+        ansicht.innerHTML = '<div class="dlg-doku-kopf"><button type="button" class="doku-zurueck">← Zurück zu: ' + esc(nm(offen2)) + '</button><span><b>' + esc(dd.titel) + "</b> · Stand: " + esc(dd.stand) + (d.dataset.stelle ? " · Stelle gelb markiert" : "") + '</span><a href="' + u + (d.dataset.seite ? "#page=" + d.dataset.seite : "") + '" target="_blank" rel="noopener">↗ Neuer Tab</a></div><div class="doku-pdf"></div>';
+        b0.replaceWith(ansicht);
+        ansicht.querySelector(".doku-zurueck").addEventListener("click", function () {
+          gross(offen2);
+          var setze = function () {
+            dlg.querySelectorAll(".dlg-body details").forEach(function (x, n) { x.open = auf[n]; });
+            dlg.querySelectorAll(".dlg-body>section").forEach(function (x, n) { x.scrollTop = y0[n] || 0; });
+            var nb = dlg.querySelector(".dlg-body"); if (nb) nb.scrollTop = yb;
+          };
+          setze();
+          setTimeout(setze, 350);
+        });
+        window.HoPoPdf.zeige(ansicht.querySelector(".doku-pdf"), u, { seite: d.dataset.seite, stelle: d.dataset.stelle, bis: d.dataset.bis });
+        return;
+      }
+      // Externes Dokument (z. B. PO auf der TU-Seite): in der Dokumentspalte, falls vorhanden.
       if (d && window.HoPoDoku) dlg.close();
     });
     zeige(0);

@@ -7,6 +7,18 @@
   var docs = JSON.parse(panel.querySelector(".doku-data").textContent).liste;
   var frame = panel.querySelector(".doku-frame");
   var pdfBox = panel.querySelector(".doku-pdf");
+  var zurueckBtn = panel.querySelector(".doku-zurueck");
+  var zurueckFn = null;
+  function zurueck(label, fn) {
+    zurueckFn = fn;
+    zurueckBtn.querySelector("span").textContent = label;
+    zurueckBtn.hidden = !fn;
+  }
+  zurueckBtn.addEventListener("click", function () {
+    var fn = zurueckFn;
+    zurueck("", null);
+    if (fn) fn();
+  });
   var wahl = panel.querySelector(".doku-wahl");
   var tab = panel.querySelector(".doku-tab");
   var stand = panel.querySelector(".doku-stand");
@@ -110,7 +122,7 @@
   });
 
   verlinke(document);
-  window.HoPoDoku = { oeffne: oeffne, verlinke: verlinke };
+  window.HoPoDoku = { oeffne: oeffne, verlinke: verlinke, zurueck: zurueck };
 
   // Startdokument: auf großen Bildschirmen gleich daneben zeigen.
   var start = panel.dataset.start;

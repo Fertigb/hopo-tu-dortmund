@@ -234,3 +234,59 @@ mark.stelle{background:rgb(255 214 0/.5);color:transparent;border-radius:2px;pad
 .netz-lh{font-size:12px;font-weight:700;color:var(--mute);margin:14px 0 2px!important}
 .netz-legende.farben i{background:color-mix(in srgb,var(--c) 22%,var(--bg));border:2px solid var(--c);border-radius:3px}
 .netz-steps button[aria-selected=false]:hover{border-color:var(--c)}
+.doku-zurueck{margin:0 12px 8px;align-self:flex-start;font:600 14px Inter,system-ui,sans-serif;background:var(--c);color:var(--bg);border:0;border-radius:999px;padding:8px 14px;cursor:pointer;box-shadow:0 2px 8px rgb(0 0 0/.15)}
+.doku-zurueck[hidden]{display:none}
+.dlg-doku{flex:1;display:flex;flex-direction:column;min-height:0}
+.dlg-doku-kopf{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 24px;border-bottom:1px solid var(--rule);font-size:14px}
+.dlg-doku-kopf .doku-zurueck{margin:0}
+.dlg-doku-kopf a{margin-left:auto}
+.dlg-doku .doku-pdf{border-top:0}
+.dlg-doku .doku-zurueck{background:var(--ink);color:var(--bg)}
+/* Großes Fenster: beide Spalten scrollen einzeln, Schritte aufklappbar */
+.dlg-body{overflow:hidden}
+.dlg-body>section{overflow:auto;min-height:0}
+.dlg-hinweis{font-size:14px;color:var(--mute);margin:0 0 12px}
+.dlg-schritte{gap:8px}
+.dlg-schritte>li{padding:0;opacity:1}
+.dlg-schritt-box summary{cursor:pointer;padding:10px 14px;font-weight:600;font-size:15px;list-style:none;display:flex;align-items:center;gap:8px}
+.dlg-schritt-box summary::-webkit-details-marker{display:none}
+.dlg-schritt-box summary::after{content:"▸";margin-left:auto;color:var(--mute);transition:transform .15s}
+.dlg-schritt-box[open] summary::after{transform:rotate(90deg)}
+.dlg-schritt-box summary b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--ink);font-size:12px;border:1px solid var(--rule)}
+.dlg-schritt-box.dabei summary b{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dlg-schritt-box:not(.dabei) summary{color:var(--mute);font-weight:500}
+.dlg-schritt-box>ul,.dlg-schritt-box>.dlg-text,.dlg-schritt-box>.dlg-schritt{margin-left:14px;margin-right:14px}
+.dlg-schritt-box>.dlg-schritt{margin-top:8px;margin-bottom:12px;font-size:13px;color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.dlg-dabei{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:var(--ink);color:var(--bg);border-radius:3px;padding:1px 6px}
+.dlg-schritte>li:has(.dabei){border-color:var(--ink)}
+@media(max-width:800px){.dlg-body{overflow:auto}.dlg-body>section{overflow:visible}}
+.doku-pdf,.doku-frame{min-height:0}
+@media(max-width:1000px){.doku{top:0;left:0;right:0;bottom:auto;height:100vh;height:100dvh}}
+
+/* Handy: Grafik als Liste */
+.netz-liste,.netz-umschalter{display:none}
+.kn-chip{font:600 14px/1.25 Inter,system-ui,sans-serif;color:var(--ink);background:color-mix(in srgb,var(--c) 16%,var(--bg));border:2px solid var(--c);border-radius:6px;padding:8px 10px;min-height:40px;cursor:pointer;text-align:left}
+.kn-chip.typ-person{border-radius:999px;padding-inline:14px}
+.kn-chip.typ-stelle{border-style:dashed}
+.kn-chip.typ-norm{border-radius:0;background:linear-gradient(225deg,var(--c) 9px,color-mix(in srgb,var(--c) 8%,var(--bg)) 9px)}
+.kn-chip.sel{background:var(--c);color:var(--bg)}
+@media(max-width:700px){
+  .netz-liste{display:block;padding:12px}
+  .netz-umschalter{display:block;margin:0 12px 12px;font:500 14px Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:6px;padding:10px;width:calc(100% - 24px);cursor:pointer}
+  .netz-canvas{display:none}
+  .netz-grafik .netz-canvas{display:block}
+  .netz-grafik .netz-liste{display:none}
+  .nl-ebene{display:grid;gap:6px;margin-bottom:12px}
+  .nl-ebene>span{font-size:12px;font-weight:700;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+  .nl-ebene>div{display:flex;flex-wrap:wrap;gap:6px}
+  .nl-k{font-size:13px;font-weight:700;color:var(--c);margin:4px 0 8px}
+  .nl-kanten{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+  .nl-kanten li{display:flex;flex-wrap:wrap;align-items:center;gap:6px;max-width:none}
+  .nl-pfeil{font-weight:700}
+  .nl-was{flex-basis:100%;font-size:14px;color:var(--mute)}
+  .netz-side{padding:14px}
+  .netz-steps button{font-size:13px;padding:6px 10px 6px 6px}
+  .start-netz{padding-inline:12px}
+  .start-netz .hero h1{font-size:30px}
+}
+@media(max-width:800px){.dlg-body{display:block;overflow:auto}.dlg-body>section{overflow:visible;min-height:auto}.dlg-kopf{padding:12px 16px}.dlg-kopf h2{font-size:24px}.dlg-body>section{padding:14px 16px 24px}.dlg-doku-kopf{padding:8px 12px}}
