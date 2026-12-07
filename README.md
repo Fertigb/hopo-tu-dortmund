@@ -16,7 +16,7 @@ Jede Änderung auf dem Branch `main` wird automatisch gebaut und auf den Branch 
 | `src/ordnungen/` | Seiten zu Gesetzen und Ordnungen |
 | `src/faq/` | FAQ: eine bestehende Regel für sich durchsetzen |
 | `src/playbooks/` | Playbooks: als Gruppe eine Regel ändern |
-| `src/_data/raster.json` | Das Gremien-Raster auf der Startseite und die „Wege“ |
+| `src/_data/gremienraster.json` | Das Gremien-Raster auf der Startseite und die „Wege“ |
 | `src/_data/site.json` | Seitentitel, Hinweisleiste, Menü, Fußzeile |
 | `src/_includes/` | Layouts (Aussehen aller Seiten) |
 | `src/assets/` | Stylesheet und Skript |

@@ -10,12 +10,33 @@
       "datei": "/dokumente/hg-nrw-2026-08-04.pdf",
       "url": "https://recht.nrw.de/lrgv/gesetz/04082026-hochschulgesetz-hg/"
     },
+    "stwg": {
+      "titel": "Studierendenwerksgesetz NRW",
+      "kurz": "StWG",
+      "gruppe": "Gesetze",
+      "stand": "16. September 2014 (spätere Änderungen noch zu prüfen)",
+      "datei": "/dokumente/stwg-2014-09-16.pdf"
+    },
     "grundordnung": {
       "titel": "Grundordnung der TU Dortmund",
       "kurz": "Grundordnung",
       "gruppe": "Ordnungen der TU",
       "stand": "25. November 2025 (AM 40/2025)",
       "datei": "/dokumente/grundordnung-2025-11-25.pdf"
+    },
+    "wahlordnung-tu": {
+      "titel": "Wahlordnung der TU Dortmund",
+      "kurz": "Wahlordnung TU",
+      "gruppe": "Ordnungen der TU",
+      "stand": "13. Juli 2021 (AM 18/2021)",
+      "datei": "/dokumente/wahlordnung-tu-2021-07-13.pdf"
+    },
+    "merkblatt-kommissionen": {
+      "titel": "Merkblatt: Wahl zu den ständigen Kommissionen des Senats",
+      "kurz": "Merkblatt Senatskommissionen",
+      "gruppe": "Ordnungen der TU",
+      "stand": "ohne Datum",
+      "datei": "/dokumente/merkblatt-senatskommissionen.pdf"
     },
     "fsro": {
       "titel": "Fachschaftsrahmenordnung",
@@ -28,8 +49,8 @@
       "titel": "Satzung der Studierendenschaft der TU Dortmund",
       "kurz": "Satzung Studierendenschaft",
       "gruppe": "Ordnungen der Studierendenschaft",
-      "stand": "13. Juni 2022 (AM 20/2022)",
-      "datei": "/dokumente/satzung-studierendenschaft-2022-06-13.pdf"
+      "stand": "30. Juni 2026, genehmigt 12. Oktober 2026 (nichtamtliche Lesefassung)",
+      "datei": "/dokumente/satzung-studierendenschaft-2026-06-30.pdf"
     },
     "stupa-go": {
       "titel": "Geschäftsordnung des Studierendenparlaments",
@@ -86,6 +107,13 @@
       "gruppe": "Ordnungen der Studierendenschaft",
       "stand": "12. Mai 2026",
       "datei": "/dokumente/haertefallrichtlinie-2026-05-12.pdf"
+    },
+    "semesterticket": {
+      "titel": "Semesterticketrichtlinie der Studierendenschaft",
+      "kurz": "Semesterticketrichtlinie",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "1. Februar 2024",
+      "datei": "/dokumente/semesterticket-richtlinie-2024-02-01.pdf"
     },
     "hilfsfonds": {
       "titel": "Richtlinien für Darlehen des Studierendenhilfsfonds",

@@ -40,7 +40,7 @@ stand: "2. Dezember 2026"
 - `div.route` mit 4 `<div><b>Station</b><span>Was passiert</span></div>`: nummerierter Weg.
 - `p.note`: Hinweisbox. `span.ass`: Annahme / noch zu prüfen (kursiv, grau).
 - `ol.steps`: Schrittliste.
-- Raster mit Weg: `{% set weg = "<schlüssel>" %}{% set aktiv = true %}{% set toggleId = "" %}{% include "raster.njk" %}`; Wege stehen in `src/_data/raster.json`.
+- Raster mit Weg: `{% set weg = "<schlüssel>" %}{% set aktiv = true %}{% set toggleId = "" %}{% include "raster.njk" %}`; Wege stehen in `src/_data/gremienraster.json` (die Datei heißt nicht `raster.json`, weil der Name sonst das Frontmatter-Feld `raster:` überdeckt). Das Raster der Gesetze und Ordnungen steht in `src/_data/ordnungsraster.json`; Ordnungsseiten verlinken sich dort ebenfalls über `raster: <Name>`.
 
 ## Inhaltliche Regeln
 

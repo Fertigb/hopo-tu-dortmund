@@ -1,7 +1,7 @@
 {
   "title": "Hochschulpolitik an der TU Dortmund",
   "hinweis": "Im Aufbau: Die zentralen Gremien der Studierendenschaft und erste Musterseiten sind fertig, weitere folgen. Keine Rechtsberatung.",
-  "footer": "Studentisches Informationsprojekt, kein Angebot der TU Dortmund. Keine Rechtsberatung. Quellen: HG NRW (Stand 4. August 2026), Grundordnung der TU (25. November 2025), Satzung der Studierendenschaft (2022) mit ihren Ordnungen und Richtlinien (Stand siehe Dokumentenliste), PO Bachelor ET/IT (2020).",
+  "footer": "Studentisches Informationsprojekt, kein Angebot der TU Dortmund. Keine Rechtsberatung. Quellen: HG NRW (Stand 4. August 2026), Grundordnung der TU (25. November 2025), Satzung der Studierendenschaft (2026) mit ihren Ordnungen und Richtlinien (Stand siehe Dokumentenliste), PO Bachelor ET/IT (2020).",
   "nav": [
     { "label": "Start", "url": "/" },
     { "label": "Gremien", "url": "/gremien/" },

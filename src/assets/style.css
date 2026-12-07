@@ -28,6 +28,13 @@ nav span{color:var(--mute);opacity:.55;padding:4px 0}
 a.chip{border-color:var(--c);border-width:1.5px;font-weight:600;color:var(--c)}
 a.chip:hover{background:color-mix(in srgb,var(--c) 12%,var(--bg))}
 .chip.dim{opacity:.38}
+a.chip{background:color-mix(in srgb,var(--c) 10%,var(--bg))}
+a.chip.pdf{border-style:dashed;font-weight:500;background:var(--bg)}
+a.chip.pdf::after{content:" PDF";font-size:10px;letter-spacing:.04em;opacity:.7}
+span.chip:not(.path){color:var(--mute)}
+.raster.drei{grid-template-columns:110px repeat(3,minmax(190px,1fr));min-width:700px}
+.raster.drei .land{grid-column:2/5}
+.legend .chip{display:inline-block;margin:0 4px;pointer-events:none}
 .chip.path{background:var(--c);color:var(--bg);border-color:var(--c);opacity:1;font-weight:600}
 .chip .n{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;background:var(--bg);color:var(--c);font-size:11px;font-weight:700;margin-right:6px}
 .legend{font-size:13px;color:var(--mute);margin:8px 0 0}

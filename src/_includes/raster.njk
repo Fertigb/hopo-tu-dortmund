@@ -1,13 +1,13 @@
 {#- Gremien-Raster. Aufruf: {% set weg = "anwesenheitspflicht" %}{% set aktiv = false %}{% set toggleId = "showpath" %}{% include "raster.njk" %}
     Ein Feld wird automatisch verlinkt, sobald eine Seite im Frontmatter "raster: <Name>" trägt. -#}
 {%- set links = collections.all | rasterLinks -%}
-<div class="scroll"><div class="raster" data-raster data-weg='{{ raster.wege[weg].stationen | dump if weg else "{}" }}' data-on="{{ 'true' if aktiv else 'false' }}" data-toggle="{{ toggleId }}">
+<div class="scroll"><div class="raster" data-raster data-weg='{{ gremienraster.wege[weg].stationen | dump if weg else "{}" }}' data-on="{{ 'true' if aktiv else 'false' }}" data-toggle="{{ toggleId }}">
 <div></div>
-{%- for k, name in raster.saeulen %}<div class="hd" style="--c:var(--{{ k }})">{{ name }}</div>{% endfor %}
-<div class="lv">Land</div><div class="cell land">{% for n in raster.land %}<span class="chip" data-name="{{ n }}" style="--c:var(--l)">{{ n }}</span>{% endfor %}</div>
-{%- for lv in raster.ebenen %}
+{%- for k, name in gremienraster.saeulen %}<div class="hd" style="--c:var(--{{ k }})">{{ name }}</div>{% endfor %}
+<div class="lv">Land</div><div class="cell land">{% for n in gremienraster.land %}<span class="chip" data-name="{{ n }}" style="--c:var(--l)">{{ n }}</span>{% endfor %}</div>
+{%- for lv in gremienraster.ebenen %}
 <div class="lv">{{ lv[1] }}</div>
-{%- for k, name in raster.saeulen %}{% set cell = raster.zellen[k + "-" + lv[0]] %}
+{%- for k, name in gremienraster.saeulen %}{% set cell = gremienraster.zellen[k + "-" + lv[0]] %}
 <div class="cell">{% if cell.length %}{% for n in cell %}{% if links[n] %}<a class="chip" data-name="{{ n }}" style="--c:var(--{{ k }})" href="{{ links[n] }}">{{ n }}</a>{% else %}<span class="chip" data-name="{{ n }}" style="--c:var(--{{ k }})">{{ n }}</span>{% endif %}{% endfor %}{% else %}<span class="chip dim" style="--c:var(--l)">keine eigenen Gremien</span>{% endif %}</div>
 {%- endfor %}
 {%- endfor %}

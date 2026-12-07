@@ -1,0 +1,50 @@
+{
+  "_hinweis": "Raster für die Seite Ordnungen. Jeder Eintrag: name (wie auf der Seite), doc (Schlüssel aus dokumente.json, optional). Hat eine Seite im Frontmatter 'raster: <name>', verlinkt das Feld auf diese Seite, sonst auf das PDF.",
+  "saeulen": {
+    "a": "Hochschule (TU Dortmund)",
+    "s": "Studierendenschaft",
+    "w": "Studierendenwerk"
+  },
+  "land": [
+    { "name": "Hochschulgesetz NRW", "doc": "hg" },
+    { "name": "Studierendenwerksgesetz", "doc": "stwg" },
+    { "name": "Landesgleichstellungsgesetz" },
+    { "name": "Studiumsqualitätsgesetz" }
+  ],
+  "ebenen": [
+    ["g", "Verfassung"],
+    ["o", "Ordnungen"],
+    ["r", "Geschäftsordnungen, Richtlinien"],
+    ["d", "Dezentral (Fakultät, Fachschaft)"]
+  ],
+  "zellen": {
+    "a-g": [{ "name": "Grundordnung", "doc": "grundordnung" }],
+    "a-o": [{ "name": "Wahlordnung der TU", "doc": "wahlordnung-tu" }],
+    "a-r": [{ "name": "Merkblatt Senatskommissionen", "doc": "merkblatt-kommissionen" }, { "name": "Geschäftsordnung der Hochschulwahlversammlung" }],
+    "a-d": [{ "name": "Prüfungsordnungen" }, { "name": "Fakultätsordnungen" }],
+    "s-g": [{ "name": "Satzung der Studierendenschaft", "doc": "satzung" }],
+    "s-o": [
+      { "name": "Wahlordnung StuPa", "doc": "stupa-wo" },
+      { "name": "Fachschaftsrahmenordnung", "doc": "fsro" },
+      { "name": "Finanzrichtlinie", "doc": "finanzrichtlinie" },
+      { "name": "Beitragsordnung", "doc": "beitragsordnung" },
+      { "name": "Hilfsfonds-Richtlinie", "doc": "hilfsfonds" },
+      { "name": "Härtefall-Richtlinie", "doc": "haertefall" },
+      { "name": "Semesterticketrichtlinie", "doc": "semesterticket" },
+      { "name": "AG-Richtlinie", "doc": "ag-richtlinie" },
+      { "name": "Verfahrensordnung Vollversammlung", "doc": "verfo-svv" },
+      { "name": "Urabstimmungsordnung" }
+    ],
+    "s-r": [
+      { "name": "Geschäftsordnung StuPa", "doc": "stupa-go" },
+      { "name": "Geschäftsordnung AStA", "doc": "asta-go" },
+      { "name": "AStA-Richtlinie", "doc": "asta-richtlinie" },
+      { "name": "Geschäftsordnung FsRK" }
+    ],
+    "s-d": [{ "name": "Fachschaftssatzungen" }, { "name": "Satzungen der autonomen Referate" }],
+    "w-g": [{ "name": "Satzung des Studierendenwerks" }],
+    "w-o": [{ "name": "Beitragsordnung des Studierendenwerks" }],
+    "w-r": [],
+    "w-d": []
+  }
+}
