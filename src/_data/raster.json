@@ -24,6 +24,10 @@
     "anwesenheitspflicht": {
       "titel": "Anwesenheitspflichten in der Prüfungsordnung ändern",
       "stationen": { "Fachschaftsrat": 1, "Studienbeirat": 2, "Fakultätsrat": 3, "Rektorat": 4 }
+    },
+    "po-aendern": {
+      "titel": "Prüfungsordnung ändern",
+      "stationen": { "Fachschaftsrat": 1, "Studienbeirat": 2, "Rektorat": 3, "Fakultätsrat": 4 }
     }
   }
 }

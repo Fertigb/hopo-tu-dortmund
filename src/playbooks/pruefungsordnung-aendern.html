@@ -1,0 +1,120 @@
+---
+title: "Prüfungsordnung ändern"
+kicker: "Playbook · für Fachschaftsräte und studentische Gremienmitglieder"
+layout: layouts/breit.njk
+# Prototyp: noch nicht in Übersichten und Karten. Zum Freischalten die nächste Zeile löschen.
+eleventyExcludeFromCollections: true
+netz: po-aendern
+doku_start: po-etit-ba
+summary: "Wer einer Änderung der Prüfungsordnung zustimmen muss, was drinstehen muss und wo Studierende ansetzen."
+lead: "Die Prüfungsordnung (PO) deines Studiengangs ist keine feste Größe. Der Studienbeirat schlägt Änderungen vor, der Fakultätsrat beschließt sie, das Rektorat prüft. Im Studienbeirat haben Studierende die Hälfte der Stimmen, und genau dort fängt jede Änderung an."
+aside:
+  - titel: Auf einen Blick
+    punkte:
+      - "Dauer: 2–3 Semester <span class=\"ass\">(Schätzung)</span>"
+      - "Vorschlag: Studienbeirat"
+      - "Beschluss: Fakultätsrat"
+      - "Prüfung: Rektorat"
+  - titel: Rechtsgrundlagen
+    punkte:
+      - "<a data-doc=\"hg\" data-seite=\"116\" href=\"https://recht.nrw.de/lrgv/gesetz/04082026-hochschulgesetz-hg/\">HG NRW § 64</a>, § 28 Abs. 8, § 2 Abs. 4"
+      - "<a data-doc=\"grundordnung\" data-seite=\"15\">Grundordnung §§ 11, 16</a>"
+  - titel: Siehe auch
+    punkte:
+      - "<a href=\"/ordnungen/pruefungsordnung/\">Ordnung: Prüfungsordnung</a>"
+      - "<a href=\"/gremien/studienbeirat/\">Gremium: Studienbeirat</a>"
+      - "<a href=\"/playbooks/anwesenheitspflichten-kippen/\">Playbook: Anwesenheitspflichten kippen</a>"
+stand: "7. Dezember 2026 (Prototyp)"
+---
+
+  <p class="note"><strong>So liest du diese Seite:</strong> Links mit ▸ öffnen das Gesetz oder die Ordnung rechts daneben, an der richtigen Stelle. Oben im Dokumentfeld kannst du zwischen Prüfungsordnungen und Gesetzen wechseln. Mit <kbd>Strg</kbd>/<kbd>⌘</kbd> + Klick öffnet sich der Link in einem neuen Tab.</p>
+
+  <h2>Wo entschieden wird</h2>
+  <div class="route">
+    <div><b>Studienbeirat</b><span>beschließt den Vorschlag, halb Studierende</span></div>
+    <div><b>Rektorat</b><span>prüft die Rechtmäßigkeit</span></div>
+    <div><b>Fakultätsrat</b><span>erlässt die PO, Abweichung nur mit 2/3</span></div>
+    <div><b>Amtliche Mitteilungen</b><span>Rektor*in fertigt aus, dann gilt sie</span></div>
+  </div>
+  <p>So steht es in <a data-doc="hg" data-seite="116">§ 64 Abs. 1 HG</a>: Prüfungsordnungen werden „nach Überprüfung durch das Rektorat vom Fachbereichsrat auf Vorschlag des Studienbeirats“ erlassen. Fachbereichsrat heißt an der TU Fakultätsrat.</p>
+  <details class="note">
+    <summary><strong>Im Gremien-Raster ansehen</strong></summary>
+    {% set weg = "po-aendern" %}{% set aktiv = true %}{% set toggleId = "" %}
+    {% include "raster.njk" %}
+  </details>
+
+  <h2>Welche Regel im Weg steht</h2>
+  <p>Eine PO steht nicht allein. Sie muss zu allen Regeln darüber passen. Was weiter oben steht, gewinnt.</p>
+  <ol class="pyramide">
+    <li><span><a data-doc="hg" data-seite="116">Hochschulgesetz NRW</a></span><small>Landtag</small></li>
+    <li><span><a data-doc="grundordnung" data-seite="1">Grundordnung der TU</a></span><small>Senat, 2/3-Mehrheit</small></li>
+    <li><span>Rahmenprüfungsordnung <span class="ass">(gibt es sie für deinen Studiengang? z. B. Lehramt: prüfen)</span></span><small>Senat</small></li>
+    <li><span>Fakultätsordnung <span class="ass">(Dokument folgt)</span></span><small>Fakultätsrat</small></li>
+    <li class="hier"><span><a data-doc="po-etit-ba">Prüfungsordnung des Studiengangs</a></span><small>Fakultätsrat auf Vorschlag des Studienbeirats</small></li>
+    <li><span>Modulhandbuch, Ankündigungen</span><small>keine eigenen Prüfungsregeln erlaubt</small></li>
+  </ol>
+  <p class="note"><strong>Wichtig seit 4. August 2026:</strong> Regelungen in Prüfungsordnungen, die gegen die neuen Bedingungen für Anwesenheitspflichten verstoßen, sind an diesem Tag außer Kraft getreten (<a data-doc="hg" data-seite="185">§ 116 Abs. 2 Nr. 1 HG</a>). Manche alte PO ist also schon heute teilweise ungültig.</p>
+
+  <h2>Was drinstehen muss und was ihr ändern könnt</h2>
+  <p>Das HG schreibt vor, <em>dass</em> eine PO bestimmte Dinge regelt. <em>Wie</em> sie es regelt, entscheiden Studienbeirat und Fakultätsrat. Dort liegt euer Spielraum. Einiges ist aber schon durch das Gesetz festgelegt und lässt sich in der PO nicht verschlechtern.</p>
+  <table class="stack">
+    <thead><tr><th>Thema</th><th>Art</th><th>Was das HG sagt</th><th>Spielraum für euch</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Thema"><strong>Ziel, Abschluss, Zahl der Module</strong></td><td data-l="Art"><span class="tag pflicht">muss rein</span> <span class="tag zwei">2/3</span></td><td data-l="HG">§ 64 Abs. 2 Nr. 1</td><td data-l="Spielraum">Zahl der Module ist „organisatorisch“: Fakultätsrat kann den Vorschlag des Studienbeirats nur mit 2/3 übergehen.</td></tr>
+      <tr><td data-l="Thema"><strong>Module: Inhalt, Lehrform, Teilnahmevoraussetzungen, Arbeitslast, Prüfungsdauer</strong></td><td data-l="Art"><span class="tag pflicht">muss rein</span></td><td data-l="HG"><a data-doc="hg" data-seite="117">§ 64 Abs. 2 Nr. 2</a></td><td data-l="Spielraum">Hier sitzen die meisten Alltagsprobleme: Prüfungsform, Voraussetzungen, Workload.</td></tr>
+      <tr><td data-l="Thema"><strong>Anwesenheitspflicht</strong></td><td data-l="Art"><span class="tag kann">nur unter Bedingungen</span> <span class="tag zwei">2/3</span></td><td data-l="HG"><a data-doc="hg" data-seite="117">§ 64 Abs. 1 Satz 4</a>: nur in der PO selbst, nur wenn geeignet, erforderlich und angemessen, nur mit Regel für Fehlzeiten</td><td data-l="Spielraum">Pflichten streichen oder auf Exkursionen, Praktika und Übungen begrenzen. Siehe <a href="/playbooks/anwesenheitspflichten-kippen/">eigenes Playbook</a>.</td></tr>
+      <tr><td data-l="Thema"><strong>Wiederholung von Prüfungen</strong></td><td data-l="Art"><span class="tag pflicht">muss rein</span></td><td data-l="HG"><a data-doc="hg" data-seite="118">§ 64 Abs. 2 Nr. 4</a>: im Benehmen mit dem Studienbeirat</td><td data-l="Spielraum">Zahl der Versuche, Freiversuch, Fristen. Der Studienbeirat muss angehört werden.</td></tr>
+      <tr><td data-l="Thema"><strong>Nachteilsausgleich</strong></td><td data-l="Art"><span class="tag pflicht">muss rein</span> <span class="tag fest">Gesetz legt fest</span></td><td data-l="HG"><a data-doc="hg" data-seite="118">§ 64 Abs. 2 Nr. 5, Abs. 2a</a>: auf Antrag, im Einzelfall, auch für Anwesenheit</td><td data-l="Spielraum">Die PO kann großzügiger sein, aber nicht enger als das Gesetz.</td></tr>
+      <tr><td data-l="Thema"><strong>Bewertung, Fristen für Noten, Anerkennung</strong></td><td data-l="Art"><span class="tag pflicht">muss rein</span></td><td data-l="HG"><a data-doc="hg" data-seite="118">§ 64 Abs. 2 Nr. 6</a>, <a data-doc="hg" data-seite="114">§ 63a</a></td><td data-l="Spielraum">Höchstfrist für die Korrektur festschreiben. Bei der Anerkennung trägt die Hochschule die Beweislast.</td></tr>
+      <tr><td data-l="Thema"><strong>Prüfungsorgane und Verfahren</strong></td><td data-l="Art"><span class="tag pflicht">muss rein</span> <span class="tag zwei">2/3</span></td><td data-l="HG">§ 64 Abs. 2 Nr. 7</td><td data-l="Spielraum">Zusammensetzung des Prüfungsausschusses, Anmeldung, Rücktritt.</td></tr>
+      <tr><td data-l="Thema"><strong>Rücktritt, Krankheit</strong></td><td data-l="Art"><span class="tag pflicht">muss rein</span> <span class="tag fest">Gesetz legt fest</span></td><td data-l="HG">§ 64 Abs. 2 Nr. 8, <a data-doc="hg" data-seite="114">§ 63 Abs. 7</a>: ärztliche Bescheinigung reicht in der Regel</td><td data-l="Spielraum">Kein Attest mit Diagnose verlangen. Der Nachweis ist hochschulweit einheitlich zu regeln.</td></tr>
+      <tr><td data-l="Thema"><strong>Täuschung, Einsicht in Prüfungsakten</strong></td><td data-l="Art"><span class="tag pflicht">muss rein</span></td><td data-l="HG">§ 64 Abs. 2 Nr. 9, 10</td><td data-l="Spielraum">Einsicht und Kopie der eigenen Klausur sind Pflichtinhalt.</td></tr>
+      <tr><td data-l="Thema"><strong>Online-Prüfungen</strong></td><td data-l="Art"><span class="tag kann">kann rein</span></td><td data-l="HG"><a data-doc="hg" data-seite="118">§ 64 Abs. 2 Satz 2</a></td><td data-l="Spielraum">Nur mit Regeln zum Datenschutz.</td></tr>
+      <tr><td data-l="Thema"><strong>Fristen für die erste Anmeldung</strong></td><td data-l="Art"><span class="tag kann">kann rein</span> <span class="tag fest">Gesetz legt fest</span></td><td data-l="HG"><a data-doc="hg" data-seite="118">§ 64 Abs. 3, 3a</a></td><td data-l="Spielraum">Höchstens drei Semester. Verlängerung u. a. für Kinder, Pflege, Krankheit und Gremienarbeit ist gesetzlich vorgeschrieben.</td></tr>
+    </tbody>
+  </table>
+  <p class="legend"><span class="tag pflicht">muss rein</span> Pflichtinhalt nach § 64 Abs. 2 HG · <span class="tag kann">kann rein</span> freiwillig oder nur unter Bedingungen · <span class="tag fest">Gesetz legt fest</span> Mindeststandard, nicht verhandelbar · <span class="tag zwei">2/3</span> organisatorische Regel: Fakultätsrat braucht 2/3, um vom Vorschlag abzuweichen</p>
+
+  <h2>Mehrheiten</h2>
+  <div class="cols">
+    <div>
+      <h3>Studienbeirat</h3>
+      <p>Halb Lehrende (mit der Studiendekanin oder dem Studiendekan als Vorsitz), halb Studierende. Beide Hälften haben gleich viel Gewicht (<a data-doc="hg" data-seite="53">§ 28 Abs. 8 HG</a>). Ohne mindestens eine studentische Stimme gibt es keine Mehrheit für einen Vorschlag. <span class="ass">Wie Stimmgleichheit ausgeht, regelt die Fakultätsordnung.</span></p>
+    </div>
+    <div>
+      <h3>Fakultätsrat</h3>
+      <p>15 Stimmen: 8 Professor*innen, 3 akademische Mitarbeitende, 1 Technik und Verwaltung, 3 Studierende. Kleine Fakultäten: 6 : 2 : 1 : 2 (<a data-doc="grundordnung" data-seite="15">Grundordnung § 11 Abs. 7</a>).</p>
+      <p>Für 2/3 braucht der Fakultätsrat 10 von 15 Stimmen. Studierende und akademische Mitarbeitende haben zusammen 6 und können das verhindern. In kleinen Fakultäten reichen 4 von 11.</p>
+    </div>
+    <div>
+      <h3>Senat (nur hochschulweit)</h3>
+      <p>5 von 27 Sitzen für Studierende, aber die Stimmen sind so gewichtet, dass jede Gruppe gleich stark ist: ein Viertel des Gewichts (<a data-doc="grundordnung" data-seite="10">Grundordnung § 6 Abs. 1</a>). Wichtig für Rahmenregeln, die viele Studiengänge betreffen.</p>
+    </div>
+  </div>
+
+  <h2>Schritte im Semester</h2>
+  <ol class="steps">
+    <li><strong>Wochen 1–4, Bestandsaufnahme:</strong> PO und Modulhandbuch nebeneinanderlegen (rechts öffnen). Was funktioniert nicht? Kurze Umfrage, Fälle aus der Fachschaftssprechstunde sammeln.</li>
+    <li><strong>Wochen 4–6, Prüfen, ob es überhaupt eine Änderung braucht:</strong> Verstößt die Regel schon gegen das HG, gilt sie vielleicht gar nicht (siehe Hinweis oben). Dann reicht oft eine Klarstellung durch die Studiendekanin oder den Studiendekan.</li>
+    <li><strong>Wochen 6–8, Antrag schreiben:</strong> alte und neue Fassung nebeneinander, kurze Begründung je Änderung. Mit den studentischen Mitgliedern im Studienbeirat abstimmen.</li>
+    <li><strong>Vor der Sitzung, Bündnis bauen:</strong> Lehrende ansprechen, die das Problem auch sehen. Im Fakultätsrat Stimmen zählen, vor allem bei den akademischen Mitarbeitenden.</li>
+    <li><strong>Sitzung Studienbeirat:</strong> Antrag einbringen. Wird er vertagt, nach einem Termin fragen. <span class="ass">Ein Drittel der Mitglieder kann eine Sitzung erzwingen (Grundordnung § 14 Abs. 3); ob das im Studienbeirat gilt, ist zu prüfen.</span></li>
+    <li><strong>Folgesemester, Fakultätsrat:</strong> Nach der Rechtsprüfung beschließt der Fakultätsrat. Bei organisatorischen Regeln braucht er 2/3, um euren Vorschlag zu übergehen.</li>
+    <li><strong>Nachhalten:</strong> In den Amtlichen Mitteilungen nachsehen, wann die neue Fassung gilt. Übergangsregeln lesen. Antrag an die FsRK weitergeben.</li>
+  </ol>
+
+  <h2>Wenn es hakt</h2>
+  <ul>
+    <li><strong>Fakultätsrat entscheidet nicht:</strong> Das Rektorat kann jedem Gremium eine Frist setzen (<a data-doc="hg" data-seite="38">§ 16 Abs. 5 Satz 3 HG</a>). Einmal im Semester muss es außerdem die studentischen Senatsmitglieder zu Fragen des Studiums anhören (ebd., Satz 4).</li>
+    <li><strong>Viele Studiengänge betroffen:</strong> Über AStA und FsRK an die QV-Kommission des Senats. Dort haben Studierende 6 von 11 Stimmen, und ihre Vorlagen muss der Senat behandeln (<a data-doc="grundordnung" data-seite="11">Grundordnung § 7 Abs. 2 Nr. 6</a>).</li>
+    <li><strong>Neu im HG:</strong> Die Grundordnung <em>kann</em> vorsehen, dass Rahmenprüfungsordnungen auf Vorschlag der studentischen Senatsmitglieder, eines zentralen Studienbeirats oder des AStA erlassen werden (<a data-doc="hg" data-seite="117">§ 64 Abs. 1a HG</a>). In der Grundordnung vom 25. November 2025 steht das noch nicht. Ein Ziel für die studentischen Senatsmitglieder.</li>
+    <li><strong>Mitgliederinitiative:</strong> Das HG erlaubt sie, wenn die Grundordnung sie vorsieht (<a data-doc="hg" data-seite="31">§ 11a HG</a>). <span class="ass">In der Grundordnung der TU haben wir keine Regel dazu gefunden; Wahlordnung noch prüfen.</span></li>
+  </ul>
+
+  <h2>Quellen</h2>
+  <ul>
+    <li><a data-doc="hg" data-seite="116">Hochschulgesetz NRW</a>, Stand 4. August 2026, §§ 2, 11a, 16, 22, 28, 63, 63a, 64, 116 (<a href="https://recht.nrw.de/lrgv/gesetz/04082026-hochschulgesetz-hg/">recht.nrw.de</a>)</li>
+    <li><a data-doc="grundordnung" data-seite="1">Grundordnung der TU Dortmund</a> vom 25. November 2025, §§ 6, 7, 11, 14, 16</li>
+    <li><a data-doc="fsro" data-seite="3">Fachschaftsrahmenordnung</a>, Amtliche Mitteilungen 22/2026, §§ 3, 5, 14</li>
+    <li>Beispiel: <a data-doc="po-etit-ba">PO Bachelor Elektrotechnik und Informationstechnik</a> vom 3. September 2020</li>
+  </ul>

@@ -31,5 +31,8 @@
 </main>
 <footer class="wrap">{{ site.footer }}</footer>
 <script src="/assets/raster.js" defer></script>
+{%- for s in skripte %}
+<script src="/assets/{{ s }}" defer></script>
+{%- endfor %}
 </body>
 </html>
