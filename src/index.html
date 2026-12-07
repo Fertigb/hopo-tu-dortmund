@@ -1,38 +1,7 @@
 ---
-layout: layouts/base.njk
+layout: layouts/start.njk
 title: Wer entscheidet was an der TU Dortmund?
+intro: Gremien, gewählte Personen, Gesetze und Ordnungen und wie sie zusammenhängen. Klicke auf ein Feld, dann erscheint unter der Grafik die ganze Seite dazu.
+ansicht: start
 eleventyExcludeFromCollections: true
-skripte: ["doku-pdf.js", "doku.js", "texte.js", "netz.js"]
 ---
-<div class="breit start" style="--c:var(--s)">
-<section class="start-netz">
-  <div class="hero">
-    <h1>Wer entscheidet was an der TU Dortmund?</h1>
-    <p>Gremien, gewählte Personen, Gesetze und Ordnungen und wie sie zusammenhängen. Klicke auf ein Feld: Unter der Grafik erscheint die ganze Seite dazu.</p>
-  </div>
-  {% set netzId = "uebersicht" %}{% set netzInline = "#seite-unten" %}{% include "netz.njk" %}
-  <p class="legend">Die Grafik zeigt die wichtigsten Stellen. Alle Gremien findest du unter <a href="/gremien/">Gremien</a>, alle Gesetze und Ordnungen unter <a href="/ordnungen/">Ordnungen</a>.</p>
-</section>
-<div class="mitdoku">
-  <div class="breit-text start-text">
-    <section id="seite-unten" class="seite-unten" hidden aria-live="polite"></section>
-    <section class="start-wege">
-      <h2>Du willst etwas ändern?</h2>
-      <p class="legend">Ein Playbook zeigt, wo eine Regel entschieden wird, wer zustimmen muss und was ihr im Semester der Reihe nach tun könnt.</p>
-      <div class="cards">
-        {%- for p in collections.playbooks | byTitle %}
-        <a class="card" href="{{ p.url }}" style="--c:var(--{{ p.data.farbe }})"><small>Playbook</small><h3>{{ p.data.title }}</h3><p>{{ p.data.summary }}</p></a>
-        {%- endfor %}
-      </div>
-      <h2>Du hast ein Problem im Studium?</h2>
-      <p class="legend">Eine FAQ zeigt, welche Regel gilt und wie du sie allein durchsetzt.</p>
-      <div class="cards">
-        {%- for p in collections.faq | byTitle %}
-        <a class="card" href="{{ p.url }}" style="--c:var(--{{ p.data.farbe }})"><small>FAQ</small><h3>{{ p.data.title }}</h3><p>{{ p.data.summary }}</p></a>
-        {%- endfor %}
-      </div>
-    </section>
-  </div>
-  {% include "doku.njk" %}
-</div>
-</div>
