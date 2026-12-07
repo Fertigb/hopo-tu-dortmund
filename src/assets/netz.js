@@ -230,7 +230,7 @@
         zeichneKanten(eig, true, true);
         Object.keys(nodes).forEach(function (o) { nodes[o].classList.toggle("dim", !nah[o]); });
       }
-      var html = '<p class="netz-k">' + TYPNAME[k.typ] + '</p><h3>' + k.name.replace(/­/g, "") + "</h3><p>" + k.info + "</p>";
+      var html = '<p class="netz-k" style="--c:var(--' + k.farbe + ')">' + TYPNAME[k.typ] + '</p><h3>' + k.name.replace(/­/g, "") + "</h3><p>" + k.info + "</p>";
       var links = [];
       if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '" data-merken>Eigene Seite öffnen</a>');
       if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + (k.stelle ? ' data-stelle="' + esc(k.stelle) + '"' : "") + (k.bis ? ' data-bis="' + esc(k.bis) + '"' : "") + ">Im Dokument ansehen</a>");

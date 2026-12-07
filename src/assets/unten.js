@@ -41,6 +41,8 @@
         var doc = new DOMParser().parseFromString(html, "text/html");
         var teile = doc.querySelectorAll(".breit-kopf, .breit-text, main > section.page, .text-seite");
         ziel.innerHTML = "";
+        var breit = doc.querySelector(".breit[style]");
+        if (breit) ziel.setAttribute("style", breit.getAttribute("style"));
         [].forEach.call(teile, function (t) { ziel.appendChild(document.importNode(t, true)); });
         if (!ziel.children.length) ziel.innerHTML = '<p class="ass">Seite konnte nicht geladen werden.</p>';
         fertig(ziel);

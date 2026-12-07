@@ -8,12 +8,13 @@ Jede Inhaltsseite ist eine `.html`-Datei mit Frontmatter im passenden Ordner. Or
 
 - **Gremium** (`src/gremien/`): Abschnitte als `<h2>` mit genau diesen Titeln:
   1. Kompakt · 2. Legitimation & Rechtsgrundlagen · 3. Zusammensetzung & Wahlmodus · 4. Aufgaben & Beschlusskompetenzen · 5. Studentische Einflussnahme & Hebel · 6. Verfahrens- & Genehmigungswege
-- **Ordnung** (`src/ordnungen/`): 1. Worum geht es? · 2. Rang und wer sie erlässt · 3. Die wichtigsten Regeln · 4. Wie sie geändert wird · 5. Welche Gremien sie anwenden · 6. Aktuelle Fassung
+- **Ordnung** (`src/ordnungen/`): 1. Worum geht es? · 2. Rang und wer sie erlässt · 3. Die wichtigsten Regeln · 4. Wie sie geändert wird · 5. Welche Gremien sie anwenden · 6. Aktuelle Fassung. Wie Gremien im Layout `layouts/breit.njk` (Erklärung links, PDF rechts) mit `doc: <id>`, `doku_start: <id>`, `raster: <Name im Ordnungsraster>`; Abschnitt 6 bindet die Gliederung ein: `{% set glDoc = "<id>" %}{% set glOffen = false %}{% include "gliederung.njk" %}` (Daten: `src/_data/gliederung.json`, automatisch aus den PDFs gezogen).
 - **FAQ** (`src/faq/`): Die Situation · Was gilt · Was du tun kannst · Wer hilft · Passiert das öfter? (Link zum Playbook)
 - **Playbook** (`src/playbooks/`): Wo entschieden wird (Raster mit Weg + Route) · Welche Regel im Weg steht · Mehrheiten · Schritte im Semester
 - Geplant: Glossar, Mitmachen (Hochschulgruppen). Menüpunkte in `src/_data/site.json` haben dann eine URL.
 
-- **Texte** (`src/texte/texte.njk`): Für jedes Dokument mit `datei` in `src/_data/dokumente.json` entsteht automatisch `/texte/<id>/` mit dem PDF eingebettet (Link zum Original nur klein). Das Ordnungs-Raster verlinkt dorthin, solange es keine Erklärseite gibt. Sprung zu einer Seite: `/texte/satzung/#seite=9`.
+- **Texte** (`src/texte/texte.njk`): Für jedes Dokument mit `datei` in `src/_data/dokumente.json` entsteht automatisch `/texte/<id>/` mit dem PDF eingebettet (Link zum Original nur klein). Das Ordnungs-Raster verlinkt dorthin, solange es keine Erklärseite gibt. Sprung zu einer Seite: `/texte/satzung/#seite=9`. Gibt es eine Ordnungsseite mit `doc: <id>`, verweist die Textseite darauf.
+- **Startseite und Reiter** (`layouts/start.njk`, Feld `ansicht`): Start, Gremien, Ordnungen und Playbooks sind dieselbe Seite. Gremien/Ordnungen: Grafik eingeklappt, Raster offen; Playbooks: scrollt zu `#playbooks`. Ein Klick auf Grafikfeld oder Rasterchip lädt die Seite darunter (`src/assets/unten.js`, URL `?zeige=`); zweiter Klick auf dasselbe Feld hebt die Markierung auf. Links mit `data-merken` (z. B. „Ganze Seite öffnen“) merken die Stelle; auf der Zielseite erscheint „← Zurück zu …“.
 - **Gremium, Abschnitt 5** enthält immer zusätzlich `<h3>Wie es im Alltag läuft</h3>` (mit `<p class="note">Aus der Praxis, keine Vorschrift.</p>`) und `<h3>Wenn du drin sitzt: worauf achten</h3>`: ein realistisches Bild von Routine und echtem Spielraum, tauglich für eine öffentliche Seite. Rechtsaussagen darin trotzdem mit Paragraf.
 
 Faustregel: FAQ = Einzelne*r setzt eine bestehende Regel durch. Playbook = Gruppe ändert eine Regel. Jede FAQ verlinkt ihr Playbook über die gemeinsame Ordnung.
