@@ -67,13 +67,13 @@ export default {
       info: "Verkündungsblatt der TU. Eine PO gilt erst nach der Veröffentlichung hier (§ 2 Abs. 4 HG, Grundordnung § 16)." },
 
     // Fakultät
-    { id: "studiendekan", name: "Studiendekan*in", typ: "person", ebene: "fak", spalte: 1, farbe: "a",
+    { id: "studiendekan", name: "Studiendekan*in", typ: "person", ebene: "fak", spalte: 1, farbe: "a", url: "/gremien/dekanat/",
       info: "Ein Mitglied des Dekanats (Grundordnung § 11 Abs. 3). Leitet den Studienbeirat (§ 28 Abs. 8 HG). Erste Ansprechperson für einen Änderungswunsch." },
     { id: "sb", name: "Studienbeirat", typ: "gremium", ebene: "fak", spalte: 2, farbe: "a", url: "/gremien/studienbeirat/",
       info: "Halb Lehrende, halb Studierende, beide Hälften gleich stark (§ 28 Abs. 8 HG). Macht den Vorschlag für die PO (§ 64 Abs. 1 HG)." },
-    { id: "qvkf", name: "QV-Kommission der Fakultät", typ: "gremium", ebene: "fak", spalte: 3, farbe: "a",
+    { id: "qvkf", name: "QV-Kommission der Fakultät", typ: "gremium", ebene: "fak", spalte: 3, farbe: "a", url: "/gremien/qv-kommission-fakultaet/",
       info: "Kommission zur Qualitätsverbesserung (Grundordnung § 11 Abs. 10). <span class=\"ass\">Zusammensetzung wie bei der Senatskommission (dort 6 von 11 Studierende), wenn die Fakultätsordnung nichts anderes regelt. Noch zu prüfen.</span>" },
-    { id: "fr", name: "Fakultätsrat", typ: "gremium", ebene: "fak", spalte: 4, farbe: "a",
+    { id: "fr", name: "Fakultätsrat", typ: "gremium", ebene: "fak", spalte: 4, farbe: "a", url: "/gremien/fakultaetsrat/",
       info: "Erlässt die PO (§ 64 Abs. 1 HG). 15 Stimmen: 8 Professor*innen, 3 akademische Mitarbeitende, 1 Technik/Verwaltung, 3 Studierende (Grundordnung § 11 Abs. 7).",
       lang: `<h4>Was er entscheidet</h4>
 <p>Der Fakultätsrat beschließt über alle Angelegenheiten der Fakultät, für die nicht das Dekanat oder ein anderes Organ zuständig ist. Dazu gehören die Fakultätsordnung und alle anderen Ordnungen der Fakultät, also auch die Prüfungsordnungen (<a data-doc="hg" data-seite="53" data-stelle="Dem Fachbereichsrat obliegt die Beschlussfassung" data-bis="sonstigen Ordnungen für den Fachbereich zuständig.">§ 28 Abs. 1 HG</a>).</p>
@@ -81,17 +81,16 @@ export default {
 <p>Höchstens 15 stimmberechtigte Mitglieder (<a data-doc="hg" data-seite="53" data-stelle="Stimmberechtigte Mitglieder des Fachbereichsrats sind insgesamt höchstens 15" data-bis="die auch die Amtszeit bestimmt.">§ 28 Abs. 2 HG</a>). An der TU: 8 Professor*innen, 3 akademische Mitarbeitende, 1 Person aus Technik und Verwaltung, 3 Studierende. In Fakultäten mit weniger als 16 wahlberechtigten Professor*innen 6 : 2 : 1 : 2. Studierende werden für ein Jahr gewählt, die anderen für zwei. Die Dekanin oder der Dekan leitet die Sitzungen, ohne Stimmrecht (<a data-doc="grundordnung" data-seite="15" data-stelle="Stimmberechtigte Mitglieder des Fakultätsrats sind" data-bis="Vorsitzende/Vorsitzender des Fakultätsrats.">Grundordnung § 11 Abs. 7–8</a>).</p>
 <h4>Wo Studierende Gewicht haben</h4>
 <p>Bei einer Prüfungsordnung gilt der Vorschlag des Studienbeirats. Bei organisatorischen Regeln (Zahl der Prüfungen und Module, Prüfungsverfahren, Anwesenheitspflichten) braucht der Fakultätsrat zwei Drittel seiner Stimmen, um davon abzuweichen (<a data-doc="hg" data-seite="116" data-stelle="Hochschulprüfungen werden auf Grund von Prüfungsordnungen abgelegt" data-bis="des Studienbeirats zu erlassen sind.">§ 64 Abs. 1 HG</a>). Das sind 10 von 15. Studierende und akademische Mitarbeitende haben zusammen 6 und können das verhindern.</p>
-<p>Ein Drittel der stimmberechtigten Mitglieder kann eine Sitzung mit eigener Tagesordnung verlangen (<a data-doc="grundordnung" data-seite="17" data-stelle="Das Gremium ist unverzüglich einzuberufen" data-bis="Tagesordnungspunkte verlangt.">Grundordnung § 14 Abs. 3</a>). Die Studierenden allein haben dafür nicht genug Stimmen, gemeinsam mit einer weiteren Gruppe schon.</p>
-<p class="ass">Eine eigene Seite zum Fakultätsrat folgt.</p>` },
+<p>Ein Drittel der stimmberechtigten Mitglieder kann eine Sitzung mit eigener Tagesordnung verlangen (<a data-doc="grundordnung" data-seite="17" data-stelle="Das Gremium ist unverzüglich einzuberufen" data-bis="Tagesordnungspunkte verlangt.">Grundordnung § 14 Abs. 3</a>). Die Studierenden allein haben dafür nicht genug Stimmen, gemeinsam mit einer weiteren Gruppe schon.</p>` },
     { id: "pa", name: "Prüfungsausschuss", typ: "gremium", ebene: "fak", spalte: 6, farbe: "a",
       info: "Wendet die PO an und entscheidet Einzelfälle. Zusammensetzung steht in der PO selbst (Grundordnung § 14 Abs. 1)." },
 
     // Studierende
     { id: "studis", name: "Studierende im Studiengang", typ: "person", ebene: "stud", spalte: 0, farbe: "s",
       info: "Merken zuerst, wo eine Regel nicht funktioniert. Wählen Fachschaftsrat und ihre Vertreter*innen in Senat und Fakultätsrat." },
-    { id: "fvv", name: "Fachschafts­vollversammlung", typ: "gremium", ebene: "stud", spalte: 1, farbe: "s",
+    { id: "fvv", name: "Fachschafts­vollversammlung", typ: "gremium", ebene: "stud", spalte: 1, farbe: "s", url: "/gremien/fachschaftsvollversammlung/",
       info: "Oberstes Organ der Fachschaft. Muss auf Verlangen von 5 % der Fachschaft einberufen werden (FsRO § 14 Abs. 2)." },
-    { id: "fsr", name: "Fachschaftsrat", typ: "gremium", ebene: "stud", spalte: 2, farbe: "s",
+    { id: "fsr", name: "Fachschaftsrat", typ: "gremium", ebene: "stud", spalte: 2, farbe: "s", url: "/gremien/fachschaftsrat/",
       info: "Nimmt die fachlichen Belange wahr und soll mit den Vertreter*innen in den Fakultätsgremien zusammenarbeiten (FsRO §§ 3, 5)." },
     { id: "stumi", name: "Studentische Gremien­mitglieder", typ: "person", ebene: "stud", spalte: 3, farbe: "s",
       info: "Die gewählten Studierenden in Studienbeirat und Fakultätsrat. Haben Antrags- und Stimmrecht. Über sie kommt ein Änderungswunsch offiziell auf die Tagesordnung." },
