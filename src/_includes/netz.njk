@@ -15,6 +15,13 @@
         <p class="netz-k">Gesamtbild</p>
         <h3>{{ v.titel }}</h3>
         <p>Die Pfeile zeigen, in welcher Reihenfolge wer beteiligt ist. Wähle oben einen Schritt oder klicke auf ein Feld, um mehr zu erfahren.</p>
+        <p class="netz-lh">Farben</p>
+        <ul class="netz-legende farben">
+          <li><i style="--c:var(--a)"></i> Akademische Selbstverwaltung (TU)</li>
+          <li><i style="--c:var(--s)"></i> Studentische Selbstverwaltung</li>
+          <li><i style="--c:var(--l)"></i> Land NRW, Gesetz, Verwaltung</li>
+        </ul>
+        <p class="netz-lh">Formen</p>
         <ul class="netz-legende">
           <li><i class="lg-gremium"></i> Gremium, Organ</li>
           <li><i class="lg-person"></i> Gewählte Person, Amt</li>
@@ -36,5 +43,6 @@
       </div>
     </div>
   </div>
+  <script type="application/json" class="netz-docs">{{ dokumente.liste | dump | replace("</", "<\\/") | safe }}</script>
   <script type="application/json" class="netz-data">{{ v | dump | replace("</", "<\\/") | safe }}</script>
 </div>

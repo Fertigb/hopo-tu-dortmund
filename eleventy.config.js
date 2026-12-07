@@ -5,6 +5,11 @@ export default function (eleventyConfig) {
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy("src/assets");
   eleventyConfig.addPassthroughCopy("src/dokumente");
+  // PDF-Betrachter (pdf.js) für die Seitenansicht mit markierten Stellen.
+  eleventyConfig.addPassthroughCopy({
+    "node_modules/pdfjs-dist/build/pdf.min.mjs": "assets/pdfjs/pdf.min.mjs",
+    "node_modules/pdfjs-dist/build/pdf.worker.min.mjs": "assets/pdfjs/pdf.worker.min.mjs",
+  });
 
   // Name im Gremien-Raster -> URL der Seite (aus "raster:" im Frontmatter).
   eleventyConfig.addFilter("rasterLinks", (pages) =>

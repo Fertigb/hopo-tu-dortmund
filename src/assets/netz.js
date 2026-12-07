@@ -6,6 +6,7 @@
   var COLW = (W - LABEL - 8) / COLS;
   var TYPNAME = { gremium: "Gremium", person: "Person / Amt", norm: "Gesetz / Ordnung", stelle: "Stelle" };
 
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function el(name, attrs, parent) {
     var e = document.createElementNS(NS, name);
     for (var k in attrs) e.setAttribute(k, attrs[k]);
@@ -173,14 +174,29 @@
       var html = '<p class="netz-k">' + TYPNAME[k.typ] + '</p><h3>' + k.name.replace(/­/g, "") + "</h3><p>" + k.info + "</p>";
       var links = [];
       if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
-      if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + ">Im Dokument ansehen</a>");
+      if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + (k.stelle ? ' data-stelle="' + esc(k.stelle) + '"' : "") + (k.bis ? ' data-bis="' + esc(k.bis) + '"' : "") + ">Im Dokument ansehen</a>");
       if (links.length) html += '<p class="netz-links">' + links.join(" · ") + "</p>";
+      html += '<p><button type="button" class="netz-gross" data-gross="' + id + '">⤢ Ganze Erklärung öffnen</button></p>';
       if (inSchritten.length) html += '<p class="netz-in">Beteiligt in Schritt ' + inSchritten.map(function (i) { return '<button type="button" data-goto="' + i + '">' + i + "</button>"; }).join(" ") + "</p>";
       info.innerHTML = html;
       texte.forEach(function (t) { t.hidden = true; });
       info.hidden = false;
-      if (window.HoPoDoku) window.HoPoDoku.verlinke(info);
+      verlinke(info);
     }
+
+    // Dokument-Links: daneben öffnen, wenn die Seite eine Dokumentansicht hat, sonst in neuem Tab.
+    var docs = JSON.parse((root.querySelector(".netz-docs") || {}).textContent || "{}");
+    function verlinke(scope) {
+      if (window.HoPoDoku) { window.HoPoDoku.verlinke(scope); return; }
+      scope.querySelectorAll("a[data-doc]").forEach(function (a) {
+        var d = docs[a.dataset.doc];
+        if (!d) return;
+        var u = d.datei ? base() + d.datei.replace(/^\//, "") : d.url;
+        a.href = a.dataset.seite && d.datei ? u + "#page=" + a.dataset.seite : u;
+        a.target = "_blank"; a.rel = "noopener";
+      });
+    }
+    verlinke(root);
 
     steps.forEach(function (b) { b.addEventListener("click", function () { zeige(+b.dataset.step); }); });
     root.querySelectorAll("[data-nav]").forEach(function (b) {
@@ -202,6 +218,78 @@
     info.addEventListener("click", function (e) {
       var b = e.target.closest("[data-goto]");
       if (b) zeige(+b.dataset.goto);
+      var g = e.target.closest("[data-gross]");
+      if (g) gross(g.dataset.gross);
+    });
+    Object.keys(nodes).forEach(function (id) {
+      nodes[id].addEventListener("dblclick", function () { gross(id); });
+    });
+
+    // Großes Fenster: volle Erklärung + Zusammenhang im Verfahren.
+    var dlg = document.createElement("dialog");
+    dlg.className = "netz-dlg";
+    document.body.appendChild(dlg);
+    var cache = {};
+    function nm(id) { return pos[id] ? pos[id].k.name.replace(/\u00ad/g, "") : id; }
+    function kontext(id) {
+      var html = "", nachbarn = {};
+      data.schritte.forEach(function (s, i) {
+        var ka = s.kanten.filter(function (x) { return x[0] === id || x[1] === id; });
+        var dabei = ka.length || s.wer.indexOf(id) >= 0 || s.normen.indexOf(id) >= 0;
+        if (!dabei) return;
+        html += '<li><button type="button" class="dlg-schritt" data-goto="' + (i + 1) + '"><b>' + (i + 1) + "</b> " + esc(s.titel) + "</button>";
+        if (ka.length) {
+          html += "<ul>" + ka.map(function (x) {
+            var anderer = x[0] === id ? x[1] : x[0];
+            nachbarn[anderer] = 1;
+            var pfeil = x[0] === id ? "→ an " : "← von ";
+            return "<li>" + pfeil + '<button type="button" class="dlg-kn" data-kn="' + anderer + '">' + esc(nm(anderer)) + "</button>: " + esc(x[2]) + "</li>";
+          }).join("") + "</ul>";
+        } else if (s.normen.indexOf(id) >= 0) {
+          html += "<ul><li>Gilt in diesem Schritt als Regel.</li></ul>";
+        }
+        html += '<div class="dlg-text">' + s.text + "</div></li>";
+      });
+      return html ? "<ol class=\"dlg-schritte\">" + html + "</ol>" : "<p>In diesem Verfahren nicht direkt beteiligt.</p>";
+    }
+    function gross(id) {
+      var k = pos[id].k;
+      var kopf = '<header class="dlg-kopf" style="--c:var(--' + k.farbe + ')"><div><p class="netz-k">' + TYPNAME[k.typ] + "</p><h2>" + esc(nm(id)) + '</h2></div><button type="button" class="dlg-zu" aria-label="Schließen">✕</button></header>';
+      var links = [];
+      if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
+      if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + (k.stelle ? ' data-stelle="' + esc(k.stelle) + '"' : "") + (k.bis ? ' data-bis="' + esc(k.bis) + '"' : "") + ">Im Dokument ansehen</a>");
+      var links_html = links.length ? '<p class="netz-links">' + links.join(" · ") + "</p>" : "";
+      var erkl = '<p class="dlg-kurz">' + k.info + "</p>" + (k.lang ? k.lang : "") + '<div class="dlg-seite"></div>';
+      if (!k.lang && !k.url) erkl += '<p class="ass">Die ausführliche Erklärung zu diesem Feld folgt. Sie wird hier erscheinen, sobald es eine eigene Seite gibt.</p>';
+      dlg.innerHTML = kopf + '<div class="dlg-body"><section class="dlg-erkl"><h3>Erklärung</h3>' + links_html + erkl + '</section><section class="dlg-ktx"><h3>Im Verfahren: ' + esc(data.titel) + "</h3>" + kontext(id) + "</section></div>";
+      verlinke(dlg);
+      if (!dlg.open) dlg.showModal();
+      dlg.scrollTop = 0;
+      dlg.querySelector(".dlg-body").scrollTop = 0;
+      if (k.url) {
+        var ziel = dlg.querySelector(".dlg-seite");
+        var u = base() + k.url.replace(/^\//, "");
+        var fuelle = function (html) {
+          var doc = new DOMParser().parseFromString(html, "text/html");
+          var art = doc.querySelector("article");
+          if (!art) return;
+          art.querySelectorAll(".kicker, h1").forEach(function (e) { e.remove(); });
+          ziel.innerHTML = art.innerHTML;
+          verlinke(ziel);
+        };
+        ziel.innerHTML = '<p class="ass">Lädt die ausführliche Seite …</p>';
+        if (cache[u]) fuelle(cache[u]);
+        else fetch(u).then(function (r) { return r.text(); }).then(function (t) { cache[u] = t; fuelle(t); }).catch(function () { ziel.innerHTML = '<p class="ass">Seite konnte nicht geladen werden.</p>'; });
+      }
+    }
+    dlg.addEventListener("click", function (e) {
+      if (e.target === dlg || e.target.closest(".dlg-zu")) { dlg.close(); return; }
+      var kn = e.target.closest("[data-kn]");
+      if (kn) { gross(kn.dataset.kn); knotenInfo(kn.dataset.kn); return; }
+      var st = e.target.closest("[data-goto]");
+      if (st) { dlg.close(); zeige(+st.dataset.goto); root.scrollIntoView({ block: "start" }); return; }
+      var d = e.target.closest("a[data-doc]");
+      if (d && window.HoPoDoku) dlg.close();
     });
     zeige(0);
     root.dataset.ready = "1";
