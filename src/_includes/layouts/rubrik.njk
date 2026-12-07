@@ -11,9 +11,20 @@ layout: layouts/base.njk
   <h2>Alle fertigen Seiten</h2>
   {%- elif raster_typ == "ordnungen" %}
   <h2>Alle Gesetze und Ordnungen im Raster</h2>
-  <p class="legend">Oben steht, was mehr Gewicht hat: Landesgesetze gehen allem vor, die Verfassung einer Ebene (Grundordnung, Satzung) geht ihren Ordnungen vor. <a class="chip" style="--c:var(--a)">so</a> = Erklärseite, <a class="chip pdf" style="--c:var(--a)">so</a> = Originaltext, <span class="chip" style="--c:var(--l)">so</span> = fehlt uns noch.</p>
+  <p class="legend">Oben steht, was mehr Gewicht hat: Landesgesetze gehen allem vor, die Verfassung einer Ebene (Grundordnung, Satzung) geht ihren Ordnungen vor. <a class="chip" style="--c:var(--a)">so</a> = Erklärseite, <a class="chip pdf" style="--c:var(--a)">so</a> = Text zum Lesen, <span class="chip" style="--c:var(--l)">so</span> = fehlt uns noch.</p>
   {% include "ordnungsraster.njk" %}
-  <h2>Alle fertigen Seiten</h2>
+  <h2>Alle Texte zum Lesen</h2>
+  <p class="legend">Jeder Text öffnet sich direkt auf unserer Seite. Den Link zur amtlichen Fassung findest du jeweils oben rechts.</p>
+  {%- for g in dokumente.gruppen %}{% set liste = collections.texte | textGruppe(g) %}
+  {%- if liste.length %}
+  <h3>{{ g }}</h3>
+  <div class="cards text-karten">
+  {%- for t in liste %}
+    <a class="card" href="{{ t.url }}" style="--c:var(--{{ t.data.farbe }})"><small>{{ dokumente.liste[t.data.docId].stand }}</small><h3>{{ t.data.title }}</h3></a>
+  {%- endfor %}
+  </div>
+  {%- endif %}{% endfor %}
+  <h2>Erklärseiten</h2>
   {%- endif %}
   <div class="cards">
   {%- for p in collections[sammlung] | byTitle %}

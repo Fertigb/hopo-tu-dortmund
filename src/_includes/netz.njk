@@ -1,20 +1,23 @@
 {#- Vernetzungsgrafik eines Verfahrens. Aufruf: {% set netzId = "po-aendern" %}{% include "netz.njk" %}
+    Optional vorher {% set netzInline = "#seite-unten" %}: ein Klick auf ein Feld lädt dessen Seite in dieses Element.
     Daten: src/_data/verfahren/<name>.js. Zeichnen und Klicken: src/assets/netz.js -#}
 {%- set v = verfahren[netzId] -%}
-<div class="netz" data-netz>
+<div class="netz{% if not v.schritte.length %} netz-ohne-schritte{% endif %}" data-netz{% if netzInline %} data-inline="{{ netzInline }}"{% endif %}>
+  {%- if v.schritte.length %}
   <div class="netz-steps" role="tablist" aria-label="Schritte">
     <button type="button" role="tab" data-step="0" aria-selected="true"><b>◎</b> Gesamtbild</button>
     {%- for s in v.schritte %}
     <button type="button" role="tab" data-step="{{ loop.index }}" aria-selected="false"><b>{{ loop.index }}</b> {{ s.titel }}</button>
     {%- endfor %}
   </div>
+  {%- endif %}
   <div class="netz-main">
     <div class="netz-canvas" tabindex="-1"><svg class="netz-svg" role="img" aria-label="Grafik: {{ v.titel }}"></svg></div>
     <div class="netz-side">
       <div class="netz-text" data-text="0">
         <p class="netz-k">Gesamtbild</p>
         <h3>{{ v.titel }}</h3>
-        <p>Die Pfeile zeigen, in welcher Reihenfolge wer beteiligt ist. Wähle oben einen Schritt oder klicke auf ein Feld, um mehr zu erfahren.</p>
+        <p>{% if v.intro %}{{ v.intro }}{% else %}Die Pfeile zeigen, in welcher Reihenfolge wer beteiligt ist. Wähle oben einen Schritt oder klicke auf ein Feld, um mehr zu erfahren.{% endif %}</p>
         <p class="netz-lh">Farben</p>
         <ul class="netz-legende farben">
           <li><i style="--c:var(--a)"></i> Akademische Selbstverwaltung (TU)</li>
@@ -37,10 +40,12 @@
       </div>
       {%- endfor %}
       <div class="netz-info" hidden></div>
+      {%- if v.schritte.length %}
       <div class="netz-nav">
         <button type="button" data-nav="-1">← Zurück</button>
         <button type="button" data-nav="1">Weiter →</button>
       </div>
+      {%- endif %}
     </div>
   </div>
   <script type="application/json" class="netz-docs">{{ dokumente.liste | dump | replace("</", "<\\/") | safe }}</script>

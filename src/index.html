@@ -2,25 +2,37 @@
 layout: layouts/base.njk
 title: Wer entscheidet was an der TU Dortmund?
 eleventyExcludeFromCollections: true
-skripte: ["doku-pdf.js", "netz.js"]
+skripte: ["doku-pdf.js", "doku.js", "texte.js", "netz.js"]
 ---
-<section class="start-netz" style="--c:var(--s)">
+<div class="breit start" style="--c:var(--s)">
+<section class="start-netz">
   <div class="hero">
     <h1>Wer entscheidet was an der TU Dortmund?</h1>
-    <p>Gremien, gewählte Personen, Gesetze und Ordnungen und wie sie zusammenhängen. Wähle einen Schritt, um zu sehen, wer wann beteiligt ist. Klicke auf ein Feld für mehr.</p>
+    <p>Gremien, gewählte Personen, Gesetze und Ordnungen und wie sie zusammenhängen. Klicke auf ein Feld: Unter der Grafik erscheint die ganze Seite dazu.</p>
   </div>
-  {% set netzId = "po-aendern" %}{% include "netz.njk" %}
-  <p class="legend">Beispielweg: <a href="/playbooks/pruefungsordnung-aendern/">Prüfungsordnung ändern</a>, mit allen Paragrafen und dem Gesetz zum Nachlesen daneben. Weitere Wege folgen.</p>
+  {% set netzId = "uebersicht" %}{% set netzInline = "#seite-unten" %}{% include "netz.njk" %}
+  <p class="legend">Die Grafik zeigt die wichtigsten Stellen. Alle Gremien findest du unter <a href="/gremien/">Gremien</a>, alle Gesetze und Ordnungen unter <a href="/ordnungen/">Ordnungen</a>.</p>
 </section>
-<section class="wrap">
-  <h2>Alle Gremien im Raster</h2>
-  <p class="legend">Fett umrandete Felder haben schon eine Seite. Mit dem Schalter darunter siehst du, welchen Weg eine Änderung nimmt.</p>
-  {% set weg = "anwesenheitspflicht" %}{% set aktiv = false %}{% set toggleId = "showpath" %}
-  {% include "raster.njk" %}
-  <p class="legend"><label><input type="checkbox" id="showpath"> Weg zeigen: {{ gremienraster.wege[weg].titel }}</label></p>
-  <div class="cards">
-    {%- for name in ["gremien", "ordnungen", "faq", "playbooks"] %}{% for p in collections[name] | byTitle %}
-    <a class="card" href="{{ p.url }}" style="--c:var(--{{ p.data.farbe }})"><small>{{ p.data.typ }}</small><h3>{{ p.data.title }}</h3><p>{{ p.data.summary }}</p></a>
-    {%- endfor %}{% endfor %}
+<div class="mitdoku">
+  <div class="breit-text start-text">
+    <section id="seite-unten" class="seite-unten" hidden aria-live="polite"></section>
+    <section class="start-wege">
+      <h2>Du willst etwas ändern?</h2>
+      <p class="legend">Ein Playbook zeigt, wo eine Regel entschieden wird, wer zustimmen muss und was ihr im Semester der Reihe nach tun könnt.</p>
+      <div class="cards">
+        {%- for p in collections.playbooks | byTitle %}
+        <a class="card" href="{{ p.url }}" style="--c:var(--{{ p.data.farbe }})"><small>Playbook</small><h3>{{ p.data.title }}</h3><p>{{ p.data.summary }}</p></a>
+        {%- endfor %}
+      </div>
+      <h2>Du hast ein Problem im Studium?</h2>
+      <p class="legend">Eine FAQ zeigt, welche Regel gilt und wie du sie allein durchsetzt.</p>
+      <div class="cards">
+        {%- for p in collections.faq | byTitle %}
+        <a class="card" href="{{ p.url }}" style="--c:var(--{{ p.data.farbe }})"><small>FAQ</small><h3>{{ p.data.title }}</h3><p>{{ p.data.summary }}</p></a>
+        {%- endfor %}
+      </div>
+    </section>
   </div>
-</section>
+  {% include "doku.njk" %}
+</div>
+</div>

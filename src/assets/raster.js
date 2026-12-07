@@ -16,9 +16,13 @@
       } else c.classList.add("dim");
     });
   }
-  document.querySelectorAll("[data-raster]").forEach(function (r) {
-    zeige(r, r.dataset.on === "true");
-    var box = document.getElementById(r.dataset.toggle || "");
-    if (box) box.addEventListener("change", function () { zeige(r, box.checked); });
-  });
+  function init(scope) {
+    scope.querySelectorAll("[data-raster]").forEach(function (r) {
+      zeige(r, r.dataset.on === "true");
+      var box = r.dataset.toggle && scope.querySelector("#" + r.dataset.toggle);
+      if (box) box.addEventListener("change", function () { zeige(r, box.checked); });
+    });
+  }
+  init(document);
+  window.HoPoRaster = { init: init };
 })();

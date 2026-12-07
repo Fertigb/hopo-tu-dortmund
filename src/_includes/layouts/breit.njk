@@ -31,31 +31,7 @@ skripte: ["doku-pdf.js", "doku.js", "netz.js"]
     <article class="breit-text">
 {{ content | safe }}
     </article>
-    <aside class="doku" data-doku data-start="{{ doku_start }}" aria-label="Dokument daneben" aria-hidden="true">
-      <div class="doku-griff" title="Ziehen, um die Breite zu ändern"></div>
-      <div class="doku-kopf">
-        <label class="doku-label">Dokument
-          <select class="doku-wahl">
-            {%- for g in dokumente.gruppen %}
-            <optgroup label="{{ g }}">
-              {%- for id, d in dokumente.liste %}{% if d.gruppe == g %}
-              <option value="{{ id }}">{{ d.kurz }} · {{ d.stand }}</option>
-              {%- endif %}{% endfor %}
-            </optgroup>
-            {%- endfor %}
-          </select>
-        </label>
-        <button type="button" data-breite title="Breiter oder schmaler">⇔</button>
-        <a class="doku-tab" target="_blank" rel="noopener" title="In neuem Tab öffnen">↗</a>
-        <button type="button" data-zu title="Schließen">✕</button>
-      </div>
-      <p class="doku-stand"></p>
-      <button type="button" class="doku-zurueck" hidden>← <span></span></button>
-      <p class="doku-hinweis" hidden>Bleibt die Fläche leer? Die TU-Seite erlaubt das Einbetten vielleicht nicht. <a target="_blank" rel="noopener">Im neuen Tab öffnen</a></p>
-      <div class="doku-pdf" hidden tabindex="0" aria-label="Dokument"></div>
-      <iframe class="doku-frame" title="Dokument"></iframe>
-      <script type="application/json" class="doku-data">{{ dokumente | dump | replace("</", "<\\/") | safe }}</script>
-    </aside>
+    {% include "doku.njk" %}
   </div>
   <button type="button" class="doku-auf" data-doku-auf="{{ doku_start }}">Dokumente</button>
 </div>

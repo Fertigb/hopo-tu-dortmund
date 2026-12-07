@@ -14,18 +14,30 @@
     return libP;
   }
   var docs = {}; // url -> Promise<PDFDocumentProxy>
-  var aktuell = null; // { url, box, seiten: [], pdf }
+  // Jeder Betrachter (Kasten) hat seine eigene Instanz: box._hopo = { url, box, seiten: [], pdf }.
+  // So können mehrere PDFs gleichzeitig auf einer Seite stehen.
 
   // Normalisieren für die Suche: ohne Leerraum und Bindestriche, Kleinbuchstaben.
   function norm(t) { return t.replace(/[\s­\-‐‑]+/g, "").toLowerCase(); }
 
+  // Seiten weit weg vom sichtbaren Bereich wieder freigeben. Sonst läuft bei langen Dokumenten
+  // der Speicher für Zeichenflächen voll (v. a. Safari/iPhone), und spätere Seiten bleiben leer.
+  function freigeben(seite) {
+    if (!seite.fertig || seite.el.querySelector("mark.stelle")) return;
+    seite.fertig = null; seite.layer = null; seite.gen = (seite.gen || 0) + 1;
+    seite.el.querySelectorAll("canvas").forEach(function (c) { c.width = 0; c.height = 0; });
+    seite.el.textContent = "";
+  }
+
   function render(seite) {
     if (seite.fertig) return seite.fertig;
-    var box = aktuell.box;
-    seite.fertig = Promise.all([lib(), aktuell.pdf]).then(function (r) {
+    var gen = seite.gen || 0;
+    var box = seite.inst.box;
+    seite.fertig = Promise.all([lib(), seite.inst.pdf]).then(function (r) {
       var pdfjs = r[0], pdf = r[1];
       return pdf.getPage(seite.nr).then(function (page) {
-        var breite = box.clientWidth - 24;
+        if ((seite.gen || 0) !== gen) return seite;
+        var breite = Math.min(box.clientWidth - 24, 1000);
         var vp0 = page.getViewport({ scale: 1 });
         var scale = breite / vp0.width;
         var vp = page.getViewport({ scale: scale });
@@ -92,75 +104,79 @@
     return erste;
   }
 
-  function entmarke() {
-    if (!aktuell) return;
-    aktuell.box.querySelectorAll("mark.stelle").forEach(function (mk) {
+  function entmarke(inst) {
+    inst.box.querySelectorAll("mark.stelle").forEach(function (mk) {
       var div = mk.parentNode;
       div.textContent = div.textContent;
     });
   }
 
-  function rolle(el, mitte) {
-    var box = aktuell.box;
+  function rolle(inst, el, mitte) {
+    var box = inst.box;
     var y = el.getBoundingClientRect().top - box.getBoundingClientRect().top + box.scrollTop;
     box.scrollTop = mitte ? y - box.clientHeight / 3 : y - 8;
   }
 
-  function springe(seiteNr, stelle, bis) {
-    var s = aktuell.seiten[(seiteNr || 1) - 1] || aktuell.seiten[0];
+  function springe(inst, seiteNr, stelle, bis) {
+    var s = inst.seiten[(seiteNr || 1) - 1] || inst.seiten[0];
     if (!s) return;
-    entmarke();
-    rolle(s.el);
+    entmarke(inst);
+    rolle(inst, s.el);
     render(s).then(function () {
-      if (!stelle) { rolle(s.el); return; }
+      if (!stelle) { rolle(inst, s.el); return; }
       var mk = markiere(s, stelle, bis);
       // Stelle nicht gefunden: auf der nächsten Seite weitersuchen (Absatz über den Seitenumbruch)
-      if (!mk && aktuell.seiten[s.nr]) {
-        return render(aktuell.seiten[s.nr]).then(function (n) {
+      if (!mk && inst.seiten[s.nr]) {
+        return render(inst.seiten[s.nr]).then(function (n) {
           var mk2 = markiere(n, stelle, bis);
-          rolle(mk2 || s.el, !!mk2);
+          rolle(inst, mk2 || s.el, !!mk2);
         });
       }
-      rolle(mk || s.el, !!mk);
+      rolle(inst, mk || s.el, !!mk);
     });
   }
 
   function zeige(box, url, opt) {
     opt = opt || {};
-    if (aktuell && aktuell.url === url && aktuell.box === box && box.isConnected) {
-      springe(opt.seite, opt.stelle, opt.bis);
+    if (box._hopo && box._hopo.url === url && box.isConnected) {
+      springe(box._hopo, opt.seite, opt.stelle, opt.bis);
       return;
     }
+    if (box._hopo) box._hopo.weg.forEach(function (o) { o.disconnect(); });
     box.textContent = "";
     var lade = document.createElement("p");
     lade.className = "doku-lade";
     lade.textContent = "Dokument wird geladen …";
     box.appendChild(lade);
     if (!docs[url]) docs[url] = lib().then(function (pdfjs) { return pdfjs.getDocument(url).promise; });
-    aktuell = { url: url, box: box, seiten: [], pdf: docs[url] };
-    var dies = aktuell;
+    var dies = box._hopo = { url: url, box: box, seiten: [], pdf: docs[url], weg: [] };
     docs[url].then(function (pdf) {
       return pdf.getPage(1).then(function (p1) {
-        if (aktuell !== dies) return;
+        if (box._hopo !== dies) return;
         var vp = p1.getViewport({ scale: 1 }), ratio = vp.height / vp.width;
-        var breite = box.clientWidth - 24;
+        var breite = Math.min(box.clientWidth - 24, 1000);
         box.textContent = "";
         var beob = new IntersectionObserver(function (es) {
           es.forEach(function (e) { if (e.isIntersecting) render(e.target._seite); });
         }, { root: box, rootMargin: "600px 0px" });
+        var weg = new IntersectionObserver(function (es) {
+          es.forEach(function (e) { if (!e.isIntersecting) freigeben(e.target._seite); });
+        }, { root: box, rootMargin: "2500px 0px" });
+        dies.weg.push(beob, weg);
         for (var i = 1; i <= pdf.numPages; i++) {
           var el = document.createElement("div");
           el.className = "pdf-seite";
           el.style.width = breite + "px";
           el.style.height = breite * ratio + "px";
           el.setAttribute("aria-label", "Seite " + i);
-          var s = { nr: i, el: el };
+          var s = { nr: i, el: el, inst: dies };
           el._seite = s;
           dies.seiten.push(s);
           box.appendChild(el);
           beob.observe(el);
+          weg.observe(el);
         }
-        springe(opt.seite, opt.stelle, opt.bis);
+        springe(dies, opt.seite, opt.stelle, opt.bis);
       });
     }).catch(function () {
       lade.textContent = "Das Dokument konnte nicht geladen werden.";
