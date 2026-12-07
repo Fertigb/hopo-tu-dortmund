@@ -24,6 +24,83 @@
       "stand": "Juni 2026 (AM 22/2026)",
       "datei": "/dokumente/fachschaftsrahmenordnung-2026.pdf"
     },
+    "satzung": {
+      "titel": "Satzung der Studierendenschaft der TU Dortmund",
+      "kurz": "Satzung Studierendenschaft",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "13. Juni 2022 (AM 20/2022)",
+      "datei": "/dokumente/satzung-studierendenschaft-2022-06-13.pdf"
+    },
+    "stupa-go": {
+      "titel": "Geschäftsordnung des Studierendenparlaments",
+      "kurz": "GO StuPa",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "30. Juni 2026",
+      "datei": "/dokumente/stupa-geschaeftsordnung-2026-06-30.pdf"
+    },
+    "stupa-wo": {
+      "titel": "Wahlordnung für die Wahlen zum StuPa",
+      "kurz": "Wahlordnung StuPa",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "Neufassung 7. April 2026",
+      "datei": "/dokumente/stupa-wahlordnung-2026-04-07.pdf"
+    },
+    "beitragsordnung": {
+      "titel": "Beitragsordnung der Studierendenschaft",
+      "kurz": "Beitragsordnung",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "12. Mai 2026 (AM 15/2026)",
+      "datei": "/dokumente/beitragsordnung-2026-05-12.pdf"
+    },
+    "verfo-svv": {
+      "titel": "Verfahrensordnung für Studierendenvollversammlungen",
+      "kurz": "VerfO-SVV",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "12. Januar 2010",
+      "datei": "/dokumente/verfo-svv-2010-01-12.pdf"
+    },
+    "asta-go": {
+      "titel": "Geschäftsordnung des AStA",
+      "kurz": "GO AStA",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "21. September 2026",
+      "datei": "/dokumente/asta-geschaeftsordnung-2026-09-21.pdf"
+    },
+    "asta-richtlinie": {
+      "titel": "Richtlinie zur Amtsausübung des AStA",
+      "kurz": "AStA-Richtlinie",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "3. Februar 2026",
+      "datei": "/dokumente/asta-richtlinie-2026-02-03.pdf"
+    },
+    "finanzrichtlinie": {
+      "titel": "Finanzrichtlinie der Studierendenschaft",
+      "kurz": "Finanzrichtlinie",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "30. Juli 2024",
+      "datei": "/dokumente/finanzrichtlinie-2024-07-30.pdf"
+    },
+    "haertefall": {
+      "titel": "Härtefallrichtlinie (Erlass des Sozialbeitrags)",
+      "kurz": "Härtefallrichtlinie",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "12. Mai 2026",
+      "datei": "/dokumente/haertefallrichtlinie-2026-05-12.pdf"
+    },
+    "hilfsfonds": {
+      "titel": "Richtlinien für Darlehen des Studierendenhilfsfonds",
+      "kurz": "Hilfsfonds-Richtlinie",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "12. Januar 2025",
+      "datei": "/dokumente/hilfsfonds-richtlinie-2025-01-12.pdf"
+    },
+    "ag-richtlinie": {
+      "titel": "Richtlinie für Arbeitsgruppen der Studierendenschaft",
+      "kurz": "AG-Richtlinie",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "13. August 2018",
+      "datei": "/dokumente/ag-richtlinie-2018-08-13.pdf"
+    },
     "po-etit-ba": {
       "titel": "PO Bachelor Elektrotechnik und Informationstechnik",
       "kurz": "PO ET/IT (B.Sc.)",
