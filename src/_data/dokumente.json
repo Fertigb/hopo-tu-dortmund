@@ -1,0 +1,42 @@
+{
+  "_hinweis": "Dokumente für die Seitenansicht neben dem Text. 'datei' = Kopie im Ordner src/dokumente/ (lässt sich immer einbetten, Seitensprünge klappen). 'url' = Original im Netz. Neue Fassung: PDF austauschen oder url ändern, 'stand' anpassen. Fertig.",
+  "gruppen": ["Gesetze", "Ordnungen der TU", "Ordnungen der Studierendenschaft", "Prüfungsordnungen"],
+  "liste": {
+    "hg": {
+      "titel": "Hochschulgesetz NRW",
+      "kurz": "HG NRW",
+      "gruppe": "Gesetze",
+      "stand": "4. August 2026",
+      "datei": "/dokumente/hg-nrw-2026-08-04.pdf",
+      "url": "https://recht.nrw.de/lrgv/gesetz/04082026-hochschulgesetz-hg/"
+    },
+    "grundordnung": {
+      "titel": "Grundordnung der TU Dortmund",
+      "kurz": "Grundordnung",
+      "gruppe": "Ordnungen der TU",
+      "stand": "25. November 2025 (AM 40/2025)",
+      "datei": "/dokumente/grundordnung-2025-11-25.pdf"
+    },
+    "fsro": {
+      "titel": "Fachschaftsrahmenordnung",
+      "kurz": "FsRO",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "Juni 2026 (AM 22/2026)",
+      "datei": "/dokumente/fachschaftsrahmenordnung-2026.pdf"
+    },
+    "po-etit-ba": {
+      "titel": "PO Bachelor Elektrotechnik und Informationstechnik",
+      "kurz": "PO ET/IT (B.Sc.)",
+      "gruppe": "Prüfungsordnungen",
+      "stand": "3. September 2020",
+      "url": "https://www.tu-dortmund.de/storages/tu_website/Dezernat_4/Dez._4.4/pruefungsordnungen/fachstudiengaenge/bachelor/po-elektrotechnik-informationstechnik-ba-20200903.pdf"
+    },
+    "po-raumplanung-ba": {
+      "titel": "PO Bachelor Raumplanung",
+      "kurz": "PO Raumplanung (B.Sc.)",
+      "gruppe": "Prüfungsordnungen",
+      "stand": "30. November 2016",
+      "url": "https://www.tu-dortmund.de/storages/tu_website/Dezernat_4/Dez._4.4/pruefungsordnungen/fachstudiengaenge/bachelor/po-raumplanung-ba-20161130.pdf"
+    }
+  }
+}

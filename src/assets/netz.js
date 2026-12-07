@@ -1,0 +1,211 @@
+// Vernetzungsgrafik: zeichnet Knoten und Pfeile eines Verfahrens als SVG
+// und hebt je Schritt die Beteiligten hervor. Daten kommen aus netz.njk.
+(function () {
+  var NS = "http://www.w3.org/2000/svg";
+  var W = 1400, LABEL = 104, COLS = 7, LANE = 104, NW = 168, NH = 50, TOP = 8;
+  var COLW = (W - LABEL - 8) / COLS;
+  var TYPNAME = { gremium: "Gremium", person: "Person / Amt", norm: "Gesetz / Ordnung", stelle: "Stelle" };
+
+  function el(name, attrs, parent) {
+    var e = document.createElementNS(NS, name);
+    for (var k in attrs) e.setAttribute(k, attrs[k]);
+    if (parent) parent.appendChild(e);
+    return e;
+  }
+  function base() {
+    var b = document.querySelector("a.brand");
+    var h = b ? b.getAttribute("href") : "/";
+    return h.endsWith("/") ? h : h + "/";
+  }
+  function zeilen(name) {
+    // Bricht Namen in höchstens zwei Zeilen um (Leerzeichen und weiche Trennstellen).
+    var max = 20, out = [], line = "";
+    name.split(" ").forEach(function (w) {
+      var test = line ? line + " " + w.replace(/­/g, "") : w.replace(/­/g, "");
+      if (test.length <= max) { line = test; return; }
+      if (w.indexOf("­") > 0 && !line) {
+        var t = w.split("­"); out.push(t[0] + "-"); line = t.slice(1).join(""); return;
+      }
+      if (line) out.push(line);
+      line = w.replace(/­/g, "");
+    });
+    if (line) out.push(line);
+    return out;
+  }
+
+  function init(root) {
+    var data = JSON.parse(root.querySelector(".netz-data").textContent);
+    var svg = root.querySelector(".netz-svg");
+    var lanes = {}, pos = {}, nodes = {};
+    var H = TOP + data.ebenen.length * LANE + 4;
+    svg.setAttribute("viewBox", "0 0 " + W + " " + H);
+
+    var defs = el("defs", {}, svg);
+    ["pfeil", "pfeil-an"].forEach(function (id) {
+      var m = el("marker", { id: id + "-" + data.titel.length, viewBox: "0 0 10 10", refX: 9, refY: 5, markerWidth: 7, markerHeight: 7, orient: "auto-start-reverse" }, defs);
+      el("path", { d: "M0,0 L10,5 L0,10 z", class: id }, m);
+    });
+
+    data.ebenen.forEach(function (e, i) {
+      lanes[e.id] = i;
+      var y = TOP + i * LANE;
+      el("rect", { x: 0, y: y + 2, width: W, height: LANE - 4, rx: 6, class: "lane lane-" + e.id }, svg);
+      var t = el("text", { x: 12, y: y + LANE / 2 + 5, class: "lane-label" }, svg);
+      t.textContent = e.label;
+    });
+
+    var kantenG = el("g", { class: "kanten" }, svg);
+    var knotenG = el("g", { class: "knoten" }, svg);
+
+    data.knoten.forEach(function (k) {
+      var cx = LABEL + k.spalte * COLW + COLW / 2;
+      var cy = TOP + lanes[k.ebene] * LANE + LANE / 2;
+      pos[k.id] = { x: cx, y: cy, k: k };
+      var g = el("g", { class: "kn typ-" + k.typ + (k.ziel ? " ziel" : ""), tabindex: 0, role: "button", "data-id": k.id, style: "--c:var(--" + k.farbe + ")" }, knotenG);
+      var x = cx - NW / 2, y = cy - NH / 2;
+      if (k.typ === "norm") {
+        el("path", { d: "M" + x + "," + y + " h" + (NW - 14) + " l14,14 v" + (NH - 14) + " h-" + NW + " z", class: "form" }, g);
+        el("path", { d: "M" + (x + NW - 14) + "," + y + " v14 h14", class: "falz" }, g);
+      } else {
+        el("rect", { x: x, y: y, width: NW, height: NH, rx: k.typ === "person" ? NH / 2 : 6, class: "form" }, g);
+      }
+      var lines = zeilen(k.name);
+      lines.forEach(function (l, i) {
+        var t = el("text", { x: cx, y: cy + 5 + (i - (lines.length - 1) / 2) * 16, "text-anchor": "middle" }, g);
+        t.textContent = l;
+      });
+      var title = el("title", {}, g); title.textContent = k.name + " (" + TYPNAME[k.typ] + ")";
+      nodes[k.id] = g;
+    });
+
+    function rand(p, toward) {
+      // Punkt auf dem Rand des Kastens in Richtung "toward".
+      var dx = toward.x - p.x, dy = toward.y - p.y;
+      if (Math.abs(dy) * NW > Math.abs(dx) * NH) return { x: p.x + (dy ? dx * (NH / 2) / Math.abs(dy) : 0), y: p.y + Math.sign(dy) * NH / 2, v: true };
+      return { x: p.x + Math.sign(dx) * NW / 2, y: p.y + (dx ? dy * (NW / 2) / Math.abs(dx) : 0), v: false };
+    }
+    function pfad(a, b) {
+      var A = pos[a], B = pos[b];
+      if (!A || !B) return null;
+      var s, e, c1, c2;
+      if (A.y === B.y) {
+        // gleiche Zeile
+        var dir = B.x > A.x ? 1 : -1, weit = Math.abs(B.x - A.x) > COLW * 1.2;
+        // Nachbarn: Bogen unten, weiter entfernt: Bogen oben (so überlagern sich die Beschriftungen nicht)
+        var kante = weit ? -NH / 2 : NH / 2;
+        s = { x: A.x + dir * NW / 4, y: A.y + kante };
+        e = { x: B.x - dir * NW / 4, y: B.y + kante };
+        var lift = weit ? 38 : -24;
+        c1 = { x: s.x + dir * 20, y: s.y - lift }; c2 = { x: e.x - dir * 20, y: e.y - lift };
+      } else {
+        s = rand(A, B); e = rand(B, A);
+        var my = (s.y + e.y) / 2;
+        c1 = s.v ? { x: s.x, y: my } : { x: (s.x + e.x) / 2, y: s.y };
+        c2 = e.v ? { x: e.x, y: my } : { x: (s.x + e.x) / 2, y: e.y };
+      }
+      var mid = {
+        x: 0.125 * s.x + 0.375 * c1.x + 0.375 * c2.x + 0.125 * e.x,
+        y: 0.125 * s.y + 0.375 * c1.y + 0.375 * c2.y + 0.125 * e.y,
+      };
+      return { d: "M" + s.x + "," + s.y + " C" + c1.x + "," + c1.y + " " + c2.x + "," + c2.y + " " + e.x + "," + e.y, mid: mid };
+    }
+    function zeichneKanten(liste, mitText, an) {
+      kantenG.textContent = "";
+      liste.forEach(function (k) {
+        var p = pfad(k[0], k[1]);
+        if (!p) return;
+        var g = el("g", { class: "ka" + (an ? " an" : "") + (pos[k[0]].k.typ === "norm" ? " von-norm" : "") }, kantenG);
+        el("path", { d: p.d, "marker-end": "url(#" + (an ? "pfeil-an-" : "pfeil-") + data.titel.length + ")" }, g);
+        var label = mitText ? k[2] : k.nr;
+        if (label) {
+          var t = el("text", { x: p.mid.x, y: p.mid.y + 4, "text-anchor": "middle", class: mitText ? "" : "nr" }, g);
+          t.textContent = label;
+          var bb = t.getBBox();
+          var r = el("rect", { x: bb.x - 5, y: bb.y - 2, width: bb.width + 10, height: bb.height + 4, rx: mitText ? 4 : 9 }, g);
+          g.insertBefore(r, t);
+        }
+      });
+    }
+
+    var steps = root.querySelectorAll("[data-step]");
+    var texte = root.querySelectorAll(".netz-text");
+    var info = root.querySelector(".netz-info");
+    var aktuell = 0;
+
+    function zeige(n) {
+      aktuell = n;
+      info.hidden = true;
+      steps.forEach(function (b) { b.setAttribute("aria-selected", String(+b.dataset.step === n)); });
+      texte.forEach(function (t) { t.hidden = +t.dataset.text !== n; });
+      var wer = {}, normen = {};
+      if (n === 0) {
+        var alle = [];
+        data.schritte.forEach(function (s, i) {
+          if (s.gesamtbild === false) return;
+          s.kanten.forEach(function (k) { alle.push(Object.assign(k.slice(), { nr: String(i + 1) })); });
+        });
+        zeichneKanten(alle, false, false);
+      } else {
+        var s = data.schritte[n - 1];
+        s.wer.forEach(function (id) { wer[id] = 1; });
+        s.normen.forEach(function (id) { normen[id] = 1; });
+        s.kanten.forEach(function (k) { wer[k[0]] = wer[k[0]] || 2; wer[k[1]] = wer[k[1]] || 2; });
+        zeichneKanten(s.kanten, true, true);
+      }
+      Object.keys(nodes).forEach(function (id) {
+        var g = nodes[id], on = n === 0 || wer[id] || normen[id];
+        g.classList.toggle("dim", !on);
+        g.classList.toggle("on", n !== 0 && !!(wer[id] || normen[id]));
+        g.classList.remove("sel");
+      });
+      var aktiv = root.querySelector('[data-step="' + n + '"]');
+      if (aktiv && aktiv.scrollIntoView && root.dataset.ready) aktiv.scrollIntoView({ block: "nearest", inline: "nearest" });
+    }
+
+    function knotenInfo(id) {
+      var k = pos[id].k;
+      Object.keys(nodes).forEach(function (o) { nodes[o].classList.toggle("sel", o === id); });
+      var inSchritten = [];
+      data.schritte.forEach(function (s, i) {
+        var dabei = s.wer.indexOf(id) >= 0 || s.normen.indexOf(id) >= 0 || s.kanten.some(function (x) { return x[0] === id || x[1] === id; });
+        if (dabei) inSchritten.push(i + 1);
+      });
+      var html = '<p class="netz-k">' + TYPNAME[k.typ] + '</p><h3>' + k.name.replace(/­/g, "") + "</h3><p>" + k.info + "</p>";
+      var links = [];
+      if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
+      if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + ">Im Dokument ansehen</a>");
+      if (links.length) html += '<p class="netz-links">' + links.join(" · ") + "</p>";
+      if (inSchritten.length) html += '<p class="netz-in">Beteiligt in Schritt ' + inSchritten.map(function (i) { return '<button type="button" data-goto="' + i + '">' + i + "</button>"; }).join(" ") + "</p>";
+      info.innerHTML = html;
+      texte.forEach(function (t) { t.hidden = true; });
+      info.hidden = false;
+      if (window.HoPoDoku) window.HoPoDoku.verlinke(info);
+    }
+
+    steps.forEach(function (b) { b.addEventListener("click", function () { zeige(+b.dataset.step); }); });
+    root.querySelectorAll("[data-nav]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var n = aktuell + +b.dataset.nav;
+        if (n < 0) n = data.schritte.length; if (n > data.schritte.length) n = 0;
+        zeige(n);
+      });
+    });
+    root.querySelector(".netz-steps").addEventListener("keydown", function (e) {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      var n = Math.max(0, Math.min(data.schritte.length, aktuell + (e.key === "ArrowRight" ? 1 : -1)));
+      zeige(n); root.querySelector('[data-step="' + n + '"]').focus();
+    });
+    Object.keys(nodes).forEach(function (id) {
+      nodes[id].addEventListener("click", function () { knotenInfo(id); });
+      nodes[id].addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); knotenInfo(id); } });
+    });
+    info.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-goto]");
+      if (b) zeige(+b.dataset.goto);
+    });
+    zeige(0);
+    root.dataset.ready = "1";
+  }
+
+  document.querySelectorAll("[data-netz]").forEach(init);
+})();

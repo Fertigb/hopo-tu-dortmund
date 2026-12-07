@@ -64,3 +64,115 @@ footer{border-top:1px solid var(--rule);padding-block:20px;font-size:13px;color:
 .list{list-style:none;padding:0;margin:0}
 .planned{color:var(--mute);font-size:15px}
 .chip{max-width:100%;hyphens:auto;overflow-wrap:anywhere}
+
+/* ---------- Breites Layout (layouts/breit.njk) ---------- */
+.breit{--pad:max(3vw,16px);--doku-w:44vw}
+.breit-kopf{padding:28px var(--pad) 8px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.breit-kopf .lead{max-width:62ch}
+.eckdaten{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;font-size:14px}
+.eckdaten>div{border-top:3px solid var(--c);background:var(--soft);padding:10px 12px;border-radius:0 0 4px 4px}
+.eckdaten h4{margin:0 0 4px;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:var(--mute)}
+.eckdaten ul{margin:0;padding-left:16px}.eckdaten p{margin:0}
+.breit-netz{padding:0 var(--pad)}
+.breit-netz>h2{margin-top:24px}
+.mitdoku{display:grid;grid-template-columns:minmax(0,1fr) 0;transition:grid-template-columns .2s}
+.doku-offen .mitdoku{grid-template-columns:minmax(0,1fr) var(--doku-w)}
+.doku-offen.doku-breit .mitdoku{grid-template-columns:minmax(0,1fr) 62vw}
+.doku-zieht .mitdoku{transition:none;user-select:none}
+.doku-zieht iframe{pointer-events:none}
+.breit-text{padding:0 var(--pad) 72px;min-width:0}
+.doku-offen .breit-text{padding-right:32px}
+.breit-text table{max-width:1100px}
+.breit-text .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px 28px}
+.breit-text .cols>div>h3:first-child{margin-top:4px}
+
+/* Dokument daneben */
+.doku{position:sticky;top:0;height:100vh;display:none;flex-direction:column;border-left:1px solid var(--rule);background:var(--soft);min-width:0}
+.doku-offen .doku{display:flex}
+.doku-griff{position:absolute;left:-5px;top:0;bottom:0;width:10px;cursor:col-resize;z-index:2}
+.doku-griff:hover,.doku-zieht .doku-griff{background:color-mix(in srgb,var(--c) 30%,transparent)}
+.doku-kopf{display:flex;gap:6px;align-items:end;padding:10px 12px 4px}
+.doku-label{flex:1;font-size:12px;color:var(--mute);font-weight:600;display:grid;gap:2px}
+.doku-wahl{font:inherit;font-size:14px;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:4px;padding:6px 8px;width:100%}
+.doku-kopf button,.doku-kopf a{font:inherit;font-size:15px;line-height:1;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:4px;padding:8px 10px;cursor:pointer;text-decoration:none}
+.doku-kopf button:hover,.doku-kopf a:hover{border-color:var(--c)}
+.doku-stand{margin:0;padding:0 12px 6px;font-size:13px;color:var(--mute)}
+.doku-hinweis{margin:0 12px 8px;font-size:13px;background:var(--warn);color:var(--warnink);padding:6px 10px;border-radius:4px;max-width:none}
+.doku-frame{flex:1;width:100%;border:0;border-top:1px solid var(--rule);background:#fff}
+.doku-auf{position:fixed;right:0;top:40%;writing-mode:vertical-rl;transform:rotate(180deg);font:600 14px Inter,system-ui,sans-serif;background:var(--c);color:var(--bg);border:0;border-radius:0 6px 6px 0;padding:14px 8px;cursor:pointer;z-index:20}
+.doku-offen .doku-auf{display:none}
+a.doc-link{text-decoration-style:dotted}
+a.doc-link::after{content:"▸";font-size:.75em;margin-left:2px;opacity:.7}
+a.zitiert{background:color-mix(in srgb,var(--c) 16%,transparent);border-radius:2px}
+a.doc-fehlt{color:var(--mute)}
+
+/* Vernetzungsgrafik */
+.netz{border:1px solid var(--rule);border-radius:8px;background:var(--bg);overflow:hidden;margin:8px 0 8px}
+.netz-steps{display:flex;gap:4px;overflow-x:auto;padding:8px;border-bottom:1px solid var(--rule);background:var(--soft)}
+.netz-steps button{flex:0 0 auto;font:500 14px Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:999px;padding:6px 12px 6px 6px;cursor:pointer;display:flex;align-items:center;gap:6px}
+.netz-steps button b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--soft);font-size:12px}
+.netz-steps button[aria-selected=true]{background:var(--c);border-color:var(--c);color:var(--bg)}
+.netz-steps button[aria-selected=true] b{background:var(--bg);color:var(--c)}
+.netz-main{display:grid;grid-template-columns:minmax(0,1fr) 360px}
+.netz-canvas{overflow-x:auto;padding:8px}
+.netz-svg{display:block;width:100%;min-width:980px;height:auto;font-family:Inter,system-ui,sans-serif}
+.netz-side{border-left:1px solid var(--rule);padding:16px 18px;display:flex;flex-direction:column;font-size:15px}
+.netz-side h3{font-size:20px;margin:0 0 8px}
+.netz-side p{margin:0 0 10px}
+.netz-k{font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--c);font-weight:700;margin:0 0 4px!important}
+.netz-text,.netz-info{flex:1}
+.netz-nav{display:flex;justify-content:space-between;gap:8px;margin-top:12px}
+.netz-nav button,.netz-in button{font:500 14px Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:4px;padding:6px 12px;cursor:pointer}
+.netz-nav button:hover,.netz-in button:hover{border-color:var(--c)}
+.netz-in button{padding:2px 9px;margin-right:2px}
+.netz-legende{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:6px;font-size:14px}
+.netz-legende i{display:inline-block;width:26px;height:14px;vertical-align:-2px;margin-right:6px;border:1.5px solid var(--mute)}
+.lg-gremium{border-radius:3px}.lg-person{border-radius:7px}.lg-norm{border-radius:0;border-top-right-radius:0;background:linear-gradient(225deg,var(--mute) 5px,transparent 5px)}.lg-stelle{border-style:dashed!important}
+.lane{fill:var(--soft)}
+.lane-recht{fill:color-mix(in srgb,var(--l) 7%,var(--bg))}
+.lane-label{font-size:13px;font-weight:600;fill:var(--mute)}
+.kn{cursor:pointer;transition:opacity .2s}
+.kn .form{fill:var(--bg);stroke:var(--c);stroke-width:1.5}
+.kn.typ-stelle .form{stroke-dasharray:5 4}
+.kn .falz{fill:none;stroke:var(--c);stroke-width:1.5}
+.kn text{font-size:13.5px;font-weight:600;fill:var(--ink);pointer-events:none}
+.kn.ziel .form{stroke-width:3}
+.kn.on .form{fill:var(--c)}
+.kn.on text{fill:var(--bg)}
+.kn.on .falz{stroke:var(--bg)}
+.kn.dim{opacity:.28}
+.kn.sel .form{stroke-width:4;stroke:var(--ink)}
+.kn:hover .form,.kn:focus-visible .form{stroke-width:3}
+.kn:focus{outline:none}
+.ka path{fill:none;stroke:var(--mute);stroke-width:1.6;opacity:.75}
+.ka.von-norm path{stroke-dasharray:3 4}
+.ka.an path{stroke:var(--ink);stroke-width:2.4;opacity:1;stroke-dasharray:8 5;animation:fluss 1.2s linear infinite}
+.ka.an.von-norm path{stroke-dasharray:3 4}
+@keyframes fluss{to{stroke-dashoffset:-26}}
+@media (prefers-reduced-motion:reduce){.ka.an path{animation:none}}
+.ka rect{fill:var(--bg);stroke:var(--rule)}
+.ka text{font-size:12.5px;fill:var(--ink);font-weight:500}
+.ka text.nr{font-weight:700;font-size:11.5px}
+.ka.an rect{stroke:var(--ink)}
+.pfeil{fill:var(--mute)}.pfeil-an{fill:var(--ink)}
+
+/* Pflicht-Tabelle */
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 7px;border-radius:3px;white-space:nowrap}
+.tag.pflicht{background:color-mix(in srgb,var(--a) 15%,var(--bg));color:var(--a)}
+.tag.kann{background:color-mix(in srgb,var(--s) 13%,var(--bg));color:var(--s)}
+.tag.fest{background:var(--warn);color:var(--warnink)}
+.tag.zwei{background:var(--soft);color:var(--ink);border:1px solid var(--rule)}
+.pyramide{list-style:none;padding:0;margin:12px 0;display:grid;gap:4px;max-width:760px}
+.pyramide li{max-width:none;padding:8px 14px;border-left:4px solid var(--c);background:var(--soft);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pyramide li small{color:var(--mute)}
+.pyramide li.hier{background:color-mix(in srgb,var(--c) 14%,var(--bg));font-weight:600}
+
+@media(max-width:1100px){.netz-main{grid-template-columns:minmax(0,1fr)}.netz-side{border-left:0;border-top:1px solid var(--rule)}.breit-kopf{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){
+  .mitdoku,.doku-offen .mitdoku,.doku-offen.doku-breit .mitdoku{grid-template-columns:minmax(0,1fr)}
+  .doku{position:fixed;inset:0;height:auto;z-index:40;border-left:0}
+  .doku-griff,[data-breite]{display:none}
+  .doku-offen .breit-text{padding-right:var(--pad)}
+  .doku-offen{overflow:hidden}
+}
+@media(max-width:1000px){.doku-auf{top:auto;bottom:16px;right:16px;writing-mode:horizontal-tb;transform:none;border-radius:999px;padding:10px 18px;box-shadow:0 4px 14px rgb(0 0 0/.2)}}

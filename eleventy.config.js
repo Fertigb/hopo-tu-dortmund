@@ -4,6 +4,7 @@ export default function (eleventyConfig) {
   // Schreibt absolute Links (/gremien/...) auf den Unterordner von GitHub Pages um.
   eleventyConfig.addPlugin(HtmlBasePlugin);
   eleventyConfig.addPassthroughCopy("src/assets");
+  eleventyConfig.addPassthroughCopy("src/dokumente");
 
   // Name im Gremien-Raster -> URL der Seite (aus "raster:" im Frontmatter).
   eleventyConfig.addFilter("rasterLinks", (pages) =>
