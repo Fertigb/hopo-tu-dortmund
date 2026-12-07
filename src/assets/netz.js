@@ -232,25 +232,26 @@
     var cache = {};
     function nm(id) { return pos[id] ? pos[id].k.name.replace(/\u00ad/g, "") : id; }
     function kontext(id) {
-      var html = "", nachbarn = {};
+      // Alle Schritte zum Durchscrollen; aufgeklappt nur die, in denen das Feld vorkommt.
+      var html = "", treffer = 0;
       data.schritte.forEach(function (s, i) {
         var ka = s.kanten.filter(function (x) { return x[0] === id || x[1] === id; });
         var dabei = ka.length || s.wer.indexOf(id) >= 0 || s.normen.indexOf(id) >= 0;
-        if (!dabei) return;
-        html += '<li><button type="button" class="dlg-schritt" data-goto="' + (i + 1) + '"><b>' + (i + 1) + "</b> " + esc(s.titel) + "</button>";
+        if (dabei) treffer++;
+        html += '<li><details class="dlg-schritt-box' + (dabei ? " dabei" : "") + '"' + (dabei ? " open" : "") + "><summary><b>" + (i + 1) + "</b> " + esc(s.titel) + (dabei ? ' <span class="dlg-dabei">beteiligt</span>' : "") + "</summary>";
         if (ka.length) {
           html += "<ul>" + ka.map(function (x) {
             var anderer = x[0] === id ? x[1] : x[0];
-            nachbarn[anderer] = 1;
             var pfeil = x[0] === id ? "→ an " : "← von ";
             return "<li>" + pfeil + '<button type="button" class="dlg-kn" data-kn="' + anderer + '">' + esc(nm(anderer)) + "</button>: " + esc(x[2]) + "</li>";
           }).join("") + "</ul>";
         } else if (s.normen.indexOf(id) >= 0) {
           html += "<ul><li>Gilt in diesem Schritt als Regel.</li></ul>";
         }
-        html += '<div class="dlg-text">' + s.text + "</div></li>";
+        html += '<div class="dlg-text">' + s.text + '</div><button type="button" class="dlg-schritt" data-goto="' + (i + 1) + '">In der Grafik zeigen</button></details></li>';
       });
-      return html ? "<ol class=\"dlg-schritte\">" + html + "</ol>" : "<p>In diesem Verfahren nicht direkt beteiligt.</p>";
+      var hinweis = treffer ? '<p class="dlg-hinweis">Aufgeklappt: die ' + treffer + " Schritte, in denen " + esc(nm(id)) + " vorkommt. Die anderen lassen sich mit einem Klick öffnen.</p>" : "<p class=\"dlg-hinweis\">In diesem Verfahren nicht direkt beteiligt.</p>";
+      return hinweis + '<ol class="dlg-schritte">' + html + "</ol>";
     }
     function gross(id) {
       var k = pos[id].k;
@@ -266,7 +267,7 @@
       verlinke(dlg);
       if (!dlg.open) dlg.showModal();
       dlg.scrollTop = 0;
-      dlg.querySelector(".dlg-body").scrollTop = 0;
+      dlg.querySelectorAll(".dlg-body>section").forEach(function (x) { x.scrollTop = 0; });
       if (k.url) {
         var ziel = dlg.querySelector(".dlg-seite");
         var u = base() + k.url.replace(/^\//, "");
@@ -294,7 +295,9 @@
       if (d && window.HoPoPdf && dd && dd.datei && !(e.metaKey || e.ctrlKey || e.shiftKey)) {
         // Dokument im großen Fenster zeigen, mit Zurück-Knopf zur Lesestelle.
         e.preventDefault();
-        var offen2 = dlg.dataset.id, b0 = dlg.querySelector(".dlg-body"), y0 = b0 ? b0.scrollTop : 0;
+        var offen2 = dlg.dataset.id, b0 = dlg.querySelector(".dlg-body");
+        var y0 = [].map.call(b0.querySelectorAll("section"), function (x) { return x.scrollTop; });
+        var auf = [].map.call(b0.querySelectorAll("details"), function (x) { return x.open; });
         var u = base() + dd.datei.replace(/^\//, "");
         var ansicht = document.createElement("div");
         ansicht.className = "dlg-doku";
@@ -302,9 +305,12 @@
         b0.replaceWith(ansicht);
         ansicht.querySelector(".doku-zurueck").addEventListener("click", function () {
           gross(offen2);
-          var nb = dlg.querySelector(".dlg-body");
-          if (nb) nb.scrollTop = y0;
-          setTimeout(function () { var b2 = dlg.querySelector(".dlg-body"); if (b2) b2.scrollTop = y0; }, 350);
+          var setze = function () {
+            dlg.querySelectorAll(".dlg-body details").forEach(function (x, n) { x.open = auf[n]; });
+            dlg.querySelectorAll(".dlg-body>section").forEach(function (x, n) { x.scrollTop = y0[n] || 0; });
+          };
+          setze();
+          setTimeout(setze, 350);
         });
         window.HoPoPdf.zeige(ansicht.querySelector(".doku-pdf"), u, { seite: d.dataset.seite, stelle: d.dataset.stelle, bis: d.dataset.bis });
         return;

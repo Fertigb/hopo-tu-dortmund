@@ -242,3 +242,21 @@ mark.stelle{background:rgb(255 214 0/.5);color:transparent;border-radius:2px;pad
 .dlg-doku-kopf a{margin-left:auto}
 .dlg-doku .doku-pdf{border-top:0}
 .dlg-doku .doku-zurueck{background:var(--ink);color:var(--bg)}
+/* Großes Fenster: beide Spalten scrollen einzeln, Schritte aufklappbar */
+.dlg-body{overflow:hidden}
+.dlg-body>section{overflow:auto;min-height:0}
+.dlg-hinweis{font-size:14px;color:var(--mute);margin:0 0 12px}
+.dlg-schritte{gap:8px}
+.dlg-schritte>li{padding:0;opacity:1}
+.dlg-schritt-box summary{cursor:pointer;padding:10px 14px;font-weight:600;font-size:15px;list-style:none;display:flex;align-items:center;gap:8px}
+.dlg-schritt-box summary::-webkit-details-marker{display:none}
+.dlg-schritt-box summary::after{content:"▸";margin-left:auto;color:var(--mute);transition:transform .15s}
+.dlg-schritt-box[open] summary::after{transform:rotate(90deg)}
+.dlg-schritt-box summary b{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--soft);color:var(--ink);font-size:12px;border:1px solid var(--rule)}
+.dlg-schritt-box.dabei summary b{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dlg-schritt-box:not(.dabei) summary{color:var(--mute);font-weight:500}
+.dlg-schritt-box>ul,.dlg-schritt-box>.dlg-text,.dlg-schritt-box>.dlg-schritt{margin-left:14px;margin-right:14px}
+.dlg-schritt-box>.dlg-schritt{margin-top:8px;margin-bottom:12px;font-size:13px;color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.dlg-dabei{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;background:var(--ink);color:var(--bg);border-radius:3px;padding:1px 6px}
+.dlg-schritte>li:has(.dabei){border-color:var(--ink)}
+@media(max-width:800px){.dlg-body{overflow:auto}.dlg-body>section{overflow:visible}}
