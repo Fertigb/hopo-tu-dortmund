@@ -133,7 +133,53 @@
     var info = root.querySelector(".netz-info");
     var aktuell = 0;
 
+    // Listenansicht fürs Handy: dieselben Daten als farbige Felder, ohne waagerechtes Scrollen.
+    var canvas = root.querySelector(".netz-canvas");
+    var liste = document.createElement("div");
+    liste.className = "netz-liste";
+    canvas.parentNode.insertBefore(liste, canvas);
+    var umschalter = document.createElement("button");
+    umschalter.type = "button";
+    umschalter.className = "netz-umschalter";
+    umschalter.textContent = "Als Grafik ansehen";
+    canvas.parentNode.insertBefore(umschalter, canvas);
+    umschalter.addEventListener("click", function () {
+      var g = root.classList.toggle("netz-grafik");
+      umschalter.textContent = g ? "Als Liste ansehen" : "Als Grafik ansehen";
+    });
+    function chip(id) {
+      var k = pos[id].k;
+      return '<button type="button" class="kn-chip typ-' + k.typ + '" data-chip="' + id + '" style="--c:var(--' + k.farbe + ')">' + esc(nm(id)) + "</button>";
+    }
+    function nachEbene(ids) {
+      return data.ebenen.map(function (e) {
+        var drin = ids.filter(function (id) { return pos[id].k.ebene === e.id; });
+        return drin.length ? '<div class="nl-ebene"><span>' + esc(e.label) + "</span><div>" + drin.map(chip).join("") + "</div></div>" : "";
+      }).join("");
+    }
+    function liesteZeichnen(n) {
+      if (n === 0) {
+        liste.innerHTML = nachEbene(data.knoten.map(function (k) { return k.id; }));
+        return;
+      }
+      var s = data.schritte[n - 1], ids = [];
+      s.wer.concat(s.normen).forEach(function (id) { if (ids.indexOf(id) < 0) ids.push(id); });
+      s.kanten.forEach(function (k) { [k[0], k[1]].forEach(function (id) { if (ids.indexOf(id) < 0) ids.push(id); }); });
+      liste.innerHTML = '<p class="nl-k">Beteiligt</p>' + nachEbene(ids) +
+        (s.kanten.length ? '<p class="nl-k">Was passiert</p><ol class="nl-kanten">' + s.kanten.map(function (k) {
+          return "<li>" + chip(k[0]) + ' <span class="nl-pfeil">→</span> ' + chip(k[1]) + ' <span class="nl-was">' + esc(k[2]) + "</span></li>";
+        }).join("") + "</ol>" : "");
+    }
+    liste.addEventListener("click", function (e) {
+      var c = e.target.closest("[data-chip]");
+      if (!c) return;
+      knotenInfo(c.dataset.chip);
+      liste.querySelectorAll(".kn-chip").forEach(function (x) { x.classList.toggle("sel", x.dataset.chip === c.dataset.chip); });
+      if (window.matchMedia("(max-width: 700px)").matches) info.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
     function zeige(n) {
+      liesteZeichnen(n);
       aktuell = n;
       info.hidden = true;
       steps.forEach(function (b) { b.setAttribute("aria-selected", String(+b.dataset.step === n)); });
@@ -298,6 +344,7 @@
         var offen2 = dlg.dataset.id, b0 = dlg.querySelector(".dlg-body");
         var y0 = [].map.call(b0.querySelectorAll("section"), function (x) { return x.scrollTop; });
         var auf = [].map.call(b0.querySelectorAll("details"), function (x) { return x.open; });
+        var yb = b0.scrollTop;
         var u = base() + dd.datei.replace(/^\//, "");
         var ansicht = document.createElement("div");
         ansicht.className = "dlg-doku";
@@ -308,6 +355,7 @@
           var setze = function () {
             dlg.querySelectorAll(".dlg-body details").forEach(function (x, n) { x.open = auf[n]; });
             dlg.querySelectorAll(".dlg-body>section").forEach(function (x, n) { x.scrollTop = y0[n] || 0; });
+            var nb = dlg.querySelector(".dlg-body"); if (nb) nb.scrollTop = yb;
           };
           setze();
           setTimeout(setze, 350);
