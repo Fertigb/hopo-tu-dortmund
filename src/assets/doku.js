@@ -6,6 +6,7 @@
   if (!panel) return;
   var docs = JSON.parse(panel.querySelector(".doku-data").textContent).liste;
   var frame = panel.querySelector(".doku-frame");
+  var pdfBox = panel.querySelector(".doku-pdf");
   var wahl = panel.querySelector(".doku-wahl");
   var tab = panel.querySelector(".doku-tab");
   var stand = panel.querySelector(".doku-stand");
@@ -31,14 +32,25 @@
     var d = docs[id];
     if (!d) return;
     var u = adresse(id, seite);
-    // Neues iframe, damit der PDF-Betrachter sicher zur Seite springt.
-    var neu = frame.cloneNode(false);
-    neu.src = u;
-    frame.replaceWith(neu);
-    frame = neu;
+    var stelle = quelle && quelle.dataset.stelle, bis = quelle && quelle.dataset.bis;
+    if (d.datei && window.HoPoPdf) {
+      // Eigener Betrachter: springt zur Seite und markiert die zitierte Stelle.
+      frame.hidden = true;
+      pdfBox.hidden = false;
+      body.classList.add("doku-offen");
+      window.HoPoPdf.zeige(pdfBox, adresse(id), { seite: seite, stelle: stelle, bis: bis });
+    } else {
+      // Neues iframe, damit der PDF-Betrachter des Browsers sicher zur Seite springt.
+      pdfBox.hidden = true;
+      var neu = frame.cloneNode(false);
+      neu.src = u;
+      neu.hidden = false;
+      frame.replaceWith(neu);
+      frame = neu;
+    }
     wahl.value = id;
     tab.href = d.datei ? adresse(id, seite) : d.url;
-    stand.textContent = "Stand: " + d.stand + (seite ? " · Seite " + seite : "");
+    stand.textContent = "Stand: " + d.stand + (seite ? " · Seite " + seite : "") + (stelle && d.datei ? " · Stelle gelb markiert" : "");
     hinweis.hidden = !!d.datei;
     hinweis.querySelector("a").href = d.url || u;
     body.classList.add("doku-offen");
@@ -57,7 +69,7 @@
       var id = a.dataset.doc, d = docs[id];
       if (!d) { a.classList.add("doc-fehlt"); a.title = "Dokument fehlt noch in der Liste"; return; }
       if (!a.getAttribute("href")) a.href = adresse(id, a.dataset.seite);
-      if (!a.title) a.title = d.titel + (a.dataset.seite ? ", Seite " + a.dataset.seite : "") + " (öffnet daneben)";
+      if (!a.title) a.title = d.titel + (a.dataset.seite ? ", Seite " + a.dataset.seite : "") + (a.dataset.stelle ? ", mit markierter Stelle" : "") + " (öffnet daneben)";
       a.classList.add("doc-link");
     });
   }

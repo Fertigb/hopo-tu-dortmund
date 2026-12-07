@@ -6,6 +6,7 @@
   var COLW = (W - LABEL - 8) / COLS;
   var TYPNAME = { gremium: "Gremium", person: "Person / Amt", norm: "Gesetz / Ordnung", stelle: "Stelle" };
 
+  function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function el(name, attrs, parent) {
     var e = document.createElementNS(NS, name);
     for (var k in attrs) e.setAttribute(k, attrs[k]);
@@ -173,7 +174,7 @@
       var html = '<p class="netz-k">' + TYPNAME[k.typ] + '</p><h3>' + k.name.replace(/­/g, "") + "</h3><p>" + k.info + "</p>";
       var links = [];
       if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
-      if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + ">Im Dokument ansehen</a>");
+      if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + (k.stelle ? ' data-stelle="' + esc(k.stelle) + '"' : "") + (k.bis ? ' data-bis="' + esc(k.bis) + '"' : "") + ">Im Dokument ansehen</a>");
       if (links.length) html += '<p class="netz-links">' + links.join(" · ") + "</p>";
       html += '<p><button type="button" class="netz-gross" data-gross="' + id + '">⤢ Ganze Erklärung öffnen</button></p>';
       if (inSchritten.length) html += '<p class="netz-in">Beteiligt in Schritt ' + inSchritten.map(function (i) { return '<button type="button" data-goto="' + i + '">' + i + "</button>"; }).join(" ") + "</p>";
@@ -229,7 +230,6 @@
     dlg.className = "netz-dlg";
     document.body.appendChild(dlg);
     var cache = {};
-    function esc(t) { return String(t).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
     function nm(id) { return pos[id] ? pos[id].k.name.replace(/\u00ad/g, "") : id; }
     function kontext(id) {
       var html = "", nachbarn = {};
@@ -257,7 +257,7 @@
       var kopf = '<header class="dlg-kopf" style="--c:var(--' + k.farbe + ')"><div><p class="netz-k">' + TYPNAME[k.typ] + "</p><h2>" + esc(nm(id)) + '</h2></div><button type="button" class="dlg-zu" aria-label="Schließen">✕</button></header>';
       var links = [];
       if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
-      if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + ">Im Dokument ansehen</a>");
+      if (k.doc) links.push('<a data-doc="' + k.doc + '"' + (k.seite ? ' data-seite="' + k.seite + '"' : "") + (k.stelle ? ' data-stelle="' + esc(k.stelle) + '"' : "") + (k.bis ? ' data-bis="' + esc(k.bis) + '"' : "") + ">Im Dokument ansehen</a>");
       var links_html = links.length ? '<p class="netz-links">' + links.join(" · ") + "</p>" : "";
       var erkl = '<p class="dlg-kurz">' + k.info + "</p>" + (k.lang ? k.lang : "") + '<div class="dlg-seite"></div>';
       if (!k.lang && !k.url) erkl += '<p class="ass">Die ausführliche Erklärung zu diesem Feld folgt. Sie wird hier erscheinen, sobald es eine eigene Seite gibt.</p>';

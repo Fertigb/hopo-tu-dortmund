@@ -1,6 +1,6 @@
 ---
 layout: layouts/base.njk
-skripte: ["doku.js", "netz.js"]
+skripte: ["doku-pdf.js", "doku.js", "netz.js"]
 ---
 {#- Breites Layout für Playbooks und andere Seiten mit Grafik und Dokument daneben.
     Frontmatter wie page.njk, dazu:
@@ -51,6 +51,7 @@ skripte: ["doku.js", "netz.js"]
       </div>
       <p class="doku-stand"></p>
       <p class="doku-hinweis" hidden>Bleibt die Fläche leer? Die TU-Seite erlaubt das Einbetten vielleicht nicht. <a target="_blank" rel="noopener">Im neuen Tab öffnen</a></p>
+      <div class="doku-pdf" hidden tabindex="0" aria-label="Dokument"></div>
       <iframe class="doku-frame" title="Dokument"></iframe>
       <script type="application/json" class="doku-data">{{ dokumente | dump | replace("</", "<\\/") | safe }}</script>
     </aside>
