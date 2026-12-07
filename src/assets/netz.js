@@ -179,8 +179,22 @@
       info.innerHTML = html;
       texte.forEach(function (t) { t.hidden = true; });
       info.hidden = false;
-      if (window.HoPoDoku) window.HoPoDoku.verlinke(info);
+      verlinke(info);
     }
+
+    // Dokument-Links: daneben öffnen, wenn die Seite eine Dokumentansicht hat, sonst in neuem Tab.
+    var docs = JSON.parse((root.querySelector(".netz-docs") || {}).textContent || "{}");
+    function verlinke(scope) {
+      if (window.HoPoDoku) { window.HoPoDoku.verlinke(scope); return; }
+      scope.querySelectorAll("a[data-doc]").forEach(function (a) {
+        var d = docs[a.dataset.doc];
+        if (!d) return;
+        var u = d.datei ? base() + d.datei.replace(/^\//, "") : d.url;
+        a.href = a.dataset.seite && d.datei ? u + "#page=" + a.dataset.seite : u;
+        a.target = "_blank"; a.rel = "noopener";
+      });
+    }
+    verlinke(root);
 
     steps.forEach(function (b) { b.addEventListener("click", function () { zeige(+b.dataset.step); }); });
     root.querySelectorAll("[data-nav]").forEach(function (b) {

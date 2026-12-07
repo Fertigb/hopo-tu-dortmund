@@ -36,5 +36,6 @@
       </div>
     </div>
   </div>
+  <script type="application/json" class="netz-docs">{{ dokumente.liste | dump | replace("</", "<\\/") | safe }}</script>
   <script type="application/json" class="netz-data">{{ v | dump | replace("</", "<\\/") | safe }}</script>
 </div>

@@ -176,3 +176,5 @@ a.doc-fehlt{color:var(--mute)}
   .doku-offen{overflow:hidden}
 }
 @media(max-width:1000px){.doku-auf{top:auto;bottom:16px;right:16px;writing-mode:horizontal-tb;transform:none;border-radius:999px;padding:10px 18px;box-shadow:0 4px 14px rgb(0 0 0/.2)}}
+.start-netz{padding:0 max(3vw,16px) 8px}
+.start-netz .netz-svg{min-width:980px}
