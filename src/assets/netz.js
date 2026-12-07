@@ -254,6 +254,7 @@
     }
     function gross(id) {
       var k = pos[id].k;
+      dlg.dataset.id = id;
       var kopf = '<header class="dlg-kopf" style="--c:var(--' + k.farbe + ')"><div><p class="netz-k">' + TYPNAME[k.typ] + "</p><h2>" + esc(nm(id)) + '</h2></div><button type="button" class="dlg-zu" aria-label="Schließen">✕</button></header>';
       var links = [];
       if (k.url) links.push('<a href="' + base() + k.url.replace(/^\//, "") + '">Eigene Seite öffnen</a>');
@@ -289,6 +290,26 @@
       var st = e.target.closest("[data-goto]");
       if (st) { dlg.close(); zeige(+st.dataset.goto); root.scrollIntoView({ block: "start" }); return; }
       var d = e.target.closest("a[data-doc]");
+      var dd = d && docs[d.dataset.doc];
+      if (d && window.HoPoPdf && dd && dd.datei && !(e.metaKey || e.ctrlKey || e.shiftKey)) {
+        // Dokument im großen Fenster zeigen, mit Zurück-Knopf zur Lesestelle.
+        e.preventDefault();
+        var offen2 = dlg.dataset.id, b0 = dlg.querySelector(".dlg-body"), y0 = b0 ? b0.scrollTop : 0;
+        var u = base() + dd.datei.replace(/^\//, "");
+        var ansicht = document.createElement("div");
+        ansicht.className = "dlg-doku";
+        ansicht.innerHTML = '<div class="dlg-doku-kopf"><button type="button" class="doku-zurueck">← Zurück zu: ' + esc(nm(offen2)) + '</button><span><b>' + esc(dd.titel) + "</b> · Stand: " + esc(dd.stand) + (d.dataset.stelle ? " · Stelle gelb markiert" : "") + '</span><a href="' + u + (d.dataset.seite ? "#page=" + d.dataset.seite : "") + '" target="_blank" rel="noopener">↗ Neuer Tab</a></div><div class="doku-pdf"></div>';
+        b0.replaceWith(ansicht);
+        ansicht.querySelector(".doku-zurueck").addEventListener("click", function () {
+          gross(offen2);
+          var nb = dlg.querySelector(".dlg-body");
+          if (nb) nb.scrollTop = y0;
+          setTimeout(function () { var b2 = dlg.querySelector(".dlg-body"); if (b2) b2.scrollTop = y0; }, 350);
+        });
+        window.HoPoPdf.zeige(ansicht.querySelector(".doku-pdf"), u, { seite: d.dataset.seite, stelle: d.dataset.stelle, bis: d.dataset.bis });
+        return;
+      }
+      // Externes Dokument (z. B. PO auf der TU-Seite): in der Dokumentspalte, falls vorhanden.
       if (d && window.HoPoDoku) dlg.close();
     });
     zeige(0);
