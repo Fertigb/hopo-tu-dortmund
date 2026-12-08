@@ -29,7 +29,7 @@ export default {
       info: "Die Verfassung der Studierendenschaft: StuPa, AStA, Fachschaften, Urabstimmung." },
     { id: "fsro", name: "Fachschaftsrahmen­ordnung", typ: "norm", ebene: "recht", spalte: 5, farbe: "s", url: "/ordnungen/fachschaftsrahmenordnung/",
       info: "Der Rahmen für alle Fachschaften: Fachschaftsrat, Vollversammlung, Wahlen, Geld." },
-    { id: "beitrag", name: "Beitragsordnung", typ: "norm", ebene: "recht", spalte: 6, farbe: "s", url: "/texte/beitragsordnung/",
+    { id: "beitrag", name: "Beitragsordnung", typ: "norm", ebene: "recht", spalte: 6, farbe: "s", url: "/ordnungen/beitragsordnung/",
       info: "Wie hoch der Beitrag zur Studierendenschaft ist." },
 
     // Land
