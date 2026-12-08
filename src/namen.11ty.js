@@ -8,7 +8,7 @@ export default class {
   render(data) {
     const namen = {};
     const setze = (n, url) => { if (n && !namen[n]) namen[n] = url; };
-    for (const tag of ["gremien", "ordnungen"]) {
+    for (const tag of ["gremien", "ordnungen", "glossar"]) {
       for (const p of data.collections[tag] || []) {
         (p.data.namen || []).forEach((n) => setze(n, p.url));
         setze(p.data.title, p.url);

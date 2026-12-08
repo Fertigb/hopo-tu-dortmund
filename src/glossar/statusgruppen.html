@@ -1,0 +1,61 @@
+---
+title: "Statusgruppen"
+namen: ["Statusgruppe", "Statusgruppen", "Mitgliedergruppen"]
+kicker: "Glossar · Grundbegriff"
+summary: "Die vier Gruppen, in die das Gesetz alle Mitglieder der Hochschule einteilt, und wie ungleich ihre Macht in den Gremien verteilt ist."
+lead: "Alle Mitglieder der TU gehören zu einer von vier Statusgruppen: Professor*innen, akademische Mitarbeitende, Mitarbeitende in Technik und Verwaltung und Studierende. In fast jedem Gremium hat jede Statusgruppe eigene Sitze und wählt sie getrennt. Wie viel Gewicht eine Statusgruppe hat, ist dabei sehr unterschiedlich, und genau daran entscheidet sich vieles."
+aside:
+  - titel: Auf einen Blick
+    punkte:
+      - "<span class=\"sg-chip sg-prof\">Professor*innen</span>"
+      - "<span class=\"sg-chip sg-wm\">Akademische Mitarbeitende</span>"
+      - "<span class=\"sg-chip sg-mtv\">Technik und Verwaltung</span>"
+      - "<span class=\"sg-chip sg-stud\">Studierende</span>"
+  - titel: Rechtsgrundlagen
+    punkte:
+      - "<a data-doc=\"hg\" data-seite=\"29\" data-stelle=\"Für die Vertretung in den Gremien bilden\">HG NRW § 11</a>"
+---
+
+  <h2>Kurz gesagt</h2>
+  <p>Das Hochschulgesetz teilt alle Mitglieder einer Hochschule für die Gremien in vier Statusgruppen ein (<a data-doc="hg" data-seite="29" data-stelle="Für die Vertretung in den Gremien bilden">§ 11 Abs. 1 HG</a>). Im Gesetz heißen sie „Gruppen“ oder „Mitgliedergruppen“; gemeint ist immer dasselbe.</p>
+  <table class="stack">
+    <thead><tr><th>Statusgruppe</th><th>Wer gehört dazu?</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Statusgruppe"><span class="sg-chip sg-prof">Hochschullehrer*innen</span></td><td data-l="Wer">Professor*innen, Juniorprofessor*innen, Hochschuldozent*innen</td></tr>
+      <tr><td data-l="Statusgruppe"><span class="sg-chip sg-wm">Akademische Mitarbeitende</span></td><td data-l="Wer">wissenschaftliche Mitarbeitende (z. B. Promovierende mit Stelle), Lehrkräfte für besondere Aufgaben</td></tr>
+      <tr><td data-l="Statusgruppe"><span class="sg-chip sg-mtv">Technik und Verwaltung</span></td><td data-l="Wer">Beschäftigte in Verwaltung, Laboren, Werkstätten, IT, Bibliothek</td></tr>
+      <tr><td data-l="Statusgruppe"><span class="sg-chip sg-stud">Studierende</span></td><td data-l="Wer">alle Studierenden und Promovierende ohne Stelle an der TU (<a data-doc="hg" data-seite="30" data-stelle="die Doktorandinnen und Doktoranden, soweit sie nicht Beschäftigte im Sinne von Nummer 2" data-bis="(Gruppe der Studierenden)">§ 11 Abs. 1 Nr. 4 HG</a>)</td></tr>
+    </tbody>
+  </table>
+  <p>Jede Statusgruppe wählt ihre Vertreter*innen getrennt. Wer im Senat für die Studierenden sitzt, wird also nur von Studierenden gewählt.</p>
+
+  <h2>Wer hat wie viel Macht?</h2>
+  <p>In Gremien, die entscheiden, müssen alle vier Statusgruppen vertreten sein. Wie viele Sitze jede bekommt, richtet sich nach Aufgabe, Qualifikation, Verantwortung und Betroffenheit (<a data-doc="hg" data-seite="30" data-stelle="Soweit dieses Gesetz keine andere Regelung enthält, müssen in den Gremien mit Entscheidungsbefugnissen alle Mitgliedergruppen" data-bis="die Grundordnung kann die Bildung von Untergruppen vorsehen.">§ 11 Abs. 2 HG</a>). Das Gesetz gibt den Professor*innen dabei einen festen Vorrang:</p>
+  <ul>
+    <li>Geht es unmittelbar um <strong>Lehre</strong>, haben sie mindestens die Hälfte der Stimmen.</li>
+    <li>Geht es unmittelbar um <strong>Forschung oder Berufungen</strong>, haben sie die Mehrheit (<a data-doc="hg" data-seite="30" data-stelle="In Gremien mit Entscheidungsbefugnissen" data-bis="über die Mehrheit der Stimmen der Mitglieder des Gremiums">§ 11 Abs. 2 Satz 4 HG</a>).</li>
+    <li>In Gremien, die nur <strong>beraten</strong>, gilt das in der Regel nicht. Deshalb können Studierende dort die Hälfte oder sogar die Mehrheit haben.</li>
+  </ul>
+  <p>Die Folge: Je mehr ein Gremium entscheidet, desto weniger Gewicht haben Studierende darin. So sieht das an der TU aus:</p>
+
+  {% set sitzeTitel = "Fakultätsrat: Professor*innen haben die absolute Mehrheit" %}{% set sitze = [["prof",8],["wm",3],["mtv",1],["stud",3]] %}{% set gewicht = false %}{% set sitzeText = "8 von 15 Stimmen (§ 11 Abs. 7 Grundordnung). Alle anderen Statusgruppen zusammen haben 7. Ohne mindestens eine Stimme aus der Professor*innen-Gruppe gibt es also keine Mehrheit." %}{% include "sitze.njk" %}
+
+  {% set sitzeTitel = "Senat: wenig Sitze, aber gleiches Gewicht" %}{% set sitze = [["prof",12],["wm",5],["mtv",5],["stud",5]] %}{% set gewicht = [["prof",12],["wm",12],["mtv",12],["stud",12]] %}{% set sitzeText = "Die Stimmen der kleineren Statusgruppen zählen je 12/5, damit alle vier gleich schwer wiegen (§ 6 Abs. 1 Grundordnung). Ausnahme: bei Angelegenheiten nach § 22 Abs. 4 HG haben die Professor*innen die Mehrheit." %}{% include "sitze.njk" %}
+
+  {% set sitzeTitel = "Studienbeirat: Studierende haben die Hälfte" %}{% set sitze = [["prof",2],["wm",2],["stud",4]] %}{% set gewicht = [["prof",1],["wm",1],["stud",2]] %}{% set sitzeText = "Beispielhafte Besetzung: Lehrende und Studierende bilden je eine Hälfte (§ 28 Abs. 8 HG). Die genaue Zahl steht in der Fakultätsordnung." %}{% include "sitze.njk" %}
+
+  {% set sitzeTitel = "QV-Kommission: studentische Mehrheit, weil sie nur empfiehlt" %}{% set sitze = [["stud",6],["prof",3],["wm",2],["ohne",2]] %}{% set gewicht = false %}{% set sitzeText = "6 von 11 Stimmen; Technik und Verwaltung und Rektorat je 1 ohne Stimme (§ 7 Abs. 2 Nr. 6 Grundordnung)." %}{% include "sitze.njk" %}
+
+  <p>Belege: <a data-doc="grundordnung" data-seite="15" data-stelle="Stimmberechtigte Mitglieder des Fakultätsrats sind">Fakultätsrat § 11 Abs. 7 GO</a> · <a data-doc="grundordnung" data-seite="10" data-stelle="Die Stimmen der Mitglieder der Gruppen gemäß Nr. 1 bis 4 stehen im gleichen Verhältnis zueinander.">Senat § 6 Abs. 1 GO</a> · <a data-doc="hg" data-seite="54" data-stelle="Der Studienbeirat besteht in seiner einen Hälfte">Studienbeirat § 28 Abs. 8 HG</a> · <a href="/gremien/qv-kommission/">QV-Kommission</a>.</p>
+
+  <h2>Wo die Statusgruppen konkurrieren</h2>
+  <p class="note">Aus der Praxis, keine Vorschrift.</p>
+  <p>Die Statusgruppen haben oft unterschiedliche Interessen. Professor*innen achten auf Forschung, Ausstattung und ihre Freiheit in der Lehre. Akademische Mitarbeitende haben meist befristete Verträge und viel Lehre. Beschäftigte in Technik und Verwaltung sorgen sich um Arbeitsbedingungen und Personal. Studierende wollen gute, machbare Studienbedingungen. Bei Prüfungsordnungen, Geld und Stellen prallen diese Interessen aufeinander.</p>
+  <p>Weil Studierende in fast keinem entscheidenden Gremium allein eine Mehrheit haben, kommt es auf Bündnisse an. Oft liegen die Interessen von Studierenden und akademischen Mitarbeitenden nah beieinander, etwa bei Lehrbelastung und Betreuung. Im Senat reicht ein solches Bündnis von zwei Statusgruppen, um eine Änderung der Grundordnung zu blockieren.</p>
+
+  <h2>Besondere Rechte einzelner Statusgruppen</h2>
+  <ul>
+    <li><strong>Technik und Verwaltung</strong> stimmen in Fragen von Lehre und Forschung nur mit, wenn sie entsprechende Aufgaben und Erfahrung haben; darüber entscheidet der Vorsitz (<a data-doc="hg" data-seite="30" data-stelle="In Angelegenheiten der Lehre, Forschung und Kunst, insbesondere bei den wissenschaftsrelevanten Entscheidungen" data-bis="und in Zweifelsfällen das Rektorat.">§ 11 Abs. 3 HG</a>).</li>
+    <li><strong>Studierende</strong> können im Senat und im Fakultätsrat ein einstimmiges Gruppenvotum vorlegen, wenn das Gremium an Entscheidungen der Leitung mitwirkt. Siehe <a href="/gremien/senat/">Senat</a> und <a href="/gremien/fakultaetsrat/">Fakultätsrat</a>.</li>
+    <li>Wer während der Amtszeit die Statusgruppe wechselt, etwa vom Studium auf eine Stelle, bleibt Mitglied für die Statusgruppe, für die er oder sie gewählt wurde (<a data-doc="hg" data-seite="30" data-stelle="Die Mitgliedschaft in einem Gremium wird durch einen Wechsel der Gruppenzugehörigkeit eines Mitglieds nicht berührt;">§ 11 Abs. 2 Satz 3 HG</a>).</li>
+  </ul>

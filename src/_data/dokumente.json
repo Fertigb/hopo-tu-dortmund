@@ -3,7 +3,9 @@
   "gruppen": [
     "Gesetze",
     "Ordnungen der TU",
+    "Ordnungen der Fakultäten",
     "Ordnungen der Studierendenschaft",
+    "Studierendenwerk",
     "Prüfungsordnungen"
   ],
   "liste": {
@@ -199,6 +201,130 @@
       "gruppe": "Prüfungsordnungen",
       "stand": "30. November 2016",
       "url": "https://www.tu-dortmund.de/storages/tu_website/Dezernat_4/Dez._4.4/pruefungsordnungen/fachstudiengaenge/bachelor/po-raumplanung-ba-20161130.pdf"
+    },
+    "hwv-go": {
+      "titel": "Geschäftsordnung der Hochschulwahlversammlung",
+      "kurz": "GO HWV",
+      "gruppe": "Ordnungen der TU",
+      "stand": "6. Juli 2022 (AM 23/2022)",
+      "datei": "/dokumente/go-hochschulwahlversammlung-2022-07-06.pdf",
+      "info": "Wie die Hochschulwahlversammlung tagt, wählt und abwählt.",
+      "namen": [
+        "Geschäftsordnung der Hochschulwahlversammlung"
+      ]
+    },
+    "lpvg": {
+      "titel": "Landespersonalvertretungsgesetz NRW",
+      "kurz": "LPVG",
+      "gruppe": "Gesetze",
+      "stand": "Fassung gültig ab 4. August 2026",
+      "datei": "/dokumente/lpvg-nrw-2026-08-04.pdf",
+      "info": "Das Gesetz für die Personalräte im öffentlichen Dienst in NRW, auch an Hochschulen.",
+      "namen": [
+        "Landespersonalvertretungsgesetz",
+        "LPVG"
+      ]
+    },
+    "sgb9": {
+      "titel": "Sozialgesetzbuch IX",
+      "kurz": "SGB IX",
+      "gruppe": "Gesetze",
+      "stand": "zuletzt geändert 24. Juli 2026",
+      "datei": "/dokumente/sgb-ix-2026-07-24.pdf",
+      "info": "Bundesgesetz zu Rehabilitation und Teilhabe; Teil 3 regelt die Schwerbehindertenvertretung.",
+      "namen": [
+        "SGB IX"
+      ]
+    },
+    "berufungsordnung": {
+      "titel": "Berufungsordnung der TU Dortmund",
+      "kurz": "BerufO",
+      "gruppe": "Ordnungen der TU",
+      "stand": "5. April 2022 (AM 11/2022)",
+      "datei": "/dokumente/berufungsordnung-2022-04-05.pdf",
+      "info": "Wie Professuren besetzt werden: Ausschreibung, Berufungskommission, Liste, Ruf. Die Berufungsordnung steht ab Seite 4 des Hefts.",
+      "namen": [
+        "Berufungsordnung"
+      ]
+    },
+    "promo-wiwi": {
+      "titel": "Promotionsordnung Wirtschaftswissenschaften",
+      "kurz": "PromO WiWi",
+      "gruppe": "Ordnungen der Fakultäten",
+      "stand": "4. September 2019 (AM 17/2019), Beispiel",
+      "datei": "/dokumente/promotionsordnung-wiwi-2019-09-04.pdf",
+      "info": "Beispiel einer Promotionsordnung: Zulassung, Promotionsausschuss, Prüfung. Jede Fakultät hat ihre eigene.",
+      "namen": []
+    },
+    "fako-2018": {
+      "titel": "Fakultätsordnungen (Sammelheft 2018)",
+      "kurz": "Fakultätsordnungen",
+      "gruppe": "Ordnungen der Fakultäten",
+      "stand": "Januar 2018 (AM 1/2018); spätere Änderungen möglich",
+      "datei": "/dokumente/fakultaetsordnungen-am-2018-01.pdf",
+      "info": "Fakultätsordnungen von Maschinenbau, ET/IT, Raumplanung, Architektur und Bauingenieurwesen, Erziehungswissenschaft/Psychologie/Soziologie, Rehabilitationswissenschaften, Kunst- und Sportwissenschaften, dazu Geschäftsordnungen einzelner Fakultätsräte. Seite 1–2 enthalten eine alte Beitragsordnung, die nicht mehr gilt.",
+      "namen": [
+        "Fakultätsordnung",
+        "Fakultätsordnungen"
+      ]
+    },
+    "stw-satzung": {
+      "titel": "Satzung des Studierendenwerks Dortmund",
+      "kurz": "Satzung StW",
+      "gruppe": "Studierendenwerk",
+      "stand": "Fassung vom 23. März 2015; muss an das StWG 2026 angepasst werden",
+      "datei": "/dokumente/satzung-studierendenwerk-2015-03-23.pdf",
+      "info": "Die Satzung des Studierendenwerks Dortmund: Organe, Verwaltungsrat, Vertreterversammlung.",
+      "namen": [
+        "Satzung des Studierendenwerks"
+      ]
+    },
+    "stw-beitrag": {
+      "titel": "Beitragsordnung des Studierendenwerks Dortmund",
+      "kurz": "Beitragsordnung StW",
+      "gruppe": "Studierendenwerk",
+      "stand": "Fassung vom 20. Juni 2017 (Scan); Beitragshöhe kann sich seitdem geändert haben",
+      "datei": "/dokumente/beitragsordnung-studierendenwerk-2017-06-20.pdf",
+      "info": "Wer den Sozialbeitrag an das Studierendenwerk zahlt, wann und wie viel.",
+      "namen": [
+        "Beitragsordnung des Studierendenwerks"
+      ]
+    },
+    "fs-wima": {
+      "titel": "Satzung der Fachschaft Wirtschaftsmathematik",
+      "kurz": "Fachschaftssatzung WiMa",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "6. August 2020, Beispiel",
+      "datei": "/dokumente/fachschaftssatzung-wima-2020-08-06.pdf",
+      "info": "Beispiel einer Fachschaftssatzung. Sie beruht noch auf einer älteren Fachschaftsrahmenordnung.",
+      "namen": []
+    },
+    "po-lehramt-ba-aend": {
+      "titel": "Änderung der PO Lehramtsbachelor",
+      "kurz": "PO LA BA Änderung",
+      "gruppe": "Prüfungsordnungen",
+      "stand": "24. März 2026 (AM 8/2026), nur Änderungsordnung",
+      "datei": "/dokumente/po-lehramt-ba-aenderung-2026-03-24.pdf",
+      "info": "Änderungen an der Prüfungsordnung für die Lehramtsbachelorstudiengänge von 2013. Den vollständigen Text enthält sie nicht.",
+      "namen": []
+    },
+    "po-lehramt-ma-aend": {
+      "titel": "Änderung der PO Lehramtsmaster",
+      "kurz": "PO LA MA Änderung",
+      "gruppe": "Prüfungsordnungen",
+      "stand": "24. März 2026 (AM 8/2026), nur Änderungsordnung",
+      "datei": "/dokumente/po-lehramt-ma-aenderung-2026-03-24.pdf",
+      "info": "Änderungen an der Prüfungsordnung für die Lehramtsmasterstudiengänge von 2013. Den vollständigen Text enthält sie nicht.",
+      "namen": []
+    },
+    "fsb-deutsch": {
+      "titel": "Fächerspezifische Bestimmungen Deutsch (Lehramt)",
+      "kurz": "FSB Deutsch",
+      "gruppe": "Prüfungsordnungen",
+      "stand": "2. Mai 2025 (AM 11/2025)",
+      "datei": "/dokumente/fsb-deutsch-lehramt-2025-05-02.pdf",
+      "info": "Beispiel für fächerspezifische Bestimmungen, die die Lehramts-Prüfungsordnung für ein Fach ergänzen.",
+      "namen": []
     }
   }
 }

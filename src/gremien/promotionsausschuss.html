@@ -1,0 +1,74 @@
+---
+namen: ["Promotionsausschuss", "Promotionsausschusses"]
+title: "Promotionsausschuss"
+kicker: "Gremium · Akademische Selbstverwaltung · Fakultät"
+layout: layouts/breit.njk
+doku_start: promo-wiwi
+farbe: a
+raster: Promotionsausschuss
+summary: "Entscheidet in jeder Fakultät über Zulassung, Gutachter*innen und Prüfungskommission bei Promotionen. Ein Sitz gehört der Statusgruppe der Studierenden."
+lead: "Jede Fakultät hat einen Promotionsausschuss. Er lässt Promovierende zu, bestellt die Gutachter*innen und die Prüfungskommission und entscheidet über Widersprüche. Am Beispiel der Fakultät Wirtschaftswissenschaften: fünf Mitglieder, davon ein studentisches. Über Prüfungsleistungen stimmen nur Professor*innen und promovierte Mitarbeitende ab."
+aside:
+  - titel: Auf einen Blick
+    punkte:
+      - "Ebene: Fakultät"
+      - "Beispiel WiWi: 5 Mitglieder, 1 studentisch"
+      - "Amtszeit: 2 Jahre, studentisch 1 Jahr"
+      - "Sitzungen: nicht öffentlich"
+  - titel: Rechtsgrundlagen
+    punkte:
+      - "<a data-doc=\"promo-wiwi\" data-seite=\"4\" data-stelle=\"§ 3 Promotionsausschuss\">Promotionsordnung WiWi § 3</a> (Beispiel)"
+      - "<a data-doc=\"hg\" data-seite=\"123\" data-stelle=\"Fußnoten zu § 67 Promotion\">HG NRW § 67</a>"
+  - titel: Siehe auch
+    punkte:
+      - "<a href=\"/gremien/fakultaetsrat/\">Fakultätsrat</a>"
+      - "<a href=\"/glossar/statusgruppen/\">Statusgruppen</a>"
+stand: "8. Dezember 2026"
+---
+
+  <h2>1. Kompakt</h2>
+  <p>Wie eine Promotion abläuft, regelt jede Fakultät in ihrer eigenen Promotionsordnung. Durchgeführt wird sie vom Promotionsausschuss (<a data-doc="promo-wiwi" data-seite="4" data-stelle="Für die Durchführung der Promotion und die Erledigung der weiteren, ihm durch diese">§ 3 Abs. 1 PromO WiWi</a>). Diese Seite beschreibt das Beispiel der Fakultät Wirtschaftswissenschaften von 2019. <span class="ass">Andere Fakultäten können anders besetzt sein; ihre Promotionsordnungen liegen uns noch nicht vor.</span></p>
+  <p class="note">Promovierende ohne Stelle an der TU gehören zur Statusgruppe der Studierenden (<a data-doc="hg" data-seite="30" data-stelle="die Doktorandinnen und Doktoranden, soweit sie nicht Beschäftigte im Sinne von Nummer 2">§ 11 Abs. 1 Nr. 4 HG</a>). Das studentische Mitglied vertritt also auch sie.</p>
+
+  <h2>2. Legitimation &amp; Rechtsgrundlagen</h2>
+  <ul>
+    <li><a data-doc="hg" data-seite="123" data-stelle="Fußnoten zu § 67 Promotion">§ 67 HG</a>: Promotionsrecht der Universitäten und Rahmen für die Promotionsordnungen.</li>
+    <li><a href="/texte/promo-wiwi/">Promotionsordnung der Fakultät Wirtschaftswissenschaften</a> vom 4. September 2019 (AM 17/2019).</li>
+  </ul>
+
+  <h2>3. Zusammensetzung &amp; Wahlmodus</h2>
+  {% set sitzeTitel = "Promotionsausschuss WiWi (Beispiel)" %}{% set sitze = [["prof",3],["wm",1],["stud",1]] %}{% set gewicht = false %}{% set sitzeText = "Bei Entscheidungen über Prüfungsleistungen stimmen nur Professor*innen und promovierte Mitarbeitende ab; das studentische Mitglied dann nicht." %}{% include "sitze.njk" %}
+  <ul>
+    <li>Drei Hochschullehrer*innen, ein*e akademische*r Mitarbeiter*in, ein*e Studierende*r; den Vorsitz hat ein*e Hochschullehrer*in (<a data-doc="promo-wiwi" data-seite="4" data-stelle="Der Promotionsausschuss besteht aus fünf Mitgliedern, davon drei Mitglieder aus der Gruppe" data-bis="der Gruppe der Hochschullehrerinnen und Hochschullehrer angehören.">§ 3 Abs. 2</a>).</li>
+    <li>Gewählt vom Fakultätsrat nach Statusgruppen getrennt, auf Vorschlag der jeweiligen Statusgruppe. Amtszeit zwei Jahre, für das studentische Mitglied ein Jahr (<a data-doc="promo-wiwi" data-seite="4" data-stelle="Die Mitglieder des Promotionsausschusses werden auf Vorschlag der jeweiligen Gruppen vom Fakultätsrat nach" data-bis="für das studentische Mitglied ein Jahr.">§ 3 Abs. 2</a>).</li>
+  </ul>
+
+  <h2>4. Aufgaben &amp; Beschlusskompetenzen</h2>
+  <ul>
+    <li>Zulassung zur Promotion, Eröffnung des Verfahrens, Bestellung von Gutachter*innen und Prüfungskommission, Fristen, Sonderfälle, Widersprüche, Doktorgrad (<a data-doc="promo-wiwi" data-seite="4" data-stelle="Der Promotionsausschuss hat insbesondere folgende Aufgaben:" data-bis="Entscheidung über den zu verleihenden Doktorgrad.">§ 3 Abs. 3</a>).</li>
+    <li>Berichtet dem Fakultätsrat und kann Änderungen der Promotionsordnung anregen (<a data-doc="promo-wiwi" data-seite="4" data-stelle="Der Promotionsausschuss achtet darauf, dass die Bestimmungen der Promotionsordnung" data-bis="Verbesserung der Promotionsverfahren.">§ 3 Abs. 4</a>).</li>
+    <li>Nicht öffentlich, einfache Mehrheit, bei Gleichstand entscheidet der Vorsitz (<a data-doc="promo-wiwi" data-seite="5" data-stelle="Die Sitzungen des Promotionsausschusses sind nicht öffentlich." data-bis="promovierte wissenschaftliche Mitarbeiter/innen Stimmrecht.">§ 3 Abs. 7</a>).</li>
+  </ul>
+
+  <h2>5. Studentische Einflussnahme &amp; Hebel</h2>
+  <ul>
+    <li><strong>Eine Stimme bei Verfahrensfragen:</strong> Bei Zulassung, Fristen und Sonderfällen stimmt das studentische Mitglied mit, bei Prüfungsleistungen nicht.</li>
+    <li><strong>Anregungen zur Promotionsordnung:</strong> Der Ausschuss kann dem Fakultätsrat Änderungen vorschlagen. Das ist der Weg, um z. B. Betreuungsregeln zu verbessern.</li>
+    <li><strong>Verschwiegenheit:</strong> Alle Mitglieder sind zur Verschwiegenheit verpflichtet (<a data-doc="promo-wiwi" data-seite="5" data-stelle="Die Mitglieder des Promotionsausschusses sind zur Verschwiegenheit verpflichtet.">§ 3 Abs. 6</a>).</li>
+  </ul>
+  <h3>Wie es im Alltag läuft</h3>
+  <p class="note">Aus der Praxis, keine Vorschrift.</p>
+  <p>Die meisten Entscheidungen sind Routine: Zulassungen prüfen, Gutachter*innen bestellen, Termine festlegen. Laufende Geschäfte kann der Vorsitz allein erledigen (<a data-doc="promo-wiwi" data-seite="5" data-stelle="Der Promotionsausschuss kann die Erledigung der laufenden Geschäfte an die Vorsitzende/den">§ 3 Abs. 5</a>). Spannend wird es bei Sonderfällen und Widersprüchen, etwa bei Zulassungen mit ausländischen Abschlüssen.</p>
+  <h3>Wenn du drin sitzt: worauf achten</h3>
+  <ul>
+    <li>Ablehnende Bescheide und Widersprüche muss der Ausschuss als Gremium entscheiden, nicht der Vorsitz allein. Achte darauf, dass solche Fälle auf den Tisch kommen.</li>
+    <li>Halte Kontakt zu Promovierenden-Initiativen der Fakultät.</li>
+  </ul>
+
+  <h2>6. Verfahrens- &amp; Genehmigungswege</h2>
+  <div class="route">
+    <div><b>Antrag auf Zulassung</b><span>Promotionsausschuss prüft und lässt zu</span></div>
+    <div><b>Dissertation eingereicht</b><span>Ausschuss eröffnet das Verfahren, bestellt Gutachten</span></div>
+    <div><b>Prüfungskommission</b><span>mündliche Prüfung</span></div>
+    <div><b>Doktorgrad</b><span>Ausschuss entscheidet, Urkunde</span></div>
+  </div>

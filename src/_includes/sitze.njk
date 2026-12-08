@@ -1,0 +1,19 @@
+{#- Sitzverteilung nach Statusgruppen als farbige Kästchen.
+    {% set sitze = [["prof",12],["wm",5],["mtv",5],["stud",5]] %}   Sitze mit Stimme
+    {% set gewicht = [["prof",12],["wm",12],["mtv",12],["stud",12]] %}  optional: gewichtete Stimmen
+    {% set sitzeTitel = "Senat" %}  {% set sitzeText = "…" %}  optional -#}
+{%- set sgName = {prof: "Professor*innen", wm: "Akademische Mitarbeitende", mtv: "Technik und Verwaltung", stud: "Studierende", ext: "Externe", ohne: "ohne Stimme"} -%}
+<figure class="sitze">
+  {% if sitzeTitel %}<figcaption class="sitze-t">{{ sitzeTitel }}</figcaption>{% endif %}
+  <div class="sitze-reihe" role="img" aria-label="Sitze: {% for s in sitze %}{{ s[1] }} {{ sgName[s[0]] }}{% if not loop.last %}, {% endif %}{% endfor %}">
+    <span class="sitze-l">Sitze</span>
+    <span class="sitze-k">{% for s in sitze %}{% for i in range(0, s[1]) %}<i class="sg-{{ s[0] }}"></i>{% endfor %}{% endfor %}</span>
+  </div>
+  {% if gewicht %}{% set gsum = gewicht | sum("1") %}
+  <div class="sitze-reihe" role="img" aria-label="Stimmgewicht">
+    <span class="sitze-l">Gewicht</span>
+    <span class="sitze-bal">{% for g in gewicht %}<b class="sg-{{ g[0] }}" style="flex:{{ g[1] }}">{{ (g[1] / gsum * 100) | round | int }} %</b>{% endfor %}</span>
+  </div>{% endif %}
+  <ul class="sitze-leg">{% for s in sitze %}<li><i class="sg-{{ s[0] }}"></i>{{ sgName[s[0]] }}: {{ s[1] }}</li>{% endfor %}</ul>
+  {% if sitzeText %}<p class="sitze-x">{{ sitzeText | safe }}</p>{% endif %}
+</figure>

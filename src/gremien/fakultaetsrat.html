@@ -44,18 +44,19 @@ stand: "7. Dezember 2026"
 
   <h2>3. Zusammensetzung &amp; Wahlmodus</h2>
   <table class="stack">
-    <thead><tr><th>Gruppe</th><th>Sitze</th><th>Kleine Fakultät*</th><th>Amtszeit</th></tr></thead>
+    <thead><tr><th>Statusgruppe</th><th>Sitze</th><th>Kleine Fakultät*</th><th>Amtszeit</th></tr></thead>
     <tbody>
-      <tr><td data-l="Gruppe">Professor*innen</td><td data-l="Sitze">8</td><td data-l="Kleine Fakultät">6</td><td data-l="Amtszeit">2 Jahre</td></tr>
-      <tr><td data-l="Gruppe">Akademische Mitarbeitende</td><td data-l="Sitze">3</td><td data-l="Kleine Fakultät">2</td><td data-l="Amtszeit">2 Jahre</td></tr>
-      <tr><td data-l="Gruppe">Technik und Verwaltung</td><td data-l="Sitze">1</td><td data-l="Kleine Fakultät">1</td><td data-l="Amtszeit">2 Jahre</td></tr>
-      <tr><td data-l="Gruppe">Studierende</td><td data-l="Sitze"><strong>3</strong></td><td data-l="Kleine Fakultät"><strong>2</strong></td><td data-l="Amtszeit">1 Jahr</td></tr>
-      <tr><td data-l="Gruppe">Dekanat</td><td data-l="Sitze">ohne Stimme, mit Antrags- und Rederecht</td><td data-l="Kleine Fakultät">gleich</td><td data-l="Amtszeit">–</td></tr>
+      <tr><td data-l="Statusgruppe">Professor*innen</td><td data-l="Sitze">8</td><td data-l="Kleine Fakultät">6</td><td data-l="Amtszeit">2 Jahre</td></tr>
+      <tr><td data-l="Statusgruppe">Akademische Mitarbeitende</td><td data-l="Sitze">3</td><td data-l="Kleine Fakultät">2</td><td data-l="Amtszeit">2 Jahre</td></tr>
+      <tr><td data-l="Statusgruppe">Technik und Verwaltung</td><td data-l="Sitze">1</td><td data-l="Kleine Fakultät">1</td><td data-l="Amtszeit">2 Jahre</td></tr>
+      <tr><td data-l="Statusgruppe">Studierende</td><td data-l="Sitze"><strong>3</strong></td><td data-l="Kleine Fakultät"><strong>2</strong></td><td data-l="Amtszeit">1 Jahr</td></tr>
+      <tr><td data-l="Statusgruppe">Dekanat</td><td data-l="Sitze">ohne Stimme, mit Antrags- und Rederecht</td><td data-l="Kleine Fakultät">gleich</td><td data-l="Amtszeit">–</td></tr>
     </tbody>
   </table>
-  <p>* Fakultäten mit weniger als 16 wahlberechtigten Hochschullehrer*innen. Den Vorsitz hat die Dekanin oder der Dekan. Belege: <a data-doc="grundordnung" data-seite="15" data-stelle="Stimmberechtigte Mitglieder des Fakultätsrats sind" data-bis="Vorsitzende/Vorsitzender des Fakultätsrats.">§ 11 Abs. 7–8 GO</a>. Gewählt wird jede Gruppe getrennt bei den Hochschulwahlen nach der <a data-doc="wahlordnung-tu">Wahlordnung der TU</a>.</p>
+  <p>* Fakultäten mit weniger als 16 wahlberechtigten Hochschullehrer*innen. Den Vorsitz hat die Dekanin oder der Dekan. Belege: <a data-doc="grundordnung" data-seite="15" data-stelle="Stimmberechtigte Mitglieder des Fakultätsrats sind" data-bis="Vorsitzende/Vorsitzender des Fakultätsrats.">§ 11 Abs. 7–8 GO</a>. Gewählt wird jede Statusgruppe getrennt bei den Hochschulwahlen nach der <a data-doc="wahlordnung-tu">Wahlordnung der TU</a>.</p>
   <p>Bei Habilitationen, Promotionsordnungen und Berufungen dürfen weitere Hochschullehrer*innen der Fakultät ohne Stimme mitberaten (<a data-doc="grundordnung" data-seite="15" data-stelle="Bei der Beratung des Fakultätsrats über Habilitationen und Habilitations- und">§ 11 Abs. 9 GO</a>).</p>
 
+  {% set sitzeTitel = "Sitze im Fakultätsrat (große Fakultät)" %}{% set sitze = [["prof",8],["wm",3],["mtv",1],["stud",3]] %}{% set gewicht = false %}{% set sitzeText = "Die Professor*innen haben allein die Mehrheit. Alle anderen Statusgruppen zusammen kommen auf 7 von 15 Stimmen. Mehr zu den <a href=\"/glossar/statusgruppen/\">Statusgruppen</a>." %}{% include "sitze.njk" %}
   <h2>4. Aufgaben &amp; Beschlusskompetenzen</h2>
   <ul>
     <li><strong>Prüfungs- und Studienordnungen:</strong> erlässt sie nach Prüfung durch das Rektorat und auf Vorschlag des <a href="/gremien/studienbeirat/">Studienbeirats</a>. Will er bei organisatorischen Regeln (Zahl der Prüfungen und Module, Prüfungsverfahren, Anwesenheitspflichten) vom Vorschlag abweichen oder ohne Vorschlag entscheiden, braucht er zwei Drittel seiner Stimmen (<a data-doc="hg" data-seite="116" data-stelle="Falls der Fachbereichsrat einem Vorschlag des Studienbeirats nicht folgen" data-bis="an Lehrveranstaltungen">§ 64 Abs. 1 Satz 2–3 HG</a>).</li>
@@ -63,7 +64,7 @@ stand: "7. Dezember 2026"
     <li><strong>Dekanat wählen:</strong> mit der Mehrheit seiner stimmberechtigten Mitglieder für vier Jahre; die Wahl der Dekanin oder des Dekans muss die Rektorin oder der Rektor bestätigen (<a data-doc="grundordnung" data-seite="14" data-stelle="Die Mitglieder des Dekanats werden vom Fakultätsrat mit der">§ 11 Abs. 3 GO</a>, <a data-doc="grundordnung" data-seite="15" data-stelle="Die Wahl einer Dekanin/eines Dekans bedarf der Bestätigung">Abs. 6</a>).</li>
     <li><strong>Dekanat abwählen:</strong> nur mit drei Vierteln der Stimmen und nur, wenn gleichzeitig ein neues gewählt wird (<a data-doc="hg" data-seite="52" data-stelle="Die Dekanin oder der Dekan wird mit einer Mehrheit von drei Vierteln" data-bis="regelt die Fachbereichsordnung.">§ 27 Abs. 5 HG</a>).</li>
     <li><strong>Kontrolle:</strong> Berichte des Dekanats, Auskunftsrecht; das Dekanat ist ihm für die Ausführung seiner Beschlüsse rechenschaftspflichtig (<a data-doc="hg" data-seite="52" data-stelle="Hinsichtlich der Ausführung von Beschlüssen des Fachbereichsrates ist sie oder er diesem gegenüber rechenschaftspflichtig.">§ 27 Abs. 1 HG</a>).</li>
-    <li><strong>Kommissionen:</strong> Seine Mitglieder wählen, nach Gruppen getrennt, die <a href="/gremien/qv-kommission-fakultaet/">QV-Kommission der Fakultät</a> (<a data-doc="grundordnung" data-seite="16" data-stelle="Die Fakultäten richten Kommissionen zur Qualitätsverbesserung von Lehre und Studium ein">§ 11 Abs. 10 GO</a>).</li>
+    <li><strong>Kommissionen:</strong> Seine Mitglieder wählen, nach Statusgruppen getrennt, die <a href="/gremien/qv-kommission-fakultaet/">QV-Kommission der Fakultät</a> (<a data-doc="grundordnung" data-seite="16" data-stelle="Die Fakultäten richten Kommissionen zur Qualitätsverbesserung von Lehre und Studium ein">§ 11 Abs. 10 GO</a>).</li>
   </ul>
 
   <h2>5. Studentische Einflussnahme &amp; Hebel</h2>

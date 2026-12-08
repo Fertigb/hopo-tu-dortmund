@@ -1,0 +1,80 @@
+---
+namen: ["Berufungskommission", "Berufungskommissionen", "Berufungsverfahren"]
+title: "Berufungskommissionen"
+kicker: "Gremium · Akademische Selbstverwaltung · Fakultät"
+layout: layouts/breit.njk
+doku_start: berufungsordnung
+farbe: a
+raster: Berufungskommissionen
+summary: "Kommissionen, die neue Professor*innen auswählen. Mindestens ein Sitz gehört Studierenden; ihr Blick auf die Lehrprobe geht schriftlich mit."
+lead: "Wird eine Professur frei, bildet die Fakultät eine Berufungskommission. Sie schreibt die Stelle aus, hört Bewerber*innen an, holt Gutachten ein und stellt eine Liste auf. Mindestens eine studentische Stimme ist Pflicht. Professor*innen haben immer die Mehrheit. Alles ist vertraulich."
+aside:
+  - titel: Auf einen Blick
+    punkte:
+      - "Ebene: Fakultät, je Professur eine Kommission"
+      - "Studierende: mindestens 1 Sitz mit Stimme"
+      - "Professor*innen: immer mindestens 1 Sitz mehr als alle anderen"
+      - "Vertraulich"
+  - titel: Rechtsgrundlagen
+    punkte:
+      - "<a data-doc=\"berufungsordnung\" data-seite=\"6\" data-stelle=\"Die Fakultät erörtert die Berufungsangelegenheit in der Regel in einem Auftaktgespräch\">Berufungsordnung der TU</a>"
+      - "<a data-doc=\"hg\" data-seite=\"30\" data-stelle=\"In Gremien mit Entscheidungsbefugnissen\" data-bis=\"über die Mehrheit der Stimmen der Mitglieder des Gremiums\">HG NRW § 11 Abs. 2</a>"
+  - titel: Siehe auch
+    punkte:
+      - "<a href=\"/gremien/fakultaetsrat/\">Fakultätsrat</a>"
+      - "<a href=\"/gremien/rektorat/\">Rektorat</a>"
+      - "<a href=\"/glossar/statusgruppen/\">Statusgruppen</a>"
+stand: "8. Dezember 2026"
+---
+
+  <h2>1. Kompakt</h2>
+  <p>Wer an der TU Professor*in wird, entscheidet sich zum größten Teil in der Berufungskommission. Sie wird für jede Professur neu gebildet, vom <a href="/gremien/fakultaetsrat/">Fakultätsrat</a> gewählt und stellt am Ende eine begründete Liste mit meist drei Namen auf (<a data-doc="berufungsordnung" data-seite="11" data-stelle="Nach Abschluss der Begutachtung stellt die Berufungskommission einen Berufungsvorschlag in Form einer Berufungsliste auf.">§ 13 Abs. 1 Berufungsordnung</a>). Professor*innen entscheiden über Jahrzehnte, wie ein Fach gelehrt wird. Deshalb lohnt sich die studentische Stimme hier besonders.</p>
+
+  <h2>2. Legitimation &amp; Rechtsgrundlagen</h2>
+  <ul>
+    <li><a href="/texte/berufungsordnung/">Berufungsordnung der TU</a> vom 5. April 2022 (AM 11/2022, ab Seite 4 des Hefts): das ganze Verfahren von der Ausschreibung bis zum Ruf.</li>
+    <li><a data-doc="hg" data-seite="30" data-stelle="In Gremien mit Entscheidungsbefugnissen" data-bis="über die Mehrheit der Stimmen der Mitglieder des Gremiums">§ 11 Abs. 2 HG</a>: In Berufungsfragen haben Professor*innen die Mehrheit.</li>
+  </ul>
+
+  <h2>3. Zusammensetzung &amp; Wahlmodus</h2>
+  <ul>
+    <li><strong>Pflicht-Mitglieder mit Stimme:</strong> mindestens drei Hochschullehrer*innen, ein*e akademische*r Mitarbeiter*in und ein*e Studierende*r, dazu mindestens eine Person von einer anderen Hochschule (<a data-doc="berufungsordnung" data-seite="6" data-stelle="Mit Stimmrecht gehören der Berufungskommission mindestens drei Hochschullehrer*innen" data-bis="als stimmberechtigtes Mitglied">§ 4 Abs. 4</a>).</li>
+    <li><strong>Mehrheit:</strong> Die Hochschullehrer*innen haben mindestens einen Sitz mehr als alle anderen stimmberechtigten Mitglieder zusammen. Die Zahl legt der Fakultätsrat auf Vorschlag des Dekanats fest; den Vorsitz hat ein*e Professor*in (<a data-doc="berufungsordnung" data-seite="6" data-stelle="Die Berufungskommission muss so zusammengesetzt sein, dass die stimmberechtigten" data-bis="Professor*in zur*zum Vorsitzenden der">§ 4 Abs. 5</a>).</li>
+    <li><strong>Wahl:</strong> Die Mitglieder des Fakultätsrats wählen nach Statusgruppen getrennt. Die studentischen Fakultätsratsmitglieder wählen also das studentische Mitglied und die Stellvertretung (<a data-doc="berufungsordnung" data-seite="6" data-stelle="Die stimmberechtigten Mitglieder der Berufungskommission werden von den dem" data-bis="nach Gruppen getrennt gewählt.">§ 4 Abs. 3</a>).</li>
+    <li><strong>Ohne Stimme dabei:</strong> Berufungsbeauftragte*r, Gleichstellungsbeauftragte (mit Antrags- und Rederecht), bei schwerbehinderten Bewerber*innen die <a href="/gremien/schwerbehindertenvertretung/">Schwerbehindertenvertretung</a> (<a data-doc="berufungsordnung" data-seite="7" data-stelle="Bewerben sich schwerbehinderte oder diesen gleichgestellte Personen um die Stelle, so">§ 4 Abs. 10–12</a>).</li>
+  </ul>
+  {% set sitzeTitel = "Beispiel einer Berufungskommission" %}{% set sitze = [["prof",4],["wm",1],["mtv",1],["stud",1]] %}{% set gewicht = false %}{% set sitzeText = "Beispiel. Fest steht nur: mindestens 1 studentische Stimme, und die Professor*innen haben mindestens einen Sitz mehr als alle anderen zusammen." %}{% include "sitze.njk" %}
+  <p>Beschlüsse brauchen eine doppelte Mehrheit: die der stimmberechtigten Mitglieder und die der stimmberechtigten Hochschullehrer*innen (<a data-doc="berufungsordnung" data-seite="7" data-stelle="Berufungskommission können ausschließlich mit der Mehrheit der stimmberechtigten" data-bis="Hochschullehrer*innen gefasst werden.">§ 5 Abs. 2</a>).</p>
+
+  <h2>4. Aufgaben &amp; Beschlusskompetenzen</h2>
+  <ol class="steps">
+    <li>Auftaktgespräch von Fakultät und Rektorat über die Ausrichtung der Professur, dann Bildung der Kommission (<a data-doc="berufungsordnung" data-seite="6" data-stelle="Die Fakultät erörtert die Berufungsangelegenheit in der Regel in einem Auftaktgespräch">§ 4 Abs. 1–2</a>).</li>
+    <li>Auswahlkriterien und Ausschreibung (§ 8), aktive Suche nach Bewerber*innen (§ 9).</li>
+    <li>Sichtung der Bewerbungen und Einladung zu Vortrag und Gespräch (§§ 10–11).</li>
+    <li>Externe Gutachten (§ 12).</li>
+    <li>Berufungsliste mit Begründung an Dekanat und Fakultätsrat (§ 13).</li>
+  </ol>
+
+  <h2>5. Studentische Einflussnahme &amp; Hebel</h2>
+  <ul>
+    <li><strong>Eigene Stellungnahme zur Lehre:</strong> Die studentischen Mitglieder dürfen dem Berufungsvorschlag eine Stellungnahme zu den Lehrleistungen im Bewerbungsvortrag beifügen (<a data-doc="berufungsordnung" data-seite="11" data-stelle="studentischen Mitglieder der Berufungskommission erhalten Gelegenheit, dem" data-bis="aufgenommenen Bewerber*innen beizufügen.">§ 13 Abs. 3</a>). Sie geht mit an Fakultätsrat und Rektorat.</li>
+    <li><strong>Doppelte Mehrheit:</strong> Gegen die Professor*innen kommt kein Beschluss zustande, aber ihre Stimmen allein reichen auch nicht, wenn sie gespalten sind. Eine studentische Stimme kann dann den Ausschlag geben.</li>
+    <li><strong>Fakultätsrat:</strong> Er stimmt geheim ab; der Vorschlag braucht die Mehrheit der Hochschullehrer*innen im Fakultätsrat. Er kann die Liste ablehnen und einen neuen Vorschlag verlangen (<a data-doc="berufungsordnung" data-seite="12" data-stelle="Der Fakultätsrat beschließt in geheimer Abstimmung über den Berufungsvorschlag der" data-bis="stimmberechtigten Hochschullehrer*innen beschlossen werden.">§ 14 Abs. 1</a>).</li>
+  </ul>
+  <h3>Wie es im Alltag läuft</h3>
+  <p class="note">Aus der Praxis, keine Vorschrift.</p>
+  <p>Berufungsverfahren dauern oft viele Monate, mit Sitzungen, Vortragstagen und Gutachten. Fachlich wird vieles zwischen den Professor*innen vorbesprochen. Die studentische Stimme wird ernst genommen, wenn sie sich gut vorbereitet zur Lehre äußert: Wie verständlich war der Vortrag, wie ist die Lehrprobe angekommen, passt das Lehrkonzept zu den Studiengängen?</p>
+  <h3>Wenn du drin sitzt: worauf achten</h3>
+  <ul>
+    <li><strong>Vertraulichkeit:</strong> Sitzungen, Bewerbungen und Gutachten sind vertraulich; Auskünfte gibt nur der Vorsitz (<a data-doc="berufungsordnung" data-seite="7" data-stelle="Alle Sitzungen der Berufungskommission und alle Bewerbungsunterlagen, Namen von" data-bis="sind vertraulich.">§ 5 Abs. 1</a>). Du darfst deshalb keine Namen in der Fachschaft herumreichen.</li>
+    <li>Hol dir trotzdem Eindrücke zur Lehre, etwa indem Studierende zu den Bewerbungsvorträgen kommen. Sie sind grundsätzlich hochschulöffentlich (<a data-doc="berufungsordnung" data-seite="10" data-stelle="Bewerbungsvorträge von Bewerberinnen*Bewerbern sind grundsätzlich hochschulöffentliche Kolloquien.">§ 11 Abs. 2</a>).</li>
+    <li>Nutze das Recht auf die schriftliche studentische Stellungnahme.</li>
+  </ul>
+
+  <h2>6. Verfahrens- &amp; Genehmigungswege</h2>
+  <div class="route">
+    <div><b>Berufungskommission</b><span>stellt die Liste auf</span></div>
+    <div><b>Fakultätsrat</b><span>beschließt geheim, Mehrheit der Hochschullehrer*innen nötig</span></div>
+    <div><b>Rektorat</b><span>prüft das Verfahren; ggf. Senat (<a data-doc="berufungsordnung" data-seite="12" data-stelle="Das Rektorat prüft, ob der Berufungsvorschlag ordnungsgemäß zustande gekommen ist.">§ 15</a>)</span></div>
+    <div><b>Rektor*in</b><span>erteilt den Ruf</span></div>
+  </div>

@@ -1,6 +1,6 @@
 {
   "title": "Hochschulpolitik an der TU Dortmund",
-  "hinweis": "Im Aufbau: Gremien von TU, Fakultäten, Studierendenschaft und Studierendenwerk sind fertig; Personalräte und weitere Ordnungen folgen. Keine Rechtsberatung.",
+  "hinweis": "Im Aufbau: Gremien von TU, Fakultäten, Studierendenschaft, Beschäftigten und Studierendenwerk sind fertig; Erklärseiten für weitere Ordnungen und Playbooks folgen. Keine Rechtsberatung.",
   "footer": "Studentisches Informationsprojekt, kein Angebot der TU Dortmund. Keine Rechtsberatung. Quellen: HG NRW (Stand 4. August 2026), Grundordnung der TU (25. November 2025), Satzung der Studierendenschaft (2026) mit ihren Ordnungen und Richtlinien (Stand siehe Dokumentenliste), PO Bachelor ET/IT (2020).",
   "nav": [
     { "label": "Start", "url": "/" },
@@ -8,7 +8,7 @@
     { "label": "Ordnungen", "url": "/ordnungen/" },
     { "label": "Playbooks", "url": "/playbooks/" },
     { "label": "FAQ", "url": "/faq/" },
-    { "label": "Glossar", "url": null },
+    { "label": "Glossar", "url": "/glossar/" },
     { "label": "Mitmachen", "url": null }
   ]
 }
