@@ -4,7 +4,7 @@
 <div class="scroll"><div class="raster" data-raster data-weg='{{ gremienraster.wege[weg].stationen | dump if weg else "{}" }}' data-on="{{ 'true' if aktiv else 'false' }}" data-toggle="{{ toggleId }}">
 <div></div>
 {%- for k, name in gremienraster.saeulen %}<div class="hd" style="--c:var(--{{ k }})">{{ name }}</div>{% endfor %}
-<div class="lv">Land</div><div class="cell land">{% for n in gremienraster.land %}<span class="chip" data-name="{{ n }}" style="--c:var(--l)">{{ n }}</span>{% endfor %}</div>
+<div class="lv">Land</div><div class="cell land">{% for n in gremienraster.land %}{% if links[n] %}<a class="chip" data-name="{{ n }}" style="--c:var(--l)" href="{{ links[n] }}">{{ n }}</a>{% else %}<span class="chip" data-name="{{ n }}" style="--c:var(--l)">{{ n }}</span>{% endif %}{% endfor %}</div>
 {%- for lv in gremienraster.ebenen %}
 <div class="lv">{{ lv[1] }}</div>
 {%- for k, name in gremienraster.saeulen %}{% set cell = gremienraster.zellen[k + "-" + lv[0]] %}

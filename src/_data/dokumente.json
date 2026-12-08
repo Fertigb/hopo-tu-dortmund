@@ -236,6 +236,18 @@
         "SGB IX"
       ]
     },
+    "lgg": {
+      "titel": "Landesgleichstellungsgesetz NRW",
+      "kurz": "LGG",
+      "gruppe": "Gesetze",
+      "stand": "Fassung gültig ab 4. August 2026",
+      "datei": "/dokumente/lgg-nrw-2026-08-04.pdf",
+      "info": "Das Gesetz des Landes zur Gleichstellung von Frauen und Männern im öffentlichen Dienst: Gleichstellungspläne, Gremien, Gleichstellungsbeauftragte.",
+      "namen": [
+        "Landesgleichstellungsgesetz",
+        "LGG"
+      ]
+    },
     "berufungsordnung": {
       "titel": "Berufungsordnung der TU Dortmund",
       "kurz": "BerufO",
