@@ -25,8 +25,8 @@ Faustregel: FAQ = Einzelne*r setzt eine bestehende Regel durch. Playbook = Grupp
 ```yaml
 title: "Fakultätsrat"
 kicker: "Gremium · Akademische Selbstverwaltung · Fakultät"
-farbe: a            # a akademisch, s studentisch, b Beschäftigte, w Studierendenwerk
-raster: Fakultätsrat  # nur Gremien: exakter Name im Raster -> Feld wird automatisch verlinkt
+farbe: a            # a akademisch, s studentisch, b Beschäftigte, w Studierendenwerk, l Land
+raster: Fakultätsrat  # exakter Name im Raster (auch Zeile Land) -> Feld wird automatisch verlinkt
 summary: "Ein Satz für Karten und Suchmaschinen."
 lead: "Zwei bis drei Sätze, das Wichtigste zuerst."
 aside:

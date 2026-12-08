@@ -10,7 +10,7 @@
     { "name": "Studierendenwerksgesetz", "doc": "stwg" },
     { "name": "Landespersonalvertretungsgesetz", "doc": "lpvg" },
     { "name": "SGB IX (Schwerbehindertenvertretung)", "doc": "sgb9" },
-    { "name": "Landesgleichstellungsgesetz" },
+    { "name": "Landesgleichstellungsgesetz", "doc": "lgg" },
     { "name": "Studiumsqualitätsgesetz" }
   ],
   "ebenen": [

@@ -33,9 +33,9 @@ export default {
       info: "Wie hoch der Beitrag zur Studierendenschaft ist." },
 
     // Land
-    { id: "landtag", name: "Landtag", typ: "gremium", ebene: "land", spalte: 0, farbe: "l",
+    { id: "landtag", name: "Landtag", typ: "gremium", ebene: "land", spalte: 0, farbe: "l", url: "/gremien/landtag/",
       info: "Beschließt das Hochschulgesetz." },
-    { id: "mkw", name: "Ministerium (MKW)", typ: "stelle", ebene: "land", spalte: 1, farbe: "l",
+    { id: "mkw", name: "Ministerium (MKW)", typ: "stelle", ebene: "land", spalte: 1, farbe: "l", url: "/gremien/ministerium/",
       info: "Führt die Rechtsaufsicht über die Hochschulen und die Studierendenwerke." },
     { id: "stwvr", name: "Verwaltungsrat Studierendenwerk", typ: "gremium", ebene: "land", spalte: 4, farbe: "w", url: "/gremien/verwaltungsrat/",
       info: "Entscheidet über Sozialbeitrag, Wirtschaftsplan und Satzung des Studierendenwerks. 4 von 11 Sitzen für Studierende." },
