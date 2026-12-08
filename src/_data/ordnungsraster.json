@@ -8,6 +8,8 @@
   "land": [
     { "name": "Hochschulgesetz NRW", "doc": "hg" },
     { "name": "Studierendenwerksgesetz", "doc": "stwg" },
+    { "name": "Landespersonalvertretungsgesetz", "doc": "lpvg" },
+    { "name": "SGB IX (Schwerbehindertenvertretung)", "doc": "sgb9" },
     { "name": "Landesgleichstellungsgesetz" },
     { "name": "Studiumsqualitätsgesetz" }
   ],
@@ -20,8 +22,8 @@
   "zellen": {
     "a-g": [{ "name": "Grundordnung", "doc": "grundordnung" }],
     "a-o": [{ "name": "Wahlordnung der TU", "doc": "wahlordnung-tu" }],
-    "a-r": [{ "name": "Merkblatt Senatskommissionen", "doc": "merkblatt-kommissionen" }, { "name": "Geschäftsordnung der Hochschulwahlversammlung" }],
-    "a-d": [{ "name": "Prüfungsordnungen" }, { "name": "Fakultätsordnungen" }],
+    "a-r": [{ "name": "Merkblatt Senatskommissionen", "doc": "merkblatt-kommissionen" }, { "name": "Geschäftsordnung der Hochschulwahlversammlung", "doc": "hwv-go" }, { "name": "Berufungsordnung", "doc": "berufungsordnung" }],
+    "a-d": [{ "name": "Prüfungsordnungen" }, { "name": "Fakultätsordnungen", "doc": "fako-2018" }, { "name": "Promotionsordnungen", "doc": "promo-wiwi" }],
     "s-g": [{ "name": "Satzung der Studierendenschaft", "doc": "satzung" }],
     "s-o": [
       { "name": "Wahlordnung StuPa", "doc": "stupa-wo" },
@@ -41,9 +43,9 @@
       { "name": "AStA-Richtlinie", "doc": "asta-richtlinie" },
       { "name": "Geschäftsordnung FsRK" }
     ],
-    "s-d": [{ "name": "Fachschaftssatzungen" }, { "name": "Satzungen der autonomen Referate" }],
-    "w-g": [{ "name": "Satzung des Studierendenwerks" }],
-    "w-o": [{ "name": "Beitragsordnung des Studierendenwerks" }],
+    "s-d": [{ "name": "Fachschaftssatzungen", "doc": "fs-wima" }, { "name": "Satzungen der autonomen Referate" }],
+    "w-g": [{ "name": "Satzung des Studierendenwerks", "doc": "stw-satzung" }],
+    "w-o": [{ "name": "Beitragsordnung des Studierendenwerks", "doc": "stw-beitrag" }],
     "w-r": [],
     "w-d": []
   }
