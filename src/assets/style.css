@@ -366,3 +366,18 @@ a.vs-auto:hover,a.vs-an{background:color-mix(in srgb,var(--c,var(--a)) 14%,trans
 .gliederung ol{list-style:none;padding:0;margin:0;columns:2 320px;column-gap:28px}
 .gliederung li{break-inside:avoid;padding:3px 0;font-size:15px}
 .gliederung li a{font-weight:600;margin-right:4px}
+/* Statusgruppen-Farben und Sitzverteilung (sitze.njk) */
+:root{--sg-prof:light-dark(#34408a,#9aa6f0);--sg-wm:light-dark(#2b8a7e,#6fd1c3);--sg-mtv:light-dark(#b9770e,#f0b955);--sg-stud:light-dark(#b4235a,#f07aa5);--sg-ext:light-dark(#6b7178,#a9b0b7);--sg-ohne:light-dark(#c9ced3,#3a4449)}
+.sg-prof{--g:var(--sg-prof)}.sg-wm{--g:var(--sg-wm)}.sg-mtv{--g:var(--sg-mtv)}.sg-stud{--g:var(--sg-stud)}.sg-ext{--g:var(--sg-ext)}.sg-ohne{--g:var(--sg-ohne)}
+.sitze{margin:20px 0;padding:14px 16px;background:var(--soft);border-radius:8px;max-width:72ch}
+.sitze-t{font-weight:700;font-size:14px;margin-bottom:8px}
+.sitze-reihe{display:flex;align-items:center;gap:10px;margin:6px 0}
+.sitze-l{flex:none;width:64px;font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
+.sitze-k{display:flex;flex-wrap:wrap;gap:3px}
+.sitze-k i,.sitze-leg i{display:inline-block;width:16px;height:16px;border-radius:3px;background:var(--g)}
+.sitze-bal{display:flex;flex:1;height:22px;border-radius:4px;overflow:hidden}
+.sitze-bal b{background:var(--g);color:#fff;font-size:11px;font-weight:600;display:flex;align-items:center;justify-content:center;min-width:0;overflow:hidden;white-space:nowrap}
+.sitze-leg{list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;padding:0;margin:10px 0 0;font-size:13px}
+.sitze-leg li{display:flex;align-items:center;gap:6px;margin:0}
+.sitze-x{font-size:14px;margin:8px 0 0!important;color:var(--mute)}
+.sg-chip{display:inline-flex;align-items:center;gap:5px;padding:1px 8px;border-radius:999px;background:color-mix(in srgb,var(--g) 15%,transparent);border:1px solid var(--g);font-size:.92em;white-space:nowrap}

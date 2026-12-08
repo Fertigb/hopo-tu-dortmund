@@ -8,7 +8,7 @@
     { "label": "Ordnungen", "url": "/ordnungen/" },
     { "label": "Playbooks", "url": "/playbooks/" },
     { "label": "FAQ", "url": "/faq/" },
-    { "label": "Glossar", "url": null },
+    { "label": "Glossar", "url": "/glossar/" },
     { "label": "Mitmachen", "url": null }
   ]
 }

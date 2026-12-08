@@ -11,7 +11,8 @@ Jede Inhaltsseite ist eine `.html`-Datei mit Frontmatter im passenden Ordner. Or
 - **Ordnung** (`src/ordnungen/`): 1. Worum geht es? · 2. Rang und wer sie erlässt · 3. Die wichtigsten Regeln · 4. Wie sie geändert wird · 5. Welche Gremien sie anwenden · 6. Aktuelle Fassung. Wie Gremien im Layout `layouts/breit.njk` (Erklärung links, PDF rechts) mit `doc: <id>`, `doku_start: <id>`, `raster: <Name im Ordnungsraster>`; Abschnitt 6 bindet die Gliederung ein: `{% set glDoc = "<id>" %}{% set glOffen = false %}{% include "gliederung.njk" %}` (Daten: `src/_data/gliederung.json`, automatisch aus den PDFs gezogen).
 - **FAQ** (`src/faq/`): Die Situation · Was gilt · Was du tun kannst · Wer hilft · Passiert das öfter? (Link zum Playbook)
 - **Playbook** (`src/playbooks/`): Wo entschieden wird (Raster mit Weg + Route) · Welche Regel im Weg steht · Mehrheiten · Schritte im Semester
-- Geplant: Glossar, Mitmachen (Hochschulgruppen). Menüpunkte in `src/_data/site.json` haben dann eine URL.
+- **Glossar** (`src/glossar/`, Layout breit): Begriffserklärung mit `namen:`, damit der Begriff überall anklickbar wird (z. B. `Statusgruppe`).
+- Geplant: Mitmachen (Hochschulgruppen). Menüpunkte in `src/_data/site.json` haben dann eine URL.
 
 - **Texte** (`src/texte/texte.njk`): Für jedes Dokument mit `datei` in `src/_data/dokumente.json` entsteht automatisch `/texte/<id>/` mit dem PDF eingebettet (Link zum Original nur klein). Das Ordnungs-Raster verlinkt dorthin, solange es keine Erklärseite gibt. Sprung zu einer Seite: `/texte/satzung/#seite=9`. Gibt es eine Ordnungsseite mit `doc: <id>`, verweist die Textseite darauf.
 - **Startseite und Reiter** (`layouts/start.njk`, Feld `ansicht`): Start, Gremien, Ordnungen und Playbooks sind dieselbe Seite. Gremien/Ordnungen: Grafik eingeklappt, Raster offen; Playbooks: scrollt zu `#playbooks`. Ein Klick auf Grafikfeld oder Rasterchip lädt die Seite darunter (`src/assets/unten.js`, URL `?zeige=`); zweiter Klick auf dasselbe Feld hebt die Markierung auf. Links mit `data-merken` (z. B. „Ganze Seite öffnen“) merken die Stelle; auf der Zielseite erscheint „← Zurück zu …“.
@@ -47,12 +48,14 @@ Namen aus Titel und `namen:` (und `namen` in `dokumente.json`) werden auf allen 
 - `div.route` mit 4 `<div><b>Station</b><span>Was passiert</span></div>`: nummerierter Weg.
 - `p.note`: Hinweisbox. `span.ass`: Annahme / noch zu prüfen (kursiv, grau).
 - `ol.steps`: Schrittliste.
+- Sitzverteilung als farbige Kästchen: `{% set sitzeTitel = "…" %}{% set sitze = [["prof",8],["wm",3],["mtv",1],["stud",3]] %}{% set gewicht = false %}{% set sitzeText = "…" %}{% include "sitze.njk" %}` (optional `gewicht` wie `sitze` für gewichtete Stimmen; weitere Schlüssel `ext`, `ohne`). Alle vier Variablen jedes Mal setzen. `span.sg-chip.sg-stud` u. a.: Statusgruppe als farbiges Etikett.
 - Raster mit Weg: `{% set weg = "<schlüssel>" %}{% set aktiv = true %}{% set toggleId = "" %}{% include "raster.njk" %}`; Wege stehen in `src/_data/gremienraster.json` (die Datei heißt nicht `raster.json`, weil der Name sonst das Frontmatter-Feld `raster:` überdeckt). Das Raster der Gesetze und Ordnungen steht in `src/_data/ordnungsraster.json`; Ordnungsseiten verlinken sich dort ebenfalls über `raster: <Name>`.
 
 ## Inhaltliche Regeln
 
 - Interne Links immer absolut ohne Repo-Namen (`/gremien/studienbeirat/`); das Base-Plugin ergänzt den Pfad.
 - Jede Rechtsaussage mit Paragraf belegen. HG NRW verlinken: https://recht.nrw.de/lrgv/gesetz/04082026-hochschulgesetz-hg/
+- Im Fließtext „Statusgruppe“ schreiben, nicht nur „Gruppe“ (in Zitaten bleibt der Gesetzeswortlaut).
 - Ungeprüftes als `<span class="ass">` kennzeichnen, nichts erfinden.
 - Quellen der Studierendenschaft und TU (Satzung, Grundordnung, Ordnungen) liegen im Projektordner des Betreibers; neuere Fassung schlägt ältere.
 - Nach Änderungen `npm run build` ausführen; der Build muss fehlerfrei durchlaufen.

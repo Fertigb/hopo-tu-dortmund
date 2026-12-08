@@ -41,12 +41,12 @@ stand: "7. Dezember 2026"
 
   <h2>3. Zusammensetzung &amp; Wahlmodus</h2>
   <table class="stack">
-    <thead><tr><th>Gruppe</th><th>Sitze</th><th>Gewicht je Stimme</th><th>Anteil</th></tr></thead>
+    <thead><tr><th>Statusgruppe</th><th>Sitze</th><th>Gewicht je Stimme</th><th>Anteil</th></tr></thead>
     <tbody>
-      <tr><td data-l="Gruppe">Professor*innen (Hochschullehrer*innen)</td><td data-l="Sitze">12</td><td data-l="Gewicht">1</td><td data-l="Anteil">1/4</td></tr>
-      <tr><td data-l="Gruppe">Akademische Mitarbeitende</td><td data-l="Sitze">5</td><td data-l="Gewicht">12/5 = 2,4</td><td data-l="Anteil">1/4</td></tr>
-      <tr><td data-l="Gruppe">Mitarbeitende in Technik und Verwaltung</td><td data-l="Sitze">5</td><td data-l="Gewicht">2,4</td><td data-l="Anteil">1/4</td></tr>
-      <tr><td data-l="Gruppe">Studierende</td><td data-l="Sitze">5</td><td data-l="Gewicht">2,4</td><td data-l="Anteil">1/4</td></tr>
+      <tr><td data-l="Statusgruppe">Professor*innen (Hochschullehrer*innen)</td><td data-l="Sitze">12</td><td data-l="Gewicht">1</td><td data-l="Anteil">1/4</td></tr>
+      <tr><td data-l="Statusgruppe">Akademische Mitarbeitende</td><td data-l="Sitze">5</td><td data-l="Gewicht">12/5 = 2,4</td><td data-l="Anteil">1/4</td></tr>
+      <tr><td data-l="Statusgruppe">Mitarbeitende in Technik und Verwaltung</td><td data-l="Sitze">5</td><td data-l="Gewicht">2,4</td><td data-l="Anteil">1/4</td></tr>
+      <tr><td data-l="Statusgruppe">Studierende</td><td data-l="Sitze">5</td><td data-l="Gewicht">2,4</td><td data-l="Anteil">1/4</td></tr>
     </tbody>
   </table>
   <p>So steht es in <a data-doc="grundordnung" data-seite="10" data-stelle="Mitglieder des Senats sind:" data-bis="dem Faktor 5 dividiert wird.">§ 6 Abs. 1 GO</a>. Ohne Stimmrecht sitzen u. a. Rektorat, Dekan*innen, die Beauftragte*r für Studierende mit Behinderung, die Personalratsvorsitzenden und die AStA-Sprecher*in dabei (<a data-doc="grundordnung" data-seite="11" data-stelle="Nicht stimmberechtigte Mitglieder des Senats sind" data-bis="Allgemeinen Studierendenausschusses.">§ 6 Abs. 5 GO</a>).</p>
@@ -56,6 +56,8 @@ stand: "7. Dezember 2026"
     <li><strong>Amtszeit:</strong> Studierende 1 Jahr, Professor*innen und akademische Mitarbeitende 2 Jahre, Technik und Verwaltung 4 Jahre (<a data-doc="grundordnung" data-seite="11" data-stelle="Die Amtszeit der Vertreterinnen/Vertreter der Gruppe gem. Abs. 1 Nr. 1 und 2 beträgt zwei" data-bis="beträgt ein Jahr.">§ 6 Abs. 6 GO</a>).</li>
   </ul>
 
+  <p class="note">Wer im Senat sitzt, gehört automatisch auch zur <a href="/gremien/hochschulwahlversammlung/">Hochschulwahlversammlung</a> und wählt dort das Rektorat mit (<a data-doc="grundordnung" data-seite="13" data-stelle="Die Hochschulwahlversammlung besteht in ihrer einen Hälfte aus sämtlichen Mitgliedern des">§ 7a Abs. 1 GO</a>). Es gibt keine eigene Wahl dafür.</p>
+  {% set sitzeTitel = "So verteilen sich Sitze und Gewicht im Senat" %}{% set sitze = [["prof",12],["wm",5],["mtv",5],["stud",5]] %}{% set gewicht = [["prof",12],["wm",12],["mtv",12],["stud",12]] %}{% set sitzeText = "Mehr zu den <a href=\"/glossar/statusgruppen/\">Statusgruppen</a> und ihrem Gewicht." %}{% include "sitze.njk" %}
   <h2>4. Aufgaben &amp; Beschlusskompetenzen</h2>
   <p>Der Senat ist zuständig für (<a data-doc="grundordnung" data-seite="10" data-stelle="Der Senat ist zuständig für" data-bis="unverändert zu beschließen.">§ 6 Abs. 3 GO</a>):</p>
   <ul>
@@ -70,7 +72,7 @@ stand: "7. Dezember 2026"
     <li>Wahlen: Mitglieder der Kommissionen, die <a href="/gremien/beauftragte-behinderung/">Beauftragte*r für Studierende mit Behinderung</a>, Nachhaltigkeitsbeauftragte (<a data-doc="grundordnung" data-seite="6" data-stelle="Der Senat wählt in integrierter Wahl ein wahlberechtigtes Mitglied" data-bis="Hochschulentwicklungsplanung zu beteiligen.">§ 1a Abs. 3 GO</a>).</li>
   </ul>
   <h3>Rechenbeispiel: Wann können Studierende etwas verhindern?</h3>
-  <p>Gewichtet hat jede Gruppe 12 Stimmen, zusammen 48. Für die Grundordnung braucht es 2/3, also 32. Gegen die Stimmen von Studierenden <em>und</em> einer weiteren Gruppe (24) kommt keine Änderung zustande. Die Studierenden allein (12) reichen dafür nicht. Bei einfachen Beschlüssen zählt die Mehrheit der Anwesenden (<a data-doc="grundordnung" data-seite="18" data-stelle="Soweit gesetzlich, durch diese Grundordnung oder durch eine Geschäftsordnung nichts anderes" data-bis="nicht mitgezählt.">§ 15 Abs. 4 GO</a>); hier entscheidet, wer da ist.</p>
+  <p>Gewichtet hat jede Statusgruppe 12 Stimmen, zusammen 48. Für die Grundordnung braucht es 2/3, also 32. Gegen die Stimmen von Studierenden <em>und</em> einer weiteren Statusgruppe (24) kommt keine Änderung zustande. Die Studierenden allein (12) reichen dafür nicht. Bei einfachen Beschlüssen zählt die Mehrheit der Anwesenden (<a data-doc="grundordnung" data-seite="18" data-stelle="Soweit gesetzlich, durch diese Grundordnung oder durch eine Geschäftsordnung nichts anderes" data-bis="nicht mitgezählt.">§ 15 Abs. 4 GO</a>); hier entscheidet, wer da ist.</p>
 
   <h2>5. Studentische Einflussnahme &amp; Hebel</h2>
   <ul>
@@ -87,13 +89,13 @@ stand: "7. Dezember 2026"
   <h3>Wie es im Alltag läuft</h3>
   <p class="note">Aus der Praxis, keine Vorschrift.</p>
   <p>Ein großer Teil der Sitzungen besteht aus Berichten des Rektorats und aus Beschlüssen über Ordnungen, die in Kommissionen vorbereitet wurden. Debatten sind oft kurz. Wer nur zur Sitzung kommt, erlebt den Senat als Abnickgremium.</p>
-  <p>Die echte Arbeit passiert vorher: in den Kommissionen, in Gesprächen zwischen den Gruppen und mit dem Rektorat. Weil alle Gruppen gleich viel Gewicht haben, können die Studierenden zusammen mit einer anderen Gruppe viel bewegen.</p>
+  <p>Die echte Arbeit passiert vorher: in den Kommissionen, in Gesprächen zwischen den Statusgruppen und mit dem Rektorat. Weil alle Statusgruppen gleich viel Gewicht haben, können die Studierenden zusammen mit einer anderen Statusgruppe viel bewegen.</p>
   <h3>Wenn du drin sitzt: worauf achten</h3>
   <ul>
     <li>Sitz in einer Kommission oder halte engen Kontakt zu den studentischen Mitgliedern dort. Hier entstehen die Vorlagen.</li>
     <li>Frag das Rektorat früh nach geplanten Vorlagen, nicht erst, wenn sie auf der Tagesordnung stehen.</li>
     <li>Stimmt euch unter den studentischen Senator*innen und mit dem AStA vor jeder Sitzung ab.</li>
-    <li>Sprich mit Vertreter*innen anderer Gruppen. Mehrheiten im Senat entstehen über Gruppengrenzen.</li>
+    <li>Sprich mit Vertreter*innen anderer Gruppen. Mehrheiten im Senat entstehen über Statusgruppengrenzen.</li>
     <li>Bei einem Jahr Amtszeit zählt die Übergabe: Schreib auf, was läuft und wer Ansprechperson ist.</li>
   </ul>
 

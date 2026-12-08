@@ -40,18 +40,19 @@ stand: "7. Dezember 2026"
 
   <h2>3. Zusammensetzung &amp; Wahlmodus</h2>
   <table class="stack">
-    <thead><tr><th>Gruppe</th><th>Sitze</th><th>Wer bestimmt sie?</th></tr></thead>
+    <thead><tr><th>Statusgruppe</th><th>Sitze</th><th>Wer bestimmt sie?</th></tr></thead>
     <tbody>
-      <tr><td data-l="Gruppe">Studierende</td><td data-l="Sitze"><strong>6</strong> mit Stimme</td><td data-l="Wer bestimmt">1 der <a href="/gremien/asta/">AStA</a>, 1 die <a href="/gremien/fsrk/">FsRK</a>, 4 die studentischen Senator*innen</td></tr>
-      <tr><td data-l="Gruppe">Professor*innen</td><td data-l="Sitze">3 mit Stimme</td><td data-l="Wer bestimmt">ihre Gruppe im Senat</td></tr>
-      <tr><td data-l="Gruppe">Akademische Mitarbeitende</td><td data-l="Sitze">2 mit Stimme</td><td data-l="Wer bestimmt">ihre Gruppe im Senat</td></tr>
-      <tr><td data-l="Gruppe">Technik und Verwaltung</td><td data-l="Sitze">1 ohne Stimme</td><td data-l="Wer bestimmt">ihre Gruppe im Senat</td></tr>
-      <tr><td data-l="Gruppe">Rektorat</td><td data-l="Sitze">1 ohne Stimme</td><td data-l="Wer bestimmt">das Rektorat</td></tr>
+      <tr><td data-l="Statusgruppe">Studierende</td><td data-l="Sitze"><strong>6</strong> mit Stimme</td><td data-l="Wer bestimmt">1 der <a href="/gremien/asta/">AStA</a>, 1 die <a href="/gremien/fsrk/">FsRK</a>, 4 die studentischen Senator*innen</td></tr>
+      <tr><td data-l="Statusgruppe">Professor*innen</td><td data-l="Sitze">3 mit Stimme</td><td data-l="Wer bestimmt">ihre Statusgruppe im Senat</td></tr>
+      <tr><td data-l="Statusgruppe">Akademische Mitarbeitende</td><td data-l="Sitze">2 mit Stimme</td><td data-l="Wer bestimmt">ihre Statusgruppe im Senat</td></tr>
+      <tr><td data-l="Statusgruppe">Technik und Verwaltung</td><td data-l="Sitze">1 ohne Stimme</td><td data-l="Wer bestimmt">ihre Statusgruppe im Senat</td></tr>
+      <tr><td data-l="Statusgruppe">Rektorat</td><td data-l="Sitze">1 ohne Stimme</td><td data-l="Wer bestimmt">das Rektorat</td></tr>
     </tbody>
   </table>
-  <p>Belege: <a data-doc="grundordnung" data-seite="12" data-stelle="Mit Stimmrecht gehören der Kommission drei Vertreterinnen/Vertreter der Gruppe der" data-bis="vom Rektorat bestimmtes Mitglied des Rektorats an.">§ 7 Abs. 2 Nr. 6 GO</a>; Wahl nach Gruppen getrennt: <a data-doc="grundordnung" data-seite="12" data-stelle="Die durch den Senat zu bestimmenden Mitglieder der ständigen Kommissionen werden von">§ 7 Abs. 5 GO</a>. Amtszeit der Studierenden: ein Jahr (§ 7 Abs. 4 GO).</p>
+  <p>Belege: <a data-doc="grundordnung" data-seite="12" data-stelle="Mit Stimmrecht gehören der Kommission drei Vertreterinnen/Vertreter der Gruppe der" data-bis="vom Rektorat bestimmtes Mitglied des Rektorats an.">§ 7 Abs. 2 Nr. 6 GO</a>; Wahl nach Statusgruppen getrennt: <a data-doc="grundordnung" data-seite="12" data-stelle="Die durch den Senat zu bestimmenden Mitglieder der ständigen Kommissionen werden von">§ 7 Abs. 5 GO</a>. Amtszeit der Studierenden: ein Jahr (§ 7 Abs. 4 GO).</p>
   <p><span class="ass">Wie AStA und FsRK ihre Person bestimmen (Beschluss im AStA bzw. in der FsRK), regeln deren eigene Ordnungen; die GO der FsRK liegt uns noch nicht vor.</span></p>
 
+  {% set sitzeTitel = "Sitze in der QV-Kommission" %}{% set sitze = [["stud",6],["prof",3],["wm",2],["ohne",2]] %}{% set gewicht = false %}{% set sitzeText = "Grau: Technik und Verwaltung sowie Rektorat, beide ohne Stimme." %}{% include "sitze.njk" %}
   <h2>4. Aufgaben &amp; Beschlusskompetenzen</h2>
   <ul>
     <li><strong>Qualitätsverbesserungsmittel:</strong> Aufgaben nach § 4 Abs. 1 Studiumsqualitätsgesetz auf Hochschulebene. Abweichend von den anderen Kommissionen ist sie hier nicht nur Vorbereitung für den Senat (§ 7 Abs. 2 Nr. 6 GO: „Abweichend von Abs. 1“). <span class="ass">Ob die Kommission über die Mittel selbst entscheidet oder dem Rektorat Vorschläge macht, hängt am Studiumsqualitätsgesetz und ist noch zu prüfen.</span></li>
@@ -64,7 +65,7 @@ stand: "7. Dezember 2026"
   <ul>
     <li><strong>Mehrheit nutzen:</strong> Sechs studentische Stimmen gegen fünf andere. Wenn alle Studierenden da sind und sich einig sind, setzen sie sich durch.</li>
     <li><strong>Präsenz sichern:</strong> Die Mehrheit gilt nur, wenn alle sechs kommen oder vertreten sind. Stellvertretungen früh klären. <span class="ass">Ob es persönliche Stellvertretungen gibt, ist noch zu prüfen.</span></li>
-    <li><strong>Themen in den Senat bringen:</strong> Über die Selbstbefassung kann die QV-Kommission ein studentisches Anliegen als Beschlussvorlage in den Senat bringen. Dort entscheidet dann die gewichtete Mehrheit; vorher mit anderen Gruppen sprechen.</li>
+    <li><strong>Themen in den Senat bringen:</strong> Über die Selbstbefassung kann die QV-Kommission ein studentisches Anliegen als Beschlussvorlage in den Senat bringen. Dort entscheidet dann die gewichtete Mehrheit; vorher mit anderen Statusgruppen sprechen.</li>
     <li><strong>Abstimmung untereinander:</strong> Vier Sitze vergeben die studentischen Senator*innen, je einen AStA und FsRK. Eine gemeinsame Vorbesprechung vor jeder Sitzung hilft, die Mehrheit zu halten.</li>
   </ul>
 

@@ -47,9 +47,13 @@ stand: "7. Dezember 2026"
       <tr><td data-l="Hälfte">Hochschulratshälfte</td><td data-l="Wer">alle 8 Mitglieder des <a href="/gremien/hochschulrat/">Hochschulrats</a></td><td data-l="Stimmrecht">alle; ihre Stimmen werden so hochgerechnet, dass beide Hälften gleich schwer wiegen</td></tr>
     </tbody>
   </table>
-  <p>Belege: <a data-doc="grundordnung" data-seite="13" data-stelle="Stimmberechtigt sind die im Senat stimmberechtigten Mitglieder des Senats" data-bis="entsprechend § 6 Abs. 1 Satz 5.">§ 7a Abs. 1 GO</a> und <a data-doc="grundordnung" data-seite="13" data-stelle="Die Stimmen der Mitglieder der beiden Hälften der Hochschulwahlversammlung stehen im" data-bis="durch die Anzahl der Mitglieder des Senats dividiert wird.">§ 7a Abs. 3 GO</a>. Den Vorsitz hat immer eine Person aus der Gruppe der Professor*innen (<a data-doc="grundordnung" data-seite="13" data-stelle="Die Hochschulwahlversammlung wählt unter ihren stimmberechtigten Mitgliedern aus dem Kreis">§ 7a Abs. 2 GO</a>).</p>
+  <p>Belege: <a data-doc="grundordnung" data-seite="13" data-stelle="Stimmberechtigt sind die im Senat stimmberechtigten Mitglieder des Senats" data-bis="entsprechend § 6 Abs. 1 Satz 5.">§ 7a Abs. 1 GO</a> und <a data-doc="grundordnung" data-seite="13" data-stelle="Die Stimmen der Mitglieder der beiden Hälften der Hochschulwahlversammlung stehen im" data-bis="durch die Anzahl der Mitglieder des Senats dividiert wird.">§ 7a Abs. 3 GO</a>. Den Vorsitz hat immer eine Person aus der Statusgruppe der Professor*innen (<a data-doc="grundordnung" data-seite="13" data-stelle="Die Hochschulwahlversammlung wählt unter ihren stimmberechtigten Mitgliedern aus dem Kreis">§ 7a Abs. 2 GO</a>).</p>
   <p>Die studentischen Stimmen machen ein Viertel der Senatshälfte aus, also ein Achtel der ganzen Versammlung.</p>
+  <h3>Wie kommt man in die Hochschulwahlversammlung?</h3>
+  <p>Gar nicht durch eine eigene Wahl. Niemand wird in die Hochschulwahlversammlung gewählt oder aus dem Senat hineingewählt: <strong>Alle Senatsmitglieder gehören automatisch dazu</strong>, ebenso alle Mitglieder des Hochschulrats (<a data-doc="grundordnung" data-seite="13" data-stelle="Die Hochschulwahlversammlung besteht in ihrer einen Hälfte aus sämtlichen Mitgliedern des" data-bis="sämtlichen Mitgliedern des Hochschulrats.">§ 7a Abs. 1 GO</a>). Wer bei der Senatswahl einen der fünf studentischen Sitze gewinnt, wählt also auch das Rektorat mit. Abstimmen dürfen aber nur die im Senat stimmberechtigten Mitglieder; Rektorat und Dekan*innen sitzen im Senat ohne Stimme (<a data-doc="hg" data-seite="46" data-stelle="Nichtstimmberechtigte Mitglieder des Senats sind die Rektorin oder der Rektor">§ 22 Abs. 2 HG</a>).</p>
+  <p>Die Senatswahl ist damit indirekt auch eine Wahl darüber, wer die TU leitet. Das lohnt sich im Wahlkampf zu sagen.</p>
 
+  {% set sitzeTitel = "Gewicht in der Hochschulwahlversammlung" %}{% set sitze = [["prof",12],["wm",5],["mtv",5],["stud",5],["ext",8]] %}{% set gewicht = [["prof",12],["wm",12],["mtv",12],["stud",12],["ext",48]] %}{% set sitzeText = "Grau: die 8 externen Mitglieder des Hochschulrats. Sie wiegen zusammen so viel wie der ganze Senat." %}{% include "sitze.njk" %}
   <h2>4. Aufgaben &amp; Beschlusskompetenzen</h2>
   <ul>
     <li><strong>Profil festlegen:</strong> Auf Vorschlag der Findungskommission beschließt sie Anforderungsprofil und Ausschreibung (<a data-doc="grundordnung" data-seite="8" data-stelle="Auf Vorschlag der Findungskommission" data-bis="öffentlich auszuschreiben.">§ 3a Abs. 1 GO</a>).</li>
@@ -59,10 +63,10 @@ stand: "7. Dezember 2026"
 
   <h2>5. Studentische Einflussnahme &amp; Hebel</h2>
   <ul>
-    <li><strong>Doppelte Mehrheit:</strong> In der Senatshälfte zählt jede Gruppe gleich viel. Ohne die Stimmen von mindestens zwei Statusgruppen des Senats wird niemand gewählt. Studierende sind dabei eine von vier gleich gewichteten Gruppen.</li>
-    <li><strong>Findungskommission:</strong> Der Senat schickt fünf Personen, davon zwei aus den Gruppen außer den Professor*innen (<a data-doc="grundordnung" data-seite="8" data-stelle="von den fünf vom Senat zu wählenden" data-bis="den anderen Statusgruppen im Senat angehören.">§ 3a Abs. 1 GO</a>). Ob dort Studierende sitzen, hängt von Absprachen im Senat ab.</li>
+    <li><strong>Doppelte Mehrheit:</strong> In der Senatshälfte zählt jede Statusgruppe gleich viel. Ohne die Stimmen von mindestens zwei Statusgruppen des Senats wird niemand gewählt. Studierende sind dabei eine von vier gleich gewichteten Gruppen.</li>
+    <li><strong>Findungskommission:</strong> Der Senat schickt fünf Personen, davon zwei aus den Statusgruppen außer den Professor*innen (<a data-doc="grundordnung" data-seite="8" data-stelle="von den fünf vom Senat zu wählenden" data-bis="den anderen Statusgruppen im Senat angehören.">§ 3a Abs. 1 GO</a>). Ob dort Studierende sitzen, hängt von Absprachen im Senat ab.</li>
     <li><strong>Öffentliche Wahl:</strong> Die Wahl findet in öffentlicher Sitzung statt. Fragen an Kandidat*innen vorher sammeln und über die studentischen Senator*innen einbringen.</li>
-    <li><strong>Abwahl beantragen:</strong> Dafür braucht es ein Drittel der stimmberechtigten Senatsmitglieder. Die 5 Studierenden allein reichen nicht; mit einer zweiten Gruppe schon.</li>
+    <li><strong>Abwahl beantragen:</strong> Dafür braucht es ein Drittel der stimmberechtigten Senatsmitglieder. Die 5 Studierenden allein reichen nicht; mit einer zweiten Statusgruppe schon.</li>
   </ul>
   <p class="note">Die Geschäftsordnung der Hochschulwahlversammlung regelt Details zum Verfahren (§ 3a Abs. 4 GO). <span class="ass">Sie liegt uns noch nicht vor.</span></p>
 
