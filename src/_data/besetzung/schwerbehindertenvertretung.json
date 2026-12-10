@@ -1,0 +1,25 @@
+{
+  "quellen": [
+    {
+      "text": "TU Dortmund: Beauftragte & Vertrauenspersonen",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/beauftragte-vertrauenspersonen/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Vertrauensperson",
+      "personen": [
+        {
+          "name": "Katrin Stroop",
+          "rolle": "Vertrauensperson"
+        },
+        {
+          "name": "Jennifer Balik",
+          "rolle": "1. Stellvertreterin"
+        }
+      ],
+      "url": "https://sbv.tu-dortmund.de/"
+    }
+  ],
+  "stand": "10. Dezember 2026"
+}

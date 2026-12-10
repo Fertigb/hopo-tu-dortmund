@@ -1,0 +1,26 @@
+{
+  "quellen": [
+    {
+      "text": "Studierendenwerk Dortmund: Unsere Organisation",
+      "url": "https://www.stwdo.de/ueber-uns/unsere-organisation/"
+    },
+    {
+      "text": "Studierendenwerk Dortmund: Impressum",
+      "url": "https://www.stwdo.de/ueber-uns/impressum/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Geschäftsführung",
+      "personen": [
+        {
+          "name": "Burkhard Schwemin"
+        },
+        {
+          "name": "Johannes Zedel"
+        }
+      ]
+    }
+  ],
+  "stand": "10. Dezember 2026"
+}

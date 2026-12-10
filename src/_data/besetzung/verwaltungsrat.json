@@ -1,0 +1,55 @@
+{
+  "quellen": [
+    {
+      "text": "Studierendenwerk Dortmund: Unsere Organisation",
+      "url": "https://www.stwdo.de/ueber-uns/unsere-organisation/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Studentische Mitglieder",
+      "sg": "stud",
+      "personen": [
+        {
+          "name": "Simon Waimann",
+          "rolle": "Vorsitzender, FH Südwestfalen"
+        },
+        {
+          "name": "Nils Mackenroth",
+          "rolle": "TU Dortmund"
+        },
+        {
+          "name": "Carla Spengler",
+          "rolle": "TU Dortmund"
+        },
+        {
+          "name": "Maximilian Meßmann",
+          "rolle": "FH Dortmund"
+        }
+      ]
+    },
+    {
+      "titel": "Weitere Mitglieder",
+      "personen": [
+        {
+          "name": "Nicole Benski",
+          "rolle": "Beschäftigte des Studierendenwerks"
+        },
+        {
+          "name": "Dennis Esser",
+          "rolle": "Beschäftigte des Studierendenwerks"
+        },
+        {
+          "name": "Svenja Stepper",
+          "rolle": "Kanzlerin der FH Dortmund"
+        },
+        {
+          "name": "Dirk Stürmer",
+          "rolle": "Mitglied nach § 4 Abs. 1 Nr. 4 StWG, Geschäftsführer TechnologieZentrum Dortmund"
+        }
+      ]
+    }
+  ],
+  "hinweis": "Ausgeschieden laut Seite: Samira Marie-Louise Bischoff (studentisch, TU, zum 31.08.2026) und Britta Ebenfeld (stellv. Vorsitzende, FH Südwestfalen, am 06.11.2026). Ihre Plätze sind dort noch nicht neu besetzt.",
+  "stand": "10. Dezember 2026"
+}

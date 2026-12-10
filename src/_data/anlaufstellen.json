@@ -1,0 +1,404 @@
+{
+  "gelesen": "10. Dezember 2026",
+  "stellen": {
+    "asta-referate": {
+      "quelle": "AStA",
+      "titel": "Referent*innen und Kontakte",
+      "url": "https://asta-dortmund.de/referentinnen/",
+      "text": "Wer im AStA wofür zuständig ist, mit Mailadressen.",
+      "thema": "Vertretung"
+    },
+    "asta-beratung": {
+      "quelle": "AStA",
+      "titel": "Alle Beratungsangebote",
+      "url": "https://asta-dortmund.de/beratung/",
+      "text": "Übersicht mit Zeiten; Ausfälle stehen auf der jeweiligen Seite.",
+      "thema": "Beratung"
+    },
+    "asta-rechtsberatung": {
+      "quelle": "AStA",
+      "titel": "Rechtsberatung",
+      "url": "https://asta-dortmund.de/2019/03/27/rechtsberatung/",
+      "text": "Anwalt im AStA, mittwochs; 15 Minuten pro Anfrage, Eigenanteil 5 €. Unterlagen sortiert mitbringen.",
+      "thema": "Beratung"
+    },
+    "asta-studiumsfragen": {
+      "quelle": "AStA",
+      "titel": "Beratung zu Studiumsfragen",
+      "url": "https://asta-dortmund.de/2019/03/27/beratung-zu-studiumsfragen/",
+      "text": "Ärger mit Dozierenden oder Prüfungen, nicht bestandene Prüfungen, Modulhandbuch. Termin per Mail.",
+      "thema": "Studium & Prüfungen"
+    },
+    "asta-sozialberatung": {
+      "quelle": "AStA",
+      "titel": "Sozialberatung",
+      "url": "https://asta-dortmund.de/2019/03/27/sozialberatung/",
+      "text": "Jobben, Steuern, Sozialversicherung, Wohngeld, Kindergeld, Rundfunkbeitrag. Mo und Do 12–15 Uhr.",
+      "thema": "Geld"
+    },
+    "asta-bafoeg": {
+      "quelle": "AStA",
+      "titel": "BAföG-Beratung",
+      "url": "https://asta-dortmund.de/2019/03/07/bafoeg-beratung/",
+      "text": "Anwalt für BAföG-Probleme, per Mail. Hilfe beim Ausfüllen gibt das BAföG-Amt.",
+      "thema": "Geld"
+    },
+    "asta-hilfsfonds": {
+      "quelle": "AStA",
+      "titel": "Hilfsfonds",
+      "url": "https://asta-dortmund.de/2019/05/09/hilfsfond/",
+      "text": "Zinsloses Darlehen bis 2.000 €. Antrag per Mail an hilfe@asta.tu-dortmund.de oder Sprechstunde dienstags 10–12 Uhr; bis zur Auszahlung rund 3 Wochen.",
+      "thema": "Geld"
+    },
+    "asta-haertefall": {
+      "quelle": "AStA",
+      "titel": "Härtefallausgleich",
+      "url": "https://asta-dortmund.de/2019/05/10/haertefallausgleich/",
+      "text": "Antrag auf Erlass des Studierendenschaftsbeitrags und des Ticketanteils, mit Fristen je Semester.",
+      "thema": "Geld"
+    },
+    "asta-ticket-erstattung": {
+      "quelle": "AStA",
+      "titel": "Semesterticket-Erstattung",
+      "url": "https://asta-dortmund.de/2024/03/06/ticketrueckerstattung/",
+      "text": "Online-Antrag mit Gründen (Behinderung, Ausland, Exmatrikulation …) und Fristen.",
+      "thema": "Geld"
+    },
+    "asta-ticket-faq": {
+      "quelle": "AStA",
+      "titel": "Semesterticket: FAQ",
+      "url": "https://asta-dortmund.de/2024/02/22/das-semesterticket-faq/",
+      "text": "Wo das Deutschland-Semesterticket gilt und was bei Problemen hilft.",
+      "thema": "Geld"
+    },
+    "asta-faq-anwesenheit": {
+      "quelle": "AStA",
+      "titel": "FAQ Anwesenheitspflicht",
+      "url": "https://asta-dortmund.de/2024/11/18/faq-anwesenheitspflicht/",
+      "text": "Kurze Antworten des AStA zu Fehlzeiten und § 64 HG.",
+      "thema": "Studium & Prüfungen"
+    },
+    "asta-faq-au": {
+      "quelle": "AStA",
+      "titel": "FAQ Arbeitsunfähigkeitsbescheinigung",
+      "url": "https://asta-dortmund.de/2024/11/18/faq-arbeitsunfaehigkeitsbescheinigung-au/",
+      "text": "Was eine AU ist und worauf du bei Online-AUs achten musst.",
+      "thema": "Studium & Prüfungen"
+    },
+    "asta-faq-wahlen": {
+      "quelle": "AStA",
+      "titel": "FAQ Wahlen",
+      "url": "https://asta-dortmund.de/2025/07/28/faq-wahlen/",
+      "text": "StuPa, AStA und autonome Referate in Kurzform.",
+      "thema": "Mitreden"
+    },
+    "asta-finanzen": {
+      "quelle": "AStA",
+      "titel": "Finanzen: Unterlagen und Haushalt",
+      "url": "https://asta-dortmund.de/finanzen/",
+      "text": "Formulare für AGs, autonome Referate und Fachschaften; Haushalt der Studierendenschaft.",
+      "thema": "Mitreden"
+    },
+    "asta-ags": {
+      "quelle": "AStA",
+      "titel": "Studentische AGs",
+      "url": "https://asta-dortmund.de/studentische-ags/",
+      "text": "Wie eine Gruppe vom StuPa anerkannt wird und Geld beantragen kann; Liste der aktiven AGs.",
+      "thema": "Mitreden"
+    },
+    "asta-autonome": {
+      "quelle": "AStA",
+      "titel": "Autonome Referate",
+      "url": "https://asta-dortmund.de/autonome-referate/",
+      "text": "Behindertenreferat (ABeR), Ausländer*innenreferat, queere und feministische Referate.",
+      "thema": "Vertretung"
+    },
+    "asta-hopo": {
+      "quelle": "AStA",
+      "titel": "Hochschulpolitik: Wie kann ich mich engagieren?",
+      "url": "https://asta-dortmund.de/hochschulpolitik/",
+      "text": "Fachschaftsrat, StuPa, Gremien: Einstieg ins Mitmachen.",
+      "thema": "Mitreden"
+    },
+    "asta-arbeiten": {
+      "quelle": "AStA",
+      "titel": "Arbeiten und Studium",
+      "url": "https://asta-dortmund.de/2025/01/22/arbeiten-und-studium/",
+      "text": "Steuerfreibeträge beim Jobben (Seite im Aufbau).",
+      "thema": "Geld"
+    },
+    "asta-protokolle": {
+      "quelle": "AStA",
+      "titel": "Protokolle der AStA-Sitzungen",
+      "url": "https://asta-dortmund.de/protokolle/",
+      "text": "Nur aus dem Uni-Netz oder eduroam erreichbar.",
+      "thema": "Vertretung"
+    },
+    "asta-sitzungen": {
+      "quelle": "AStA",
+      "titel": "Sitzungstermine",
+      "url": "https://asta-dortmund.de/sitzungstermine/",
+      "text": "AStA-Sitzungen donnerstags ab 16 Uhr, auch online.",
+      "thema": "Vertretung"
+    },
+    "stupa-start": {
+      "quelle": "StuPa",
+      "titel": "Studierendenparlament",
+      "url": "https://stupa-dortmund.de/",
+      "text": "Nächste Sitzung, Unterlagen, Protokolle.",
+      "thema": "Mitreden"
+    },
+    "stupa-naechste": {
+      "quelle": "StuPa",
+      "titel": "Nächste Sitzung",
+      "url": "https://stupa-dortmund.de/naechste-sitzung/",
+      "text": "Einladung und Sitzungsunterlagen vor jeder Sitzung.",
+      "thema": "Mitreden"
+    },
+    "stupa-ausschuesse": {
+      "quelle": "StuPa",
+      "titel": "Ausschüsse und Kommissionen",
+      "url": "https://stupa-dortmund.de/ausschuesse-und-kommissionen/",
+      "text": "Haushalts-, Hilfsfonds-, Rechnungsprüfungsausschuss, Wahl- und Satzungskommission mit Mailadressen.",
+      "thema": "Mitreden"
+    },
+    "stupa-ordnungen": {
+      "quelle": "StuPa",
+      "titel": "Satzung und Ordnungen",
+      "url": "https://stupa-dortmund.de/satzung-und-ordnungen/",
+      "text": "Die aktuellen Satzungen, Ordnungen und Richtlinien der Studierendenschaft.",
+      "thema": "Mitreden"
+    },
+    "stupa-wahlen": {
+      "quelle": "StuPa",
+      "titel": "StuPa-Wahlen",
+      "url": "https://stupa-dortmund.de/stupa-wahlen/",
+      "text": "Fristen, Wahlvorschläge, Ergebnisse.",
+      "thema": "Mitreden"
+    },
+    "tu-pruefungs-faq": {
+      "quelle": "TU",
+      "titel": "Prüfungs-FAQ der Zentralen Prüfungsverwaltung",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/pruefungsangelegenheiten/pruefungs-faq/",
+      "text": "Krankheit am Prüfungstag, Attest, Nachteilsausgleich, Rücktritt. Ein Attest bis 7 Tage nach der Prüfung gilt dort als unverzüglich.",
+      "thema": "Studium & Prüfungen"
+    },
+    "tu-pruefungsordnungen": {
+      "quelle": "TU",
+      "titel": "Prüfungsordnungen und sonstige Ordnungen",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/pruefungsangelegenheiten/pruefungsordnungen/",
+      "text": "Hier findest du die PO deines Studiengangs.",
+      "thema": "Studium & Prüfungen"
+    },
+    "tu-pruefung-kontakt": {
+      "quelle": "TU",
+      "titel": "Zentrale Prüfungsverwaltung: Ansprechpersonen",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/pruefungsangelegenheiten/ansprechpersonen-kontakt/",
+      "text": "Deine zuständige Sachbearbeitung.",
+      "thema": "Studium & Prüfungen"
+    },
+    "tu-beschwerde": {
+      "quelle": "TU",
+      "titel": "Beschwerdemanagement",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/beschwerdemanagement/",
+      "text": "Beschwerdestellen in den Fakultäten und zentral, für Probleme in Lehre und Studium.",
+      "thema": "Studium & Prüfungen"
+    },
+    "tu-dobus": {
+      "quelle": "TU",
+      "titel": "Behinderung und Studium (DoBuS)",
+      "url": "https://www.tu-dortmund.de/studierende/beratung/behinderte-chronisch-kranke-studierende/",
+      "text": "Beratung, barrierefreie Materialien, Hilfsmittel, Arbeitsraum.",
+      "thema": "Beratung"
+    },
+    "tu-beauftragte": {
+      "quelle": "TU",
+      "titel": "Beauftragte & Vertrauenspersonen",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/beauftragte-vertrauenspersonen/",
+      "text": "Gleichstellung, Behinderung, SHK-Vertretung, Schwerbehindertenvertretung, SchuDS, AGG-Beschwerdestelle.",
+      "thema": "Beratung"
+    },
+    "tu-studienberatung": {
+      "quelle": "TU",
+      "titel": "Allgemeine Studienberatung",
+      "url": "https://www.tu-dortmund.de/studierende/beratung/allgemeine-studienberatung/",
+      "text": "Fragen zu Studienwahl, Wechsel, Abschluss.",
+      "thema": "Beratung"
+    },
+    "tu-psych": {
+      "quelle": "TU",
+      "titel": "Psychologische Studienberatung",
+      "url": "https://www.tu-dortmund.de/psychologischeberatung/",
+      "text": "Beratung bei persönlichen Krisen und Prüfungsangst.",
+      "thema": "Beratung"
+    },
+    "tu-zweifel": {
+      "quelle": "TU",
+      "titel": "Zweifel am Studium",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/zweifel-am-studium/",
+      "text": "Weitermachen, wechseln oder abbrechen.",
+      "thema": "Beratung"
+    },
+    "tu-fachschaften": {
+      "quelle": "TU",
+      "titel": "Fachschaftsräte: Räume und Kontakte",
+      "url": "https://www.tu-dortmund.de/studierende/beratung/fachschaften/",
+      "text": "Wo du deinen Fachschaftsrat findest.",
+      "thema": "Mitreden"
+    },
+    "tu-semesterbeitrag": {
+      "quelle": "TU",
+      "titel": "Rückmeldung und Semesterbeitrag",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/studienorganisation/rueckmeldung-und-semesterbeitrag/",
+      "text": "Fristen, Merkblatt zur Zusammensetzung des Beitrags, Erstattung bei Exmatrikulation.",
+      "thema": "Geld"
+    },
+    "tu-erstattung": {
+      "quelle": "TU",
+      "titel": "Erstattung von Beiträgen",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/studienorganisation/erstattung-von-beitraegen/",
+      "text": "Doppelt gezahlt, Beurlaubung, Exmatrikulation vor Vorlesungsbeginn: Antrag im Campusportal.",
+      "thema": "Geld"
+    },
+    "tu-beurlaubung": {
+      "quelle": "TU",
+      "titel": "Beurlaubung",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/studienorganisation/beurlaubung/",
+      "text": "Urlaubssemester und geminderter Beitrag.",
+      "thema": "Geld"
+    },
+    "tu-termine": {
+      "quelle": "TU",
+      "titel": "Termine & Fristen",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/termine-fristen/",
+      "text": "Rückmeldefristen, Vorlesungszeiten.",
+      "thema": "Studium & Prüfungen"
+    },
+    "tu-mutterschutz": {
+      "quelle": "TU",
+      "titel": "Mutterschutz",
+      "url": "https://www.tu-dortmund.de/studierende/im-studium/studienorganisation/mutterschutz/",
+      "text": "Schutzfristen im Studium.",
+      "thema": "Studium & Prüfungen"
+    },
+    "tu-kind": {
+      "quelle": "TU",
+      "titel": "Studieren mit Kind(ern)",
+      "url": "https://www.tu-dortmund.de/studierende/beratung/studieren-mit-familienaufgaben/",
+      "text": "Beratung für Studierende mit Familienaufgaben.",
+      "thema": "Beratung"
+    },
+    "tu-gleichstellung": {
+      "quelle": "TU",
+      "titel": "Gleichstellung (Beratung)",
+      "url": "https://www.tu-dortmund.de/studierende/beratung/gleichstellung/",
+      "text": "Gleichstellungsbüro und Beratung.",
+      "thema": "Beratung"
+    },
+    "tu-rektorat": {
+      "quelle": "TU",
+      "titel": "Rektorat",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/rektorat/",
+      "text": "Mitglieder und Aufgaben.",
+      "thema": "Hochschule"
+    },
+    "tu-hochschulrat": {
+      "quelle": "TU",
+      "titel": "Hochschulrat",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/hochschulrat/",
+      "text": "Mitglieder und Aufgaben.",
+      "thema": "Hochschule"
+    },
+    "tu-senat": {
+      "quelle": "TU",
+      "titel": "Senat",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/senat/",
+      "text": "Aufgaben, Sitzungstermine, Link zu allen Mitgliedern.",
+      "thema": "Hochschule"
+    },
+    "tu-senat-mitglieder": {
+      "quelle": "TU",
+      "titel": "Mitglieder des Senats",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/senat/mitglieder-des-senats/",
+      "text": "Alle stimmberechtigten Mitglieder nach Statusgruppen.",
+      "thema": "Hochschule"
+    },
+    "tu-kommissionen": {
+      "quelle": "TU",
+      "titel": "Ständige Kommissionen",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/vertretungen-und-kommissionen/kommissionen/",
+      "text": "Senatskommissionen, QVM-Kommission, Gleichstellungskommission: Aufgaben und Vorsitz.",
+      "thema": "Hochschule"
+    },
+    "tu-vertretungen": {
+      "quelle": "TU",
+      "titel": "Vertretungen",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/vertretungen-und-kommissionen/vertretungen/",
+      "text": "Personalräte, AStA, Wahlvorstand für die Gremienwahlen.",
+      "thema": "Hochschule"
+    },
+    "tu-fakultaeten": {
+      "quelle": "TU",
+      "titel": "Fakultäten",
+      "url": "https://www.tu-dortmund.de/universitaet/fakultaeten/",
+      "text": "Alle 17 Fakultäten mit Kontakt zum Dekanat.",
+      "thema": "Hochschule"
+    },
+    "tu-amtliche": {
+      "quelle": "TU",
+      "titel": "Amtliche Mitteilungen (Eldorado)",
+      "url": "https://eldorado.tu-dortmund.de/communities/2818ed3c-899a-4a5f-81cd-6740be228fa6/search",
+      "text": "Alle Ordnungen der TU im Wortlaut.",
+      "thema": "Hochschule"
+    },
+    "stw-organisation": {
+      "quelle": "Studierendenwerk",
+      "titel": "Unsere Organisation",
+      "url": "https://www.stwdo.de/ueber-uns/unsere-organisation/",
+      "text": "Verwaltungsrat, Geschäftsführung, Satzung, Beitragsordnung, Geschäftsberichte.",
+      "thema": "Hochschule"
+    },
+    "stw-sozialberatung": {
+      "quelle": "Studierendenwerk",
+      "titel": "Sozialberatung",
+      "url": "https://www.stwdo.de/beratung/sozialberatung",
+      "text": "Kostenlos: Finanzierung ohne BAföG, Wohngeld, Bürgergeld, Krisen.",
+      "thema": "Geld"
+    },
+    "stw-notfallhilfe": {
+      "quelle": "Studierendenwerk",
+      "titel": "Notfallhilfe",
+      "url": "https://www.stwdo.de/beratung/notfallhilfe",
+      "text": "Einmaliger Zuschuss (meist ab dem 3. Fachsemester, einmal im Jahr, höchstens dreimal), dazu der WerkTeller für kostenloses Mensaessen.",
+      "thema": "Geld"
+    },
+    "stw-bafoeg": {
+      "quelle": "Studierendenwerk",
+      "titel": "BAföG",
+      "url": "https://www.stwdo.de/bafoeg",
+      "text": "Antrag stellen, Sachstand abfragen.",
+      "thema": "Geld"
+    },
+    "stw-psych": {
+      "quelle": "Studierendenwerk",
+      "titel": "Psychologische Beratung",
+      "url": "https://www.stwdo.de/beratung/psychologische-beratung",
+      "text": "Beratung des Studierendenwerks.",
+      "thema": "Beratung"
+    },
+    "stw-sozialbeitrag": {
+      "quelle": "Studierendenwerk",
+      "titel": "Der Sozialbeitrag",
+      "url": "https://www.stwdo.de/ueber-uns/dein-sozialbeitrag/",
+      "text": "Wofür das Studierendenwerk seinen Teil des Semesterbeitrags nutzt.",
+      "thema": "Geld"
+    },
+    "stupa-listen": {
+      "quelle": "StuPa",
+      "titel": "Listen im StuPa",
+      "url": "https://stupa-dortmund.de/listen-im-stupa/",
+      "text": "Welche Listen im StuPa sitzen und wie du sie erreichst.",
+      "thema": "Mitreden"
+    }
+  }
+}

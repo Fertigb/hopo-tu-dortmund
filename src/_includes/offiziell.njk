@@ -1,0 +1,8 @@
+{#- Links zu offiziellen Seiten (TU, AStA, StuPa, Studierendenwerk).
+    Frontmatter: offiziell: ["asta-hilfsfonds", "stw-notfallhilfe"]  (Schlüssel aus src/_data/anlaufstellen.json)
+    Variable offiziellKasten = true: als Kasten in der Eckdaten-Leiste (breit), sonst als aside-Block. -#}
+{%- if offiziell and offiziell.length %}
+{%- set liste %}<ul class="offiziell">{% for id in offiziell %}{% set o = anlaufstellen.stellen[id] %}{% if o %}<li><a href="{{ o.url }}" rel="noopener"><span class="q q-{{ o.quelle | slugify }}">{{ o.quelle }}</span> {{ o.titel }}</a></li>{% endif %}{% endfor %}</ul>{% endset %}
+{%- if offiziellKasten %}<div><h4>Offizielle Seiten</h4>{{ liste | safe }}</div>
+{%- else %}<h4>Offizielle Seiten</h4>{{ liste | safe }}{% endif %}
+{%- endif %}

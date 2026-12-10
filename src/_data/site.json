@@ -9,6 +9,7 @@
     { "label": "Playbooks", "url": "/playbooks/" },
     { "label": "FAQ", "url": "/faq/" },
     { "label": "Glossar", "url": "/glossar/" },
+    { "label": "Wegweiser", "url": "/wegweiser/" },
     { "label": "Mitmachen", "url": null }
   ]
 }

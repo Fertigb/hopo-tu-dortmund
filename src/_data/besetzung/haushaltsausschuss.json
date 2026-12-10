@@ -1,0 +1,45 @@
+{
+  "stand": "7. Juli 2026 (gelesen am 10. Dezember 2026)",
+  "quellen": [
+    {
+      "text": "StuPa: Ausschüsse und Kommissionen",
+      "url": "https://stupa-dortmund.de/ausschuesse-und-kommissionen/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Mitglieder (Stellvertretung in Klammern)",
+      "sg": "stud",
+      "personen": [
+        {
+          "name": "Enno Wellmann",
+          "rolle": "Die Linke.SDS (Carina Schmitt)"
+        },
+        {
+          "name": "Sujahni Suriyaamoothy",
+          "rolle": "Die Linke.SDS (Adelina Kostovetska)"
+        },
+        {
+          "name": "Abolfazl Pazouki",
+          "rolle": "Die Linke.SDS (Elias Leinberger)"
+        },
+        {
+          "name": "Pascal Lakoma",
+          "rolle": "RCDS (Finn Löffler)"
+        },
+        {
+          "name": "Iclal Türker",
+          "rolle": "LIGA (Sebnem Kilic)"
+        },
+        {
+          "name": "Paula Meyer-Glitza",
+          "rolle": "CampusGrün (Johanna Ruhrbruch)"
+        },
+        {
+          "name": "Marvin Weiler",
+          "rolle": "CampusGrün (Jonathan Flueren)"
+        }
+      ]
+    }
+  ]
+}

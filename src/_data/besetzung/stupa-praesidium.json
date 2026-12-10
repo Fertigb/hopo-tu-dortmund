@@ -1,0 +1,29 @@
+{
+  "quellen": [
+    {
+      "text": "StuPa: Allgemeines",
+      "url": "https://stupa-dortmund.de/allgemeines/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "20. Studierendenparlament",
+      "sg": "stud",
+      "personen": [
+        {
+          "name": "Ole Wilken",
+          "rolle": "Vorsitzender"
+        },
+        {
+          "name": "Abdullah Akın Eroğlu",
+          "rolle": "Stellvertretung"
+        },
+        {
+          "name": "Sujahni Suriyaamoothy",
+          "rolle": "Stellvertretung"
+        }
+      ]
+    }
+  ],
+  "stand": "10. Dezember 2026"
+}

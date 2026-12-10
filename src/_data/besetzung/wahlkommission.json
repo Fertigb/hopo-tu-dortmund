@@ -1,0 +1,32 @@
+{
+  "quellen": [
+    {
+      "text": "StuPa: StuPa-Wahlen 2026",
+      "url": "https://stupa-dortmund.de/2026/03/25/stupa-wahlen-2026/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Wahlkommission 2026",
+      "sg": "stud",
+      "personen": [
+        {
+          "name": "Lasse Wegener",
+          "rolle": "Wahlleiter"
+        },
+        {
+          "name": "Nivajan Sureshkumar",
+          "rolle": "stellv. Wahlleiter"
+        },
+        {
+          "name": "Lena Pape"
+        },
+        {
+          "name": "Melisa Yildirim"
+        }
+      ]
+    }
+  ],
+  "hinweis": "Gewählt vom StuPa am 3. März 2026. Nicht zu verwechseln mit dem Wahlvorstand der TU für die Gremienwahlen.",
+  "stand": "10. Dezember 2026"
+}

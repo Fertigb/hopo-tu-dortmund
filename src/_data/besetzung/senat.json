@@ -1,0 +1,121 @@
+{
+  "quellen": [
+    {
+      "text": "TU Dortmund: Mitglieder des Senats",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/senat/mitglieder-des-senats/"
+    },
+    {
+      "text": "TU Dortmund: Senat",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/senat/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Hochschullehrer*innen",
+      "sg": "prof",
+      "personen": [
+        {
+          "name": "Prof. Dr. Johannes Albrecht"
+        },
+        {
+          "name": "Prof. Dr. Thomas Goll"
+        },
+        {
+          "name": "Prof. Dr. Katja Ickstadt"
+        },
+        {
+          "name": "Prof. Dr. Nele Julius-McElvany"
+        },
+        {
+          "name": "Prof. Dr. Armin Lühr"
+        },
+        {
+          "name": "Prof. Dr. Mona Motakef"
+        },
+        {
+          "name": "Prof. Dr. Jeanette Orlowsky"
+        },
+        {
+          "name": "Prof. Dr. Marion Patricia Ronan"
+        },
+        {
+          "name": "Prof. Dr. Elsa Sánchez García"
+        },
+        {
+          "name": "Prof. Dr. Lorenz Schwachhöfer"
+        },
+        {
+          "name": "Prof. Dr. Miriam Seyda"
+        },
+        {
+          "name": "Prof. Dr. Manuel Wiesche"
+        }
+      ]
+    },
+    {
+      "titel": "Akademische Mitarbeiter*innen",
+      "sg": "wm",
+      "personen": [
+        {
+          "name": "Dr. Katrin Bauer"
+        },
+        {
+          "name": "Dr. Anne Busian"
+        },
+        {
+          "name": "Dr. Jessica Donato"
+        },
+        {
+          "name": "Dr. Michael Jakubowsky"
+        },
+        {
+          "name": "Dr. Markus Schürmann"
+        }
+      ]
+    },
+    {
+      "titel": "Mitarbeiter*innen aus Technik und Verwaltung",
+      "sg": "mtv",
+      "personen": [
+        {
+          "name": "Holger Bielen"
+        },
+        {
+          "name": "Thorsten Grund"
+        },
+        {
+          "name": "Christian Schewe"
+        },
+        {
+          "name": "Thomas Tölch"
+        },
+        {
+          "name": "Kerstin Walter"
+        }
+      ]
+    },
+    {
+      "titel": "Studierende",
+      "sg": "stud",
+      "personen": [
+        {
+          "name": "Adelina Kostovetska"
+        },
+        {
+          "name": "Nils Mackenroth"
+        },
+        {
+          "name": "Annika Ricke"
+        },
+        {
+          "name": "Pascal von Berg"
+        },
+        {
+          "name": "Lara Witte"
+        }
+      ]
+    }
+  ],
+  "hinweis": "Nur die stimmberechtigten Mitglieder. Ohne Stimme gehören dazu: Rektorat, Dekan*innen, Vertrauensperson der Schwerbehinderten, die Vorsitzenden der Personalräte und die AStA-Sprecher*in.",
+  "stand": "10. Dezember 2026"
+}

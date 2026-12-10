@@ -26,6 +26,7 @@ aside:
       - "<a href=\"/gremien/senat/\">Senat</a>"
       - "<a href=\"/gremien/hochschulrat/\">Hochschulrat</a>"
 stand: "7. Dezember 2026"
+offiziell: ["tu-rektorat", "tu-senat-mitglieder", "tu-hochschulrat"]
 ---
 
   <h2>1. Kompakt</h2>
@@ -55,6 +56,8 @@ stand: "7. Dezember 2026"
   <p>Die Senatswahl ist damit indirekt auch eine Wahl darüber, wer die TU leitet. Das lohnt sich im Wahlkampf zu sagen.</p>
 
   {% set sitzeTitel = "Gewicht in der Hochschulwahlversammlung" %}{% set sitze = [["prof",12],["wm",5],["mtv",5],["stud",5],["ext",8]] %}{% set gewicht = [["prof",16],["wm",5],["mtv",5],["stud",5],["ext",31]] %}{% set sitzeText = "Grau: die 8 externen Mitglieder des Hochschulrats. Sie wiegen zusammen so viel wie die ganze Senatshälfte. In der Senatshälfte haben die Professor*innen die Mehrheit." %}{% include "sitze.njk" %}
+
+  {% include "besetzung.njk" %}
   <h2>4. Aufgaben &amp; Beschlusskompetenzen</h2>
   <ul>
     <li><strong>Profil festlegen:</strong> Auf Vorschlag der Findungskommission beschließt sie Anforderungsprofil und Ausschreibung (<a data-doc="grundordnung" data-seite="8" data-stelle="Auf Vorschlag der Findungskommission" data-bis="öffentlich auszuschreiben.">§ 3a Abs. 1 GO</a>).</li>
