@@ -11,30 +11,37 @@
       "personen": [
         {
           "name": "Prof. Dr. Manfred Bayer",
-          "rolle": "Rektor"
+          "rolle": "Rektor",
+          "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/rektorat/rektor/"
         },
         {
-          "name": "Prof. Sabine Hornberg",
-          "rolle": "Prorektorin Studium"
+          "name": "Prof. Dr. Sabine Hornberg",
+          "rolle": "Prorektorin Studium",
+          "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/rektorat/prorektorin-studium/"
         },
         {
-          "name": "Prof. Petra Wiederkehr",
-          "rolle": "Prorektorin Forschung"
+          "name": "Prof. Dr.-Ing. Petra Wiederkehr",
+          "rolle": "Prorektorin Forschung",
+          "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/rektorat/prorektorin-forschung/"
         },
         {
           "name": "Prof. Dr. Gerhard Schembecker",
-          "rolle": "Prorektor Finanzen und Transfer"
+          "rolle": "Prorektor Finanzen und Transfer",
+          "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/rektorat/prorektor-finanzen/"
         },
         {
-          "name": "Prof. Maximiliane Wilkesmann",
-          "rolle": "Prorektorin Internationales und Diversität"
+          "name": "Prof. Dr. Maximiliane Wilkesmann",
+          "rolle": "Prorektorin Internationales und Diversität",
+          "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/rektorat/prorektorin-internationales/"
         },
         {
           "name": "Markus Neuhaus",
-          "rolle": "Kanzler"
+          "rolle": "Kanzler",
+          "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/rektorat/kanzler/"
         }
       ]
     }
   ],
-  "stand": "10. Dezember 2026"
+  "stand": "10. Dezember 2026",
+  "hinweis": "Jeder Name führt zur Seite der Person bei der TU."
 }

@@ -393,3 +393,4 @@ ul.offiziell{list-style:none;padding-left:0}ul.offiziell li{margin:0 0 6px}
 .q{display:inline-block;font-size:11px;font-weight:600;padding:0 5px;border-radius:3px;border:1px solid currentColor;margin-right:2px;vertical-align:1px}
 .q-asta,.q-stupa{color:var(--s)}.q-tu{color:var(--a)}.q-studierendenwerk{color:var(--w)}
 .wegweiser h2{margin-top:28px}.wegweiser td a{font-weight:600}
+.besetzung a.bs-n{font-weight:600;color:var(--ink);text-decoration-color:var(--rule)}.besetzung a.bs-n:hover{text-decoration-color:currentColor}

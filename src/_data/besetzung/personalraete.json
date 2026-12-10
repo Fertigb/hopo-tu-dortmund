@@ -11,11 +11,13 @@
       "personen": [
         {
           "name": "Dr. Anja Szypulski",
-          "rolle": "Personalrat der wissenschaftlich und künstlerisch Beschäftigten"
+          "rolle": "Personalrat der wissenschaftlich und künstlerisch Beschäftigten",
+          "url": "https://prwiss.tu-dortmund.de/"
         },
         {
           "name": "Melanie Kozub",
-          "rolle": "Personalrat der nichtwissenschaftlich Beschäftigten"
+          "rolle": "Personalrat der nichtwissenschaftlich Beschäftigten",
+          "url": "https://nwpr.tu-dortmund.de/"
         }
       ]
     }
