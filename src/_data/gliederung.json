@@ -2530,6 +2530,38 @@
     "seite": 23,
     "stelle": "Übergangsregelungen"
    }
+  ],
+  "semesterticket": [
+   {
+    "nr": "1",
+    "titel": "Anspruch auf Rückerstattung",
+    "seite": 1,
+    "stelle": "§ 1 Anspruch auf Rückerstattung"
+   },
+   {
+    "nr": "2",
+    "titel": "Fristen",
+    "seite": 1,
+    "stelle": "§ 2 Fristen"
+   },
+   {
+    "nr": "3",
+    "titel": "Auszahlung",
+    "seite": 1,
+    "stelle": "§ 3 Auszahlung"
+   },
+   {
+    "nr": "4",
+    "titel": "Salvatorische Klausel",
+    "seite": 2,
+    "stelle": "§ 4 Salvatorische Klausel"
+   },
+   {
+    "nr": "5",
+    "titel": "Inkrafttreten, Übergangsbestimmung",
+    "seite": 2,
+    "stelle": "§ 5 Inkrafttreten, Übergangsbestimmung"
+   }
   ]
  }
 }
