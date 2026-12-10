@@ -1,0 +1,79 @@
+---
+title: "Mensapreise, Mieten und Sozialbeitrag beeinflussen"
+layout: layouts/breit.njk
+netz: studierendenwerk
+doku_start: stwg
+farbe: w
+kicker: "Playbook · für StuPa-Listen, AStA und Initiativen"
+stand: "10. Dezember 2026"
+summary: "Wie Studierende über den Verwaltungsrat des Studierendenwerks bei Sozialbeitrag, Wirtschaftsplan, Mensa und Wohnheimen mitreden."
+lead: "Ziel: Mensa, Wohnheime und Sozialbeitrag werden für Studierende günstiger oder besser. Entscheidend ist der Verwaltungsrat des Studierendenwerks: Er beschließt Sozialbeitrag und Wirtschaftsplan, und vier seiner elf Mitglieder sind Studierende, die die Studierendenparlamente wählen. Ein großer Teil des Geldes kommt vom Land."
+aside:
+  - titel: Auf einen Blick
+    punkte:
+      - "Entscheidet: Verwaltungsrat (11 Sitze, 4 Studierende)"
+      - "Studentische Mitglieder: gewählt von den StuPas"
+      - "Sozialbeitrag TU: 97 € pro Semester"
+      - "Geld: Einnahmen, Sozialbeiträge, Zuschüsse des Landes"
+  - titel: Rechtsgrundlagen
+    punkte:
+      - "<a data-doc=\"stwg\" data-seite=\"6\" data-stelle=\"zu strategischen Fragen bei der Aufgabenerfüllung des Studierendenwerks und entscheidet\">StWG § 6</a>"
+      - "<a data-doc=\"stwg\" data-seite=\"11\" data-stelle=\"Zur Erfüllung ihrer Aufgaben im Rahmen des Wirtschaftsplans stehen den Studierendenwerken folgende Einnahmen zur Verfügung:\">StWG § 12</a>"
+  - titel: Siehe auch
+    punkte:
+      - "<a href=\"/gremien/verwaltungsrat/\">Verwaltungsrat</a>"
+      - "<a href=\"/gremien/geschaeftsfuehrung-studierendenwerk/\">Geschäftsführung</a>"
+      - "<a href=\"/ordnungen/studierendenwerksgesetz/\">Studierendenwerksgesetz</a>"
+---
+
+  <h2>Wo entschieden wird</h2>
+  <div class="route" style="--c:var(--w)">
+    <div><b>Studierendenparlament</b><span>wählt die studentischen Mitglieder des Verwaltungsrats</span></div>
+    <div><b>Verwaltungsrat</b><span>beschließt Sozialbeitrag und Wirtschaftsplan</span></div>
+    <div><b>Geschäftsführung</b><span>führt die Geschäfte, auch Mensa und Wohnheime</span></div>
+    <div><b>Land</b><span>gibt Zuschüsse, Ministerium prüft das Recht</span></div>
+  </div>
+  <details class="note">
+    <summary><strong>Im Gremien-Raster ansehen</strong></summary>
+    {% set weg = "studierendenwerk" %}{% set aktiv = true %}{% set toggleId = "" %}
+  {% include "raster.njk" %}
+  </details>
+
+  <h2>Welche Regel im Weg steht</h2>
+  <table class="stack">
+    <thead><tr><th>Wenn es um … geht</th><th>Dann steht es in …</th><th>Wer entscheidet</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Thema">Sozialbeitrag</td><td data-l="Regel">Beitragsordnung des Studierendenwerks (<a data-doc="stwg" data-seite="11" data-stelle="Sozialbeiträge nach Absatz 1 Nummer 3 werden durch die Studierendenwerke auf Grund einer Beitragsordnung von den Studierenden erhoben.">§ 12 Abs. 5 StWG</a>)</td><td data-l="Wer">Verwaltungsrat (<a data-doc="stwg" data-seite="6" data-stelle="Erlass und Änderung der Beitragsordnung,">§ 6 Abs. 1 Nr. 2</a>)</td></tr>
+      <tr><td data-l="Thema">Budget für Mensa, Wohnheime, Beratung</td><td data-l="Regel">Wirtschaftsplan</td><td data-l="Wer">Verwaltungsrat (<a data-doc="stwg" data-seite="7" data-stelle="Beschlussfassung über den jährlichen Wirtschaftsplan einschließlich der Stellenübersicht,">§ 6 Abs. 1 Nr. 6</a>)</td></tr>
+      <tr><td data-l="Thema">Einzelne Preise und Mieten</td><td data-l="Regel">Entscheidungen der Geschäftsführung <span class="ass">(nicht im Einzelnen geprüft)</span></td><td data-l="Wer">Geschäftsführung (<a data-doc="stwg" data-seite="9" data-stelle="Die Geschäftsführung leitet das Studierendenwerk und führt dessen Geschäfte.">§ 9 Abs. 1</a>); grundsätzliche Fragen nur im Einvernehmen mit dem Verwaltungsrat (<a data-doc="stwg" data-seite="7" data-stelle="Entscheidung über wesentliche Angelegenheiten von grundsätzlicher Bedeutung im Einvernehmen mit der Geschäftsführung.">§ 6 Abs. 1 Nr. 10</a>)</td></tr>
+      <tr><td data-l="Thema">Zuschüsse</td><td data-l="Regel">Landeshaushalt (<a data-doc="stwg" data-seite="11" data-stelle="Das Land Nordrhein-Westfalen stellt den Studierendenwerken Zuschüsse nach Maßgabe des">§ 12 Abs. 2 StWG</a>)</td><td data-l="Wer">Landtag</td></tr>
+    </tbody>
+  </table>
+  <p class="note" style="--c:var(--w)"><strong>Grenze:</strong> Mensen und Wohnheime müssen ihre Gesamtkosten decken, ohne Gewinn zu machen, und eine angemessene Rücklage bilden (<a data-doc="stwg" data-seite="10" data-stelle="Wirtschaftsbetriebe und Wohnheime sind so zu führen, dass">§ 11 Abs. 1 StWG</a>). Niedrigere Preise brauchen also entweder mehr Zuschüsse, einen höheren Sozialbeitrag oder Einsparungen an anderer Stelle.</p>
+
+  <h2>Mehrheiten</h2>
+  {% set sitzeTitel = "Sitze im Verwaltungsrat" %}{% set sitze = [["stud",4],["prof",1],["mtv",2],["ext",4]] %}{% set gewicht = false %}{% set sitzeText = "4 Studierende, 1 anderes Hochschulmitglied (hier als Professor*in eingefärbt, es kann auch aus einer anderen Statusgruppe kommen), 2 Beschäftigte des Studierendenwerks (hier als Technik und Verwaltung). Grau: 3 Fachleute von außen und 1 Mitglied einer Hochschulleitung, meist eine Kanzlerin oder ein Kanzler." %}{% include "sitze.njk" %}
+  <table class="stack">
+    <thead><tr><th>Schritt</th><th>Was nötig ist</th><th>Was das bedeutet</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Schritt">Beschluss im Verwaltungsrat</td><td data-l="Nötig">einfache Mehrheit der Anwesenden; beschlussfähig, wenn die Mehrheit da ist (<a data-doc="stwg" data-seite="8" data-stelle="Der Verwaltungsrat ist beschlussfähig, wenn die Mehrheit seiner Mitglieder anwesend ist.">§ 7 StWG</a>)</td><td data-l="Bedeutung">Die vier Studierenden brauchen mindestens zwei weitere Stimmen, wenn alle da sind</td></tr>
+      <tr><td data-l="Schritt">Studentische Mitglieder wählen</td><td data-l="Nötig">Wahl im StuPa <span class="ass">(Mehrheit und Verfahren nach Satzung des Studierendenwerks und Geschäftsordnung des StuPa; von den vier Sitzen entfallen zwei auf die TU)</span></td><td data-l="Bedeutung">Die StuPa-Mehrheit bestimmt, wer die TU vertritt</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Schritte im Semester</h2>
+  <ol class="steps">
+    <li><strong>Thema schärfen:</strong> Was genau soll sich ändern? Preis eines Gerichts, Öffnungszeiten, Miete in einem Wohnheim oder der Sozialbeitrag?</li>
+    <li><strong>Eure Leute im Verwaltungsrat ansprechen:</strong> Wer sitzt für die TU dort? Das StuPa oder der AStA wissen es. Ladet sie ins StuPa ein.</li>
+    <li><strong>Zahlen besorgen:</strong> Jahresabschluss lesen (<a data-doc="stwg" data-seite="10" data-stelle="Der Jahresabschluss ist in den Hochschulen im Zuständigkeitsbereich des Studierendenwerks und zusätzlich auf dessen Internetseite zu veröffentlichen.">§ 11 Abs. 4 StWG</a>) und über die studentischen Mitglieder nachfragen lassen.</li>
+    <li><strong>Rückenwind:</strong> StuPa-Beschluss, Umfrage, gemeinsame Erklärung mit den anderen Hochschulen, die das Studierendenwerk Dortmund betreut.</li>
+    <li><strong>Vor dem Wirtschaftsplan:</strong> Forderungen einbringen, bevor der Plan beschlossen wird. <span class="ass">Zeitpunkt im Jahr beim Studierendenwerk erfragen.</span></li>
+    <li><strong>Land:</strong> Bei steigenden Kosten wegen fehlender Zuschüsse Landtagsabgeordnete ansprechen.</li>
+  </ol>
+
+  <h2>Wenn es hakt</h2>
+  <ul>
+    <li><strong>Keine Informationen:</strong> Der Verwaltungsrat kann jederzeit Auskunft von der Geschäftsführung verlangen (<a data-doc="stwg" data-seite="7" data-stelle="Er kann sich jederzeit über die Geschäftsführung unterrichten und Auskunft der Mitglieder der Geschäftsführung anfordern.">§ 6 Abs. 1</a>); die Sitzungen selbst sind nicht öffentlich (<a data-doc="stwg" data-seite="8" data-stelle="Die Sitzungen des Verwaltungsrates sind nicht öffentlich, soweit die Satzung nichts anderes" data-bis="bestimmt.">§ 7 Abs. 3</a>).</li>
+    <li><strong>Geschäftsführung blockiert:</strong> Sie kann Beschlüsse des Verwaltungsrats aussetzen, wenn sie sie für rechtswidrig hält (<a data-doc="stwg" data-seite="9" data-stelle="Hält die Geschäftsführung einen Beschluss oder eine Maßnahme des Verwaltungsrates für">§ 9 Abs. 3</a>); dann entscheidet am Ende die Aufsicht.</li>
+    <li><strong>Rechtsverstoß:</strong> Das Ministerium kann Beschlüsse beanstanden und aufheben (<a data-doc="stwg" data-seite="12" data-stelle="Aufsichtsbehörde ist das Ministerium" data-bis="Beschlüsse und Maßnahmen aufheben.">§ 14 Abs. 1–2 StWG</a>).</li>
+  </ul>

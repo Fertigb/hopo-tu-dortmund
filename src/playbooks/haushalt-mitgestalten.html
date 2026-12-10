@@ -1,0 +1,79 @@
+---
+title: "Haushalt der Studierendenschaft mitgestalten"
+layout: layouts/breit.njk
+netz: haushalt
+doku_start: satzung
+kicker: "Playbook · für StuPa-Listen, Fachschaften, AGs und Initiativen"
+stand: "10. Dezember 2026"
+summary: "Wie eine Gruppe erreicht, dass die Studierendenschaft ihr Geld anders verteilt: Haushaltsplan, Haushaltsausschuss, StuPa, Nachtrag und Kontrolle."
+lead: "Ziel: Im Haushalt der Studierendenschaft steht mehr Geld für euer Anliegen, etwa Fachschaften, ein Referat oder ein neues Projekt. Den Entwurf schreibt der AStA, der Haushaltsausschuss prüft, das StuPa beschließt. Am meisten erreicht ihr, wenn ihr früh dabei seid, lange bevor das StuPa abstimmt."
+aside:
+  - titel: Auf einen Blick
+    punkte:
+      - "Haushaltsjahr: 1. April bis 31. März"
+      - "Entwurf an Haushaltsausschuss: 6 Wochen vorher, also Mitte Februar"
+      - "Beschluss: Studierendenparlament"
+      - "Später ändern: nur per Nachtragshaushalt"
+  - titel: Rechtsgrundlagen
+    punkte:
+      - "<a data-doc=\"hg\" data-seite=\"102\" data-stelle=\"Der Haushaltsplan und etwaige Nachträge werden\">HG NRW § 57</a>"
+      - "<a data-doc=\"satzung\" data-seite=\"21\" data-stelle=\"Die Studierendenschaft hat ein eigenes Vermögen.\">Satzung §§ 37–40f</a>"
+      - "<a href=\"/ordnungen/finanzrichtlinie/\">Finanzrichtlinie</a>"
+  - titel: Verwandte FAQ
+    punkte:
+      - "<a href=\"/faq/geld-fuer-projekt/\">Wie bekommen wir Geld für ein Projekt?</a>"
+      - "<a href=\"/faq/anliegen-ins-stupa/\">Wie bringe ich ein Anliegen ins StuPa?</a>"
+---
+
+  <h2>Wo entschieden wird</h2>
+  <div class="route" style="--c:var(--s)">
+    <div><b>AStA</b><span>stellt den Entwurf auf, sammelt den Bedarf</span></div>
+    <div><b>Haushaltsausschuss</b><span>nimmt zu jedem Ansatz Stellung, Sondervoten möglich</span></div>
+    <div><b>Studierendenparlament</b><span>beschließt jeden Ansatz</span></div>
+    <div><b>Rektorat</b><span>bekommt den Plan mit allen Sondervoten</span></div>
+  </div>
+  <details class="note">
+    <summary><strong>Im Gremien-Raster ansehen</strong></summary>
+    {% set weg = "haushalt" %}{% set aktiv = true %}{% set toggleId = "" %}
+  {% include "raster.njk" %}
+  </details>
+
+  <h2>Welche Regel im Weg steht</h2>
+  <table class="stack">
+    <thead><tr><th>Wenn es um … geht</th><th>Dann steht es in …</th><th>Wer ändert es</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Thema">Verteilung im laufenden Jahr</td><td data-l="Regel">Haushaltsplan (<a data-doc="satzung" data-seite="22" data-stelle="Alle Einnahmen und Ausgaben müssen für das Haushaltsjahr veranschlagt">§ 40b Satzung</a>)</td><td data-l="Wer">StuPa, per Haushalt oder Nachtrag</td></tr>
+      <tr><td data-l="Thema">Höhe des Beitrags und seine Zwecke</td><td data-l="Regel"><a href="/ordnungen/beitragsordnung/">Beitragsordnung</a></td><td data-l="Wer">StuPa mit Mehrheit der Mitglieder, Genehmigung des Rektorats, siehe <a href="/playbooks/regeln-studierendenschaft-aendern/">Regeln der Studierendenschaft ändern</a></td></tr>
+      <tr><td data-l="Thema">Geld der Fachschaften</td><td data-l="Regel">Schlüssel der FsRK (<a data-doc="fsro" data-seite="11" data-stelle="Die FsRK schlägt den Schlüssel für die Zuteilung" data-bis="nicht aufteilbar.">§ 30 FsRO</a>)</td><td data-l="Wer">FsRK schlägt vor, StuPa soll ihn im Haushalt berücksichtigen</td></tr>
+      <tr><td data-l="Thema">Wie Geld ausgegeben wird</td><td data-l="Regel"><a href="/ordnungen/finanzrichtlinie/">Finanzrichtlinie</a></td><td data-l="Wer">StuPa, einfache Mehrheit</td></tr>
+    </tbody>
+  </table>
+  <p class="note" style="--c:var(--s)"><strong>Grenze:</strong> Über 90 % des Beitrags sind für das Semesterticket gebunden. Umverteilen lässt sich vor allem der Rest, also Geld für Selbstverwaltung, Fachschaften, Referate, Kultur und Soziales (<a href="/ordnungen/beitragsordnung/">Beitragsordnung</a>). Beiträge sind öffentliche Mittel, die sparsam und wirtschaftlich verwaltet werden müssen (<a data-doc="satzung" data-seite="21" data-stelle="Bei den von den Mitgliedern der Studierendenschaft erhobenen Beiträgen handelt">§ 37 Abs. 3 Satzung</a>).</p>
+
+  <h2>Mehrheiten</h2>
+  <table class="stack">
+    <thead><tr><th>Schritt</th><th>Was nötig ist</th><th>Was das bedeutet</th></tr></thead>
+    <tbody>
+      <tr><td data-l="Schritt">Änderungsantrag ohne Mandat</td><td data-l="Nötig">50 Unterschriften (<a data-doc="satzung" data-seite="9" data-stelle="jedes Mitglied der Studierendenschaft, sofern ein entsprechender Antrag von">§ 10 Nr. 7 Satzung</a>)</td><td data-l="Bedeutung">Euer Vorschlag kommt sicher auf die Tagesordnung</td></tr>
+      <tr><td data-l="Schritt">Sondervotum im Haushaltsausschuss</td><td data-l="Nötig">ein Mitglied (<a data-doc="satzung" data-seite="22" data-stelle="Jedes Mitglied des Haushaltsausschusses ist berechtigt, zu jedem einzelnen Ansatz">§ 40c Abs. 1</a>)</td><td data-l="Bedeutung">Geht mit an StuPa und Rektorat, auch wenn die Mehrheit anders entscheidet</td></tr>
+      <tr><td data-l="Schritt">Haushalt beschließen</td><td data-l="Nötig">einfache Mehrheit <span class="ass">(eine besondere Mehrheit sieht die Satzung für den Haushalt nicht vor)</span></td><td data-l="Bedeutung">Wer die Koalition im StuPa stellt, bestimmt den Haushalt</td></tr>
+      <tr><td data-l="Schritt">Ausgabe über 1.000 €</td><td data-l="Nötig">vorher Zustimmung des StuPa (<a data-doc="finanzrichtlinie" data-seite="3" data-stelle="Anschaffungen und Aufträge im Wert von mehr als 1000€ bedürfen vor der Verausgabung">§ 2 Abs. 4 FinRL</a>)</td><td data-l="Bedeutung">Auch im laufenden Jahr ein Ansatzpunkt</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Schritte im Semester</h2>
+  <ol class="steps">
+    <li><strong>Wintersemester, bis Januar:</strong> Haushalt des laufenden Jahres lesen, Bedarf begründen, mit dem Finanzreferat des AStA und den Listen sprechen. Referate und AGs melden ihren Bedarf an (<a data-doc="finanzrichtlinie" data-seite="3" data-stelle="Die Autonomen Referate und alle Arbeitsgemeinschaft benennen dem AStA">§ 4 Abs. 1 FinRL</a>).</li>
+    <li><strong>Mitte Februar:</strong> Der Entwurf geht an den Haushaltsausschuss (<a data-doc="satzung" data-seite="22" data-stelle="Der Entwurf des Haushaltsplans ist sechs Wochen vor Beginn des Haushaltsjahres">§ 40c Abs. 1</a>). Jetzt mit den Ausschussmitgliedern reden und Zahlen liefern.</li>
+    <li><strong>März:</strong> StuPa-Sitzung zum Haushalt. Änderungsanträge vorbereiten, Unterstützung zählen, Anwesenheit sichern.</li>
+    <li><strong>Danach:</strong> Der Plan geht binnen zwei Wochen ans Rektorat und muss binnen 30 Tagen öffentlich sein (<a data-doc="hg" data-seite="102" data-stelle="Der festgestellte Haushaltsplan ist dem Rektorat innerhalb von zwei Wochen vorzulegen">§ 57 Abs. 3 HG</a>, <a data-doc="satzung" data-seite="22" data-stelle="Der Haushaltsplan und etwaige Nachträge sind spätestens 30 Tage nach Beschluss">§ 40b Abs. 4</a>).</li>
+    <li><strong>Im Jahr:</strong> Bei neuem Bedarf einen Nachtragshaushalt beantragen; er geht denselben Weg (<a data-doc="satzung" data-seite="22" data-stelle="Für etwaige Nachtragshaushalte gelten die Absätze 1 und 2 entsprechend.">§ 40c Abs. 3</a>).</li>
+    <li><strong>Im Jahr danach:</strong> Rechnungsergebnis lesen, bevor das StuPa den AStA entlastet (<a data-doc="satzung" data-seite="23" data-stelle="Das Studierendenparlament berät und beschließt über die Entlastung des AStA">§ 40f</a>).</li>
+  </ol>
+
+  <h2>Wenn es hakt</h2>
+  <ul>
+    <li><strong>Entwurf kommt zu spät:</strong> Die Frist von sechs Wochen steht in der Satzung. Fragt im Haushaltsausschuss nach; er kann jederzeit Auskunft über die Haushaltsführung verlangen (<a data-doc="satzung" data-seite="11" data-stelle="kann jederzeit Auskunft über die Haushaltsführung verlangen.">§ 13 Abs. 5 Nr. 4 Satzung</a>).</li>
+    <li><strong>Knapp überstimmt:</strong> Ein <a href="/glossar/sondervotum/">Sondervotum</a> im Haushaltsausschuss geht bis zum Rektorat mit.</li>
+    <li><strong>Geld wird anders ausgegeben als beschlossen:</strong> Ausgaben dürfen nur getätigt werden, wie sie im Plan stehen (<a data-doc="finanzrichtlinie" data-seite="3" data-stelle="Ausgaben dürfen nur soweit getätigt werden, wie sie aus den eingereichten Haushaltsplänen">§ 4 Abs. 3 FinRL</a>). Wendet euch an Haushalts- oder Rechnungsprüfungsausschuss.</li>
+  </ul>

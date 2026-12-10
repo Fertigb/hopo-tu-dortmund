@@ -55,11 +55,7 @@
       else fetch(o.url).then(function (r) { if (!r.ok) throw r; return r.text(); }).then(function (t) { cache[o.url] = t; fuelle(t); })
         .catch(function () { ziel.innerHTML = '<p class="ass">Seite konnte nicht geladen werden.</p>'; });
     }
-    // Den Anfang der Seite ins Bild holen, ohne das, was darüber steht, ganz wegzuschieben.
-    if (!o.still) {
-      var r = unten.getBoundingClientRect();
-      if (r.top > window.innerHeight - 140) window.scrollBy({ top: r.top - window.innerHeight + 220, behavior: "smooth" });
-    }
+    // Nicht scrollen (Wunsch Torge 10.12.): Die Seite bleibt stehen, der Inhalt erscheint darunter.
   }
 
   // Felder im Raster: Seite darunter zeigen statt wegzuspringen (Strg/Cmd-Klick öffnet normal).
