@@ -1,0 +1,91 @@
+---
+title: "Geschäftsordnung der Hochschulwahlversammlung"
+namen: ["Geschäftsordnung der Hochschulwahlversammlung", "GO HWV"]
+kicker: "Ordnung · Hochschule · Wahl und Abwahl des Rektorats"
+layout: layouts/breit.njk
+doc: hwv-go
+doku_start: hwv-go
+farbe: a
+raster: Geschäftsordnung der Hochschulwahlversammlung
+summary: "Regelt, wie die Hochschulwahlversammlung aus Senat und Hochschulrat das Rektorat wählt und abwählt: Stimmgewichte, Wahlgänge, Mehrheiten."
+lead: "Die Hochschulwahlversammlung wählt die Rektorin oder den Rektor, die Kanzlerin oder den Kanzler und die Prorektor*innen. Ihre Geschäftsordnung legt fest, wie die Stimmen gewichtet werden und welche Mehrheiten nötig sind. Für Studierende ist vor allem wichtig: Wahlen sind öffentlich, und die studentischen Senator*innen stimmen mit."
+aside:
+  - titel: Auf einen Blick
+    punkte:
+      - "Fassung: 6. Juli 2022 (AM Nr. 23/2022)"
+      - "Hälfte Senat, Hälfte Hochschulrat, gleich viel Gewicht"
+      - "Professor*innen-Stimmen im Senatsteil × 16/12"
+      - "Wahl: absolute Mehrheit gesamt und in beiden Hälften"
+      - "Abwahl: 5/8 der gewichteten Stimmen"
+  - titel: Grundlage
+    punkte:
+      - "<a data-doc=\"hg\" data-seite=\"48\" data-stelle=\"Die Hochschulwahlversammlung besteht in ihrer einen Hälfte aus sämtlichen Mitgliedern des\" data-bis=\"Externe im Sinne des\">HG NRW § 22a</a>"
+      - "<a href=\"/ordnungen/grundordnung/\">Grundordnung</a>"
+  - titel: Siehe auch
+    punkte:
+      - "<a href=\"/gremien/hochschulwahlversammlung/\">Hochschulwahlversammlung</a>"
+      - "<a href=\"/gremien/rektorat/\">Rektorat</a>"
+      - "<a href=\"/gremien/senat/\">Senat</a>"
+      - "<a href=\"/gremien/hochschulrat/\">Hochschulrat</a>"
+stand: "10. Dezember 2026"
+---
+
+  <h2>1. Worum geht es?</h2>
+  <p>Die Geschäftsordnung regelt, wie die <a href="/gremien/hochschulwahlversammlung/">Hochschulwahlversammlung</a> arbeitet. Ihre Aufgaben: Anforderungsprofil und Ausschreibung für Rektoratsposten beschließen, Rektoratsmitglieder wählen und abwählen, den eigenen Vorsitz wählen und sich diese Geschäftsordnung geben (<a data-doc="hwv-go" data-seite="4" data-stelle="Die Hochschulwahlversammlung hat insbesondere folgende Aufgaben:" data-bis="Wahl der*des Vorsitzenden der Hochschulwahlversammlung.">§ 1 Abs. 4</a>).</p>
+
+  <h2>2. Rang und wer sie erlässt</h2>
+  <ul>
+    <li><strong>Darüber:</strong> das HG, das die Hochschulwahlversammlung aus Senat und Hochschulrat bildet (<a data-doc="hg" data-seite="48" data-stelle="Die Hochschulwahlversammlung besteht in ihrer einen Hälfte aus sämtlichen Mitgliedern des" data-bis="Externe im Sinne des">§ 22a HG</a>), und die <a href="/ordnungen/grundordnung/">Grundordnung</a>, aus der die Stimmgewichtung im Senat stammt (<a data-doc="hwv-go" data-seite="3" data-stelle="Für die aus den Mitgliedern des Senats bestehende Hälfte der Hochschulwahlversamm" data-bis="dem Faktor 12 dividiert.">§ 1 Abs. 2</a>).</li>
+    <li><strong>Wer sie erlässt:</strong> die Hochschulwahlversammlung selbst (<a data-doc="hwv-go" data-seite="4" data-stelle="Erlass der Geschäftsordnung der Hochschulwahlversammlung;">§ 1 Abs. 4 Nr. 5</a>). Sie gilt ab dem Beschluss und ersetzt die Fassung von 2021 (<a data-doc="hwv-go" data-seite="10" data-stelle="Die Geschäftsordnung tritt mit ihrer Beschlussfassung in Kraft.">§ 12</a>).</li>
+  </ul>
+  <p class="note">Die Geschäftsordnung beruft sich auf das HG in der Fassung von 2021. Inzwischen gilt das HG vom 4. August 2026. <span class="ass">Ob sie angepasst werden muss, ist noch zu prüfen.</span></p>
+
+  <h2>3. Die wichtigsten Regeln</h2>
+  <h3>Wer wie viel Gewicht hat</h3>
+  <ul>
+    <li>Stimmberechtigt sind die im Senat stimmberechtigten Senator*innen und alle Mitglieder des Hochschulrats (<a data-doc="hwv-go" data-seite="3" data-stelle="Stimmberechtigt sind die im Senat stimmberechtigten Mitglieder des Senats sowie die">§ 1 Abs. 1</a>).</li>
+    <li>Im Senatsteil zählt jede Professor*innen-Stimme 16/12. Beide Hälften haben zusammen gleich viel Gewicht; die Stimmen des Hochschulrats werden entsprechend hochgerechnet (<a data-doc="hwv-go" data-seite="3" data-stelle="Für die aus den Mitgliedern des Senats bestehende Hälfte der Hochschulwahlversamm" data-bis="dem Faktor 12 dividiert.">§ 1 Abs. 2</a>).</li>
+    <li>Beschlüsse werden grundsätzlich nicht nach Hälften oder Statusgruppen getrennt gefasst. Bei geheimen Wahlen zeigen verschiedenfarbige Stimmzettel das Gewicht (<a data-doc="hwv-go" data-seite="7" data-stelle="Soweit nicht abweichend geregelt, fasst die Hochschulwahlversammlung ihre Beschlüsse nicht nach Hälften oder Gruppen getrennt.">§ 7 Abs. 2</a>).</li>
+  </ul>
+  {% set sitzeTitel = "Senatshälfte: Köpfe und gewichtete Stimmen" %}{% set sitze = [["prof",12],["wm",5],["mtv",5],["stud",5]] %}{% set gewicht = [["prof",16],["wm",5],["mtv",5],["stud",5]] %}{% set sitzeText = "Zwölf Professor*innen zählen wie 16 Stimmen. Die fünf Studierenden haben damit 5 von 31 gewichteten Stimmen der Senatshälfte, also rund ein Sechstel der Hälfte. Die andere Hälfte stellt der Hochschulrat. <span class='ass'>Dass die übrigen Stimmen ungewichtet zählen, ist aus der Regel abgeleitet.</span>" %}{% include "sitze.njk" %}
+
+  <h3>Sitzungen</h3>
+  <ul>
+    <li>Einladung mindestens 14 Tage vorher, in dringenden Fällen 7 Tage. Ein Drittel der Stimmberechtigten kann eine Sitzung erzwingen (<a data-doc="hwv-go" data-seite="5" data-stelle="Die Ladungsfrist beträgt grundsätzlich mindestens 14 Tage" data-bis="unter Angabe der zu behandelnden Tagesordnungspunkte verlangt.">§ 4 Abs. 1</a>).</li>
+    <li>Die Sitzungen sind grundsätzlich öffentlich, Wahlen immer (<a data-doc="hwv-go" data-seite="6" data-stelle="Die Sitzungen der Hochschulwahlversammlung sind grundsätzlich öffentlich.">§ 6 Abs. 1</a>, <a data-doc="hwv-go" data-seite="6" data-stelle="Wahlen finden" data-bis="stets in öffentlicher Sitzung statt.">Abs. 2</a>). Du kannst also zuschauen, wenn das Rektorat gewählt wird.</li>
+    <li>Beschlussfähig ist sie, wenn aus jeder Hälfte mindestens die Hälfte da ist (<a data-doc="hwv-go" data-seite="6" data-stelle="Die Hochschulwahlversammlung ist beschlussfähig, wenn">§ 5 Abs. 1</a>).</li>
+    <li>Antrags- und Rederecht haben alle Mitglieder, auch die ohne Stimme, und die zentrale Gleichstellungsbeauftragte (<a data-doc="hwv-go" data-seite="7" data-stelle="Antrags- und Rederecht haben die Mitglieder der Hochschulwahlversammlung unabhängig von ihrer Stimmberechtigung">§ 7 Abs. 1</a>).</li>
+    <li>Wer überstimmt wurde, kann ein Sondervotum zu Protokoll geben, wenn er*sie es in der Sitzung ankündigt (<a data-doc="hwv-go" data-seite="10" data-stelle="Jedes in einer Sitzung überstimmte Mitglied der Hochschulwahlversammlung kann einen">§ 11 Abs. 2</a>).</li>
+  </ul>
+
+  <h3>Wahl des Rektorats</h3>
+  <ol class="steps">
+    <li><strong>Findungskommission:</strong> bereitet die Wahl vor, gebildet nach der Grundordnung; ihre Sitzungen sind nichtöffentlich (<a data-doc="hwv-go" data-seite="7" data-stelle="Die Wahlen von Rektoratsmitgliedern werden durch eine nach Maßgabe der Grundord">§ 8 Abs. 1</a>, <a data-doc="hwv-go" data-seite="7" data-stelle="Die Sitzungen der Findungskommission sind nichtöffentlich">Abs. 3</a>).</li>
+    <li><strong>Profil und Ausschreibung:</strong> beschließt die Hochschulwahlversammlung auf Vorschlag der Findungskommission. Auf die Ausschreibung kann verzichtet werden, wenn Senat und Hochschulrat die Amtsinhaber*in zur Wiederwahl auffordern (<a data-doc="hwv-go" data-seite="7" data-stelle="Die Hochschulwahlversammlung beschließt auf Vorschlag der Findungskommission über" data-bis="Amtszeit zu kandidieren.">§ 8 Abs. 2</a>).</li>
+    <li><strong>Vorschlag:</strong> Für Rektor*in und Kanzler*in schlägt die Findungskommission vor, für Prorektor*innen die Rektorin oder der Rektor. Unterlagen gibt es spätestens sieben Tage vor der Wahl (<a data-doc="hwv-go" data-seite="8" data-stelle="Zur Vorbereitung der Wahl der*des Rektorin*Rektors sowie der Wahl der*des Kanzle" data-bis="sieben Tage vor dem Wahltermin zugeleitet.">§ 8 Abs. 4–6</a>).</li>
+    <li><strong>Vorstellung und Fragen:</strong> Die Kandidat*innen stellen sich vor, alle Mitglieder können Fragen stellen, dann folgt eine Aussprache (<a data-doc="hwv-go" data-seite="8" data-stelle="Anschließend stellen sich die vorgeschlagenen Bewerber*innen selbst der Hochschulwahlversammlung vor">§ 9 Abs. 1</a>).</li>
+    <li><strong>Wahlgänge:</strong> In den ersten beiden Wahlgängen braucht es die absolute Mehrheit aller Mitglieder und zugleich in beiden Hälften. Im dritten reicht die Mehrheit der Anwesenden, wieder gesamt und in beiden Hälften (<a data-doc="hwv-go" data-seite="9" data-stelle="Im ersten Wahlgang werden die Mitglieder des Rektorats von der Hochschulwahlversammlung" data-bis="innerhalb seiner beiden Hälften gewählt.">§ 9 Abs. 2 Nr. 1</a>, <a data-doc="hwv-go" data-seite="9" data-stelle="wer die Mehrheit der Stimmen der anwesenden Mitglieder der Hochschulwahlversammlung und zugleich">Nr. 2</a>).</li>
+  </ol>
+  <p class="note"><strong>Was das heißt:</strong> Gegen den Senat oder gegen den Hochschulrat kann niemand gewählt werden; jede Hälfte hat faktisch ein Veto. Im Senatsteil zählen die Professor*innen mehr als alle anderen. Die studentischen Stimmen können eine knappe Mehrheit im Senatsteil kippen, vor allem wenn sie geschlossen und gemeinsam mit anderen Statusgruppen stimmen.</p>
+
+  <h3>Abwahl</h3>
+  <ul>
+    <li>Einen Abwahlantrag stellen kann ein Drittel der gewichteten Stimmen der Senatshälfte oder ein Drittel der Hochschulratshälfte (<a data-doc="hwv-go" data-seite="9" data-stelle="Zur Stellung eines Abwahlantrages muss der Antrag mindestens durch ein Drittel der ge" data-bis="die zugleich Hochschulratsmitglieder sind, unterstützt werden.">§ 10 Abs. 1</a>). Dann muss die Hochschulwahlversammlung unverzüglich zusammenkommen (<a data-doc="hwv-go" data-seite="5" data-stelle="Die Hochschulwahlversammlung ist weiterhin unverzüglich einzuberufen">§ 4 Abs. 1</a>).</li>
+    <li>Abgewählt ist, wer fünf Achtel der gewichteten Stimmen gegen sich hat (<a data-doc="hwv-go" data-seite="10" data-stelle="Ein Rektoratsmitglied ist abgewählt, wenn die Hochschulwahlversammlung den entsprechenden Abwahlantrag mit fünf Achteln ihrer gewichteten Stimmen annimmt.">§ 10 Abs. 2</a>).</li>
+  </ul>
+  <p class="note"><span class="ass">Rechenbeispiel, abgeleitet aus den Zahlen oben:</span> Ein Drittel der Senatshälfte sind gut 10 der 31 gewichteten Stimmen. Die fünf studentischen Stimmen allein reichen nicht. Zusammen mit einer weiteren Statusgruppe und noch einer Person geht es.</p>
+
+  <h2>4. Wie sie geändert wird</h2>
+  <p>Die Hochschulwahlversammlung beschließt ihre Geschäftsordnung selbst (<a data-doc="hwv-go" data-seite="4" data-stelle="Erlass der Geschäftsordnung der Hochschulwahlversammlung;">§ 1 Abs. 4 Nr. 5</a>). Ein Antrag braucht die einfache Mehrheit der abgegebenen gewichteten Stimmen (<a data-doc="hwv-go" data-seite="7" data-stelle="Ein Antrag ist" data-bis="angenommen, wenn er die einfache Mehrheit der abgegebenen gewichteten Stimmen erhält.">§ 7 Abs. 3</a>). <span class="ass">Ob für Änderungen der Geschäftsordnung eine höhere Mehrheit gilt, regelt sie nicht ausdrücklich; das ist noch zu prüfen.</span> Die Zusammensetzung und die Gewichtung selbst stehen im HG und in der <a href="/ordnungen/grundordnung/">Grundordnung</a>, nicht hier.</p>
+
+  <h2>5. Welche Gremien sie anwenden</h2>
+  <ul>
+    <li><a href="/gremien/hochschulwahlversammlung/">Hochschulwahlversammlung</a> und ihre Findungskommission.</li>
+    <li><a href="/gremien/senat/">Senat</a> und <a href="/gremien/hochschulrat/">Hochschulrat</a>: stellen je eine Hälfte.</li>
+    <li><a href="/gremien/rektorat/">Rektorat</a>: wird gewählt und kann abgewählt werden.</li>
+    <li><a href="/gremien/gleichstellungsbeauftragte/">Gleichstellungsbeauftragte</a>: Rede- und Antragsrecht, nimmt an der Findungskommission teil.</li>
+  </ul>
+
+  <h2>6. Aktuelle Fassung</h2>
+  <p>Geschäftsordnung vom 6. Juli 2022, Amtliche Mitteilungen Nr. 23/2022, S. 1–9. <a href="/texte/hwv-go/">Volltext ansehen</a>.</p>
+  {% set glDoc = "hwv-go" %}{% set glOffen = false %}{% include "gliederung.njk" %}

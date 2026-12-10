@@ -2562,6 +2562,220 @@
     "seite": 2,
     "stelle": "§ 5 Inkrafttreten, Übergangsbestimmung"
    }
+  ],
+  "berufungsordnung": [
+   {
+    "nr": "1",
+    "titel": "Geltungsbereich",
+    "seite": 4,
+    "stelle": "§ 1 Geltungsbereich"
+   },
+   {
+    "nr": "2",
+    "titel": "Beschleunigungsgrundsatz",
+    "seite": 4,
+    "stelle": "§ 2 Beschleunigungsgrundsatz"
+   },
+   {
+    "nr": "3",
+    "titel": "Gleichbehandlungsgrundsatz, Festsetzung von Gleichstellungsquoten",
+    "seite": 5,
+    "stelle": "§ 3 Gleichbehandlungsgrundsatz, Festsetzung von Gleichstellungsquoten"
+   },
+   {
+    "nr": "4",
+    "titel": "Bildung und Zusammensetzung der Berufungskommission",
+    "seite": 6,
+    "stelle": "§ 4 Bildung und Zusammensetzung der Berufungskommission"
+   },
+   {
+    "nr": "5",
+    "titel": "Berufungskommission - Vertraulichkeit, Beschlussfähigkeit, Protokolle",
+    "seite": 7,
+    "stelle": "§ 5 Berufungskommission - Vertraulichkeit, Beschlussfähigkeit, Protokolle"
+   },
+   {
+    "nr": "6",
+    "titel": "Berufungskommission - Anschein der Befangenheit",
+    "seite": 8,
+    "stelle": "§ 6 Berufungskommission - Anschein der Befangenheit"
+   },
+   {
+    "nr": "7",
+    "titel": "Berufungsbeauftragte*r",
+    "seite": 8,
+    "stelle": "§ 7 Berufungsbeauftragte*r"
+   },
+   {
+    "nr": "8",
+    "titel": "Stellenzuweisung, Auswahlkriterien und Ausschreibung",
+    "seite": 9,
+    "stelle": "§ 8 Stellenzuweisung, Auswahlkriterien und Ausschreibung"
+   },
+   {
+    "nr": "9",
+    "titel": "Bewerber*innensuche",
+    "seite": 9,
+    "stelle": "§ 9 Bewerber*innensuche"
+   },
+   {
+    "nr": "10",
+    "titel": "Beurteilung der Bewerbungen, Einladung zur Vorstellung",
+    "seite": 10,
+    "stelle": "§ 10 Beurteilung der Bewerbungen, Einladung zur Vorstellung"
+   },
+   {
+    "nr": "11",
+    "titel": "Vorstellung der Bewerber*innen",
+    "seite": 10,
+    "stelle": "§ 11 Vorstellung der Bewerber*innen"
+   },
+   {
+    "nr": "12",
+    "titel": "Begutachtung der Bewerber*innen",
+    "seite": 10,
+    "stelle": "§ 12 Begutachtung der Bewerber*innen"
+   },
+   {
+    "nr": "13",
+    "titel": "Berufungsvorschlag",
+    "seite": 11,
+    "stelle": "§ 13 Berufungsvorschlag"
+   },
+   {
+    "nr": "14",
+    "titel": "Beschlussfassung des Fakultätsrates",
+    "seite": 12,
+    "stelle": "§ 14 Beschlussfassung des Fakultätsrates"
+   },
+   {
+    "nr": "15",
+    "titel": "Beschlussfassung von Rektorat und Senat",
+    "seite": 12,
+    "stelle": "§ 15 Beschlussfassung von Rektorat und Senat"
+   },
+   {
+    "nr": "16",
+    "titel": "Verfahrensbeendigung",
+    "seite": 13,
+    "stelle": "§ 16 Verfahrensbeendigung"
+   },
+   {
+    "nr": "17",
+    "titel": "Gemeinsame Berufungsverfahren",
+    "seite": 14,
+    "stelle": "§ 17 Gemeinsame Berufungsverfahren"
+   },
+   {
+    "nr": "18",
+    "titel": "Stiftungsprofessuren",
+    "seite": 15,
+    "stelle": "§ 18 Stiftungsprofessuren"
+   },
+   {
+    "nr": "19",
+    "titel": "Berufungsverfahren in zentralen Einrichtungen",
+    "seite": 15,
+    "stelle": "§ 19 Berufungsverfahren in zentralen Einrichtungen"
+   },
+   {
+    "nr": "20",
+    "titel": "Verkürzte Berufungsverfahren",
+    "seite": 15,
+    "stelle": "§ 20 Verkürzte Berufungsverfahren"
+   },
+   {
+    "nr": "21",
+    "titel": "Tenure Track",
+    "seite": 16,
+    "stelle": "§ 21 Tenure Track"
+   },
+   {
+    "nr": "22",
+    "titel": "Zwischenevaluierung von Juniorprofessorinnen*Juniorprofessoren",
+    "seite": 18,
+    "stelle": "§ 22 Zwischenevaluierung von Juniorprofessorinnen*Juniorprofessoren"
+   },
+   {
+    "nr": "23",
+    "titel": "Inkrafttreten; Übergangsbestimmung",
+    "seite": 19,
+    "stelle": "§ 23 Inkrafttreten; Übergangsbestimmung"
+   }
+  ],
+  "hwv-go": [
+   {
+    "nr": "1",
+    "titel": "Zusammensetzung und Zuständigkeit",
+    "seite": 3,
+    "stelle": "Zusammensetzung und Zuständigkeit"
+   },
+   {
+    "nr": "2",
+    "titel": "Stellvertretung und Stimmrechtsübertragung",
+    "seite": 4,
+    "stelle": "Stellvertretung und Stimmrechtsübertragung"
+   },
+   {
+    "nr": "3",
+    "titel": "Vorsitz",
+    "seite": 4,
+    "stelle": "Vorsitz"
+   },
+   {
+    "nr": "4",
+    "titel": "Einberufung und Sitzungsdurchführung",
+    "seite": 5,
+    "stelle": "Einberufung und Sitzungsdurchführung"
+   },
+   {
+    "nr": "5",
+    "titel": "Beschlussfähigkeit",
+    "seite": 6,
+    "stelle": "Beschlussfähigkeit"
+   },
+   {
+    "nr": "6",
+    "titel": "Öffentlichkeit",
+    "seite": 6,
+    "stelle": "Öffentlichkeit"
+   },
+   {
+    "nr": "7",
+    "titel": "Anträge und Beschlussfassung",
+    "seite": 7,
+    "stelle": "Anträge und Beschlussfassung"
+   },
+   {
+    "nr": "8",
+    "titel": "Findungskommission",
+    "seite": 7,
+    "stelle": "Findungskommission"
+   },
+   {
+    "nr": "9",
+    "titel": "Wahl von Rektoratsmitgliedern",
+    "seite": 8,
+    "stelle": "Wahl von Rektoratsmitgliedern"
+   },
+   {
+    "nr": "10",
+    "titel": "Abwahl von Rektoratsmitgliedern",
+    "seite": 9,
+    "stelle": "Abwahl von Rektoratsmitgliedern"
+   },
+   {
+    "nr": "11",
+    "titel": "Sitzungsprotokoll, Sondervoten",
+    "seite": 10,
+    "stelle": "Sitzungsprotokoll, Sondervoten"
+   },
+   {
+    "nr": "12",
+    "titel": "Inkrafttreten",
+    "seite": 10,
+    "stelle": "Inkrafttreten"
+   }
   ]
  }
 }
