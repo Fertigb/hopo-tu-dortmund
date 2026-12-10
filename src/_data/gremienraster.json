@@ -32,6 +32,22 @@
     "studierendenschaft-regel": {
       "titel": "Regel der Studierendenschaft ändern",
       "stationen": { "Vollversammlung": 1, "Studierendenparlament": 2, "Rektorat": 3 }
+    },
+    "haushalt": {
+      "titel": "Haushalt der Studierendenschaft",
+      "stationen": { "AStA": 1, "Haushaltsausschuss": 2, "Studierendenparlament": 3, "Rektorat": 4 }
+    },
+    "studierendenwerk": {
+      "titel": "Studierendenwerk: Preise und Sozialbeitrag",
+      "stationen": { "Studierendenparlament": 1, "Verwaltungsrat": 2, "Geschäftsführung": 3 }
+    },
+    "shk": {
+      "titel": "Bedingungen für SHKs verbessern",
+      "stationen": { "SHK-Vertretung": 1, "Rektorat": 2, "Senat": 3 }
+    },
+    "lernraeume": {
+      "titel": "Lernräume und Studienbedingungen verbessern",
+      "stationen": { "Fachschaftsrat": 1, "QV-Kommission": 2, "Senat": 3, "Rektorat": 4 }
     }
   }
 }

@@ -20,9 +20,11 @@
         <p>{% if v.intro %}{{ v.intro }}{% else %}Die Pfeile zeigen, in welcher Reihenfolge wer beteiligt ist. Wähle oben einen Schritt oder klicke auf ein Feld, um mehr zu erfahren.{% endif %}</p>
         <p class="netz-lh">Farben</p>
         <ul class="netz-legende farben">
-          <li><i style="--c:var(--a)"></i> Akademische Selbstverwaltung (TU)</li>
-          <li><i style="--c:var(--s)"></i> Studentische Selbstverwaltung</li>
-          <li><i style="--c:var(--l)"></i> Land NRW, Gesetz, Verwaltung</li>
+          {%- set fNamen = [["a","Akademische Selbstverwaltung (TU)"],["s","Studentische Selbstverwaltung"],["b","Beschäftigte"],["w","Studierendenwerk"],["l","Land NRW, Gesetz, Verwaltung"]] %}
+          {%- set fDa = [] %}{% for k in v.knoten %}{% set fDa = (fDa.push(k.farbe), fDa) %}{% endfor %}
+          {%- for f in fNamen %}{% if f[0] in fDa %}
+          <li><i style="--c:var(--{{ f[0] }})"></i> {{ f[1] }}</li>
+          {%- endif %}{% endfor %}
         </ul>
         <p class="netz-lh">Formen</p>
         <ul class="netz-legende">
