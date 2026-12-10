@@ -133,6 +133,18 @@
       "stand": "12. Januar 2010",
       "datei": "/dokumente/verfo-svv-2010-01-12.pdf"
     },
+    "fsrk-go": {
+      "titel": "Geschäftsordnung der Fachschaftsrätekonferenz",
+      "kurz": "GO FsRK",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "ohne Datum (Bild-PDF ohne Textebene)",
+      "datei": "/dokumente/fsrk-geschaeftsordnung.pdf",
+      "info": "Wie die FsRK arbeitet: Delegierte, Stimmrecht, Sitzungen, Fachschaftenbeauftragte.",
+      "namen": [
+        "Geschäftsordnung der FsRK",
+        "Geschäftsordnung der Fachschaftsrätekonferenz"
+      ]
+    },
     "asta-go": {
       "titel": "Geschäftsordnung des AStA",
       "kurz": "GO AStA",
@@ -303,7 +315,7 @@
       "titel": "Beitragsordnung des Studierendenwerks Dortmund",
       "kurz": "Beitragsordnung StW",
       "gruppe": "Studierendenwerk",
-      "stand": "Fassung vom 20. Juni 2017 (Scan); Beitragshöhe kann sich seitdem geändert haben",
+      "stand": "Fassung vom 20. Juni 2017 (Scan); veraltet: Seit der Fassung vom 21. März 2025 beträgt der Sozialbeitrag für TU-Studierende 97,00 € (§ 2 Abs. 1)",
       "datei": "/dokumente/beitragsordnung-studierendenwerk-2017-06-20.pdf",
       "info": "Wer den Sozialbeitrag an das Studierendenwerk zahlt, wann und wie viel.",
       "namen": [

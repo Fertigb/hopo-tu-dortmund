@@ -41,7 +41,7 @@
       { "name": "Geschäftsordnung StuPa", "doc": "stupa-go" },
       { "name": "Geschäftsordnung AStA", "doc": "asta-go" },
       { "name": "AStA-Richtlinie", "doc": "asta-richtlinie" },
-      { "name": "Geschäftsordnung FsRK" }
+      { "name": "Geschäftsordnung FsRK", "doc": "fsrk-go" }
     ],
     "s-d": [{ "name": "Fachschaftssatzungen", "doc": "fs-wima" }, { "name": "Satzungen der autonomen Referate" }],
     "w-g": [{ "name": "Satzung des Studierendenwerks", "doc": "stw-satzung" }],
