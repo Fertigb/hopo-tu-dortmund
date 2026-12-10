@@ -1,5 +1,9 @@
 ---
 title: "Anwesenheitspflichten kippen"
+layout: layouts/breit.njk
+netz: anwesenheitspflicht
+doku_start: hg
+stand: "10. Dezember 2026"
 kicker: "Playbook · für Fachschaftsräte und studentische Gremienmitglieder"
 farbe: s
 summary: "Wie eine Fachschaft die Regeln in ihrer Prüfungsordnung ändert."
@@ -21,14 +25,17 @@ aside:
 ---
 
   <h2>Wo entschieden wird</h2>
-  {% set weg = "anwesenheitspflicht" %}{% set aktiv = true %}{% set toggleId = "" %}
-  {% include "raster.njk" %}
   <div class="route" style="--c:var(--s)">
     <div><b>Fachschaftsrat</b><span>sammelt Fälle, schreibt den Antrag</span></div>
     <div><b>Studienbeirat</b><span>beschließt den Vorschlag (50 % Studierende)</span></div>
     <div><b>Fakultätsrat</b><span>gegen den Vorschlag nur mit 2/3</span></div>
     <div><b>Rektorat</b><span>prüft, dann Amtliche Mitteilungen</span></div>
   </div>
+  <details class="note">
+    <summary><strong>Im Gremien-Raster ansehen</strong></summary>
+    {% set weg = "anwesenheitspflicht" %}{% set aktiv = true %}{% set toggleId = "" %}
+  {% include "raster.njk" %}
+  </details>
 
   <h2>Welche Regel im Weg steht</h2>
   <p>Die <a href="/ordnungen/pruefungsordnung/">Prüfungsordnung</a> deines Studiengangs, oft zusammen mit dem Modulhandbuch. Das HG ist auf deiner Seite: Pflichten sind nur zulässig, wenn sie in der PO stehen, für die Veranstaltung erforderlich sind und die PO Fehlzeiten regelt (§ 64 Abs. 1).</p>

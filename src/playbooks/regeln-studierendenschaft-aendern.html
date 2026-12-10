@@ -1,5 +1,8 @@
 ---
 title: "Regeln der Studierendenschaft ändern"
+layout: layouts/breit.njk
+netz: studierendenschaft-regel
+doku_start: satzung
 kicker: "Playbook · für StuPa-Listen, Fachschaften und Initiativen"
 stand: "10. Dezember 2026"
 summary: "Wie eine Gruppe Satzung, Beitragsordnung oder eine andere Ordnung der Studierendenschaft ändert, notfalls per Urabstimmung."
@@ -23,14 +26,17 @@ aside:
 ---
 
   <h2>Wo entschieden wird</h2>
-  {% set weg = "studierendenschaft-regel" %}{% set aktiv = true %}{% set toggleId = "" %}
-  {% include "raster.njk" %}
   <div class="route" style="--c:var(--s)">
     <div><b>Initiative</b><span>schreibt den Änderungstext, sammelt Unterstützung</span></div>
     <div><b>Vollversammlung / Urabstimmung</b><span>optional: Meinungsbild oder bindendes Votum</span></div>
     <div><b>Studierendenparlament</b><span>beschließt: Mehrheit oder 2/3 der Mitglieder</span></div>
     <div><b>Rektorat</b><span>genehmigt, nur Rechtsprüfung; dann Amtliche Mitteilungen</span></div>
   </div>
+  <details class="note">
+    <summary><strong>Im Gremien-Raster ansehen</strong></summary>
+    {% set weg = "studierendenschaft-regel" %}{% set aktiv = true %}{% set toggleId = "" %}
+  {% include "raster.njk" %}
+  </details>
 
   <h2>Welche Regel im Weg steht</h2>
   <p>Erst klären, wo die Regel steht. Das entscheidet über Mehrheit und Weg:</p>
@@ -58,7 +64,7 @@ aside:
       <tr><td data-l="Schritt">Satzung ändern</td><td data-l="Nötig">2/3 der StuPa-Mitglieder</td><td data-l="Bedeutung">Braucht meist mehrere Listen</td></tr>
     </tbody>
   </table>
-  <p class="note"><span class="ass">Ob eine bindende Urabstimmung auch eine Satzungsänderung ersetzen kann oder das StuPa danach trotzdem mit 2/3 beschließen muss, regelt die Satzung nicht ausdrücklich. Eine Urabstimmungsordnung liegt uns noch nicht vor.</span></p>
+  <p class="note"><span class="ass">Ob eine bindende Urabstimmung auch eine Satzungsänderung ersetzen kann oder das StuPa danach trotzdem mit 2/3 beschließen muss, regelt die Satzung nicht ausdrücklich. </span> Eine eigene Urabstimmungsordnung gibt es bisher nicht; Frage und Ablauf legt das StuPa jeweils fest (<a data-doc="satzung" data-seite="20" data-stelle="Das Studierendenparlament hat die zur Urabstimmung zu stellende Frage sowie die" data-bis="Ordnung erlassen.">§ 35 Abs. 3–4 Satzung</a>).</p>
 
   <h2>Schritte im Semester</h2>
   <ol class="steps">
