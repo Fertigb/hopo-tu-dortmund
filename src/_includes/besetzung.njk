@@ -1,0 +1,17 @@
+{#- Kasten „Wer sitzt drin“ aus src/_data/besetzung/<dateiname der Seite>.json.
+    Einbinden in Abschnitt 3 einer Gremiumseite: {% include "besetzung.njk" %}
+    Nur Namen, die auf offiziellen Seiten stehen; Quelle und Lesedatum stehen in der Datei. -#}
+{%- set bs = besetzung[page.fileSlug] -%}
+{%- if bs %}
+<section class="besetzung" aria-label="Wer sitzt drin">
+  <h3>Wer sitzt drin <small>(Stand {{ bs.stand }})</small></h3>
+  {%- for g in bs.gruppen %}
+  <div class="bs-gruppe">
+    <p class="bs-t">{% if g.sg %}<span class="sg-chip sg-{{ g.sg }}">{{ g.titel }}</span>{% else %}{{ g.titel }}{% endif %}</p>
+    <ul>{% for p in g.personen %}<li><b>{{ p.name }}</b>{% if p.rolle %} <span>{{ p.rolle }}</span>{% endif %}</li>{% endfor %}</ul>
+  </div>
+  {%- endfor %}
+  {% if bs.hinweis %}<p class="bs-h">{{ bs.hinweis | safe }}</p>{% endif %}
+  <p class="bs-q">Quelle: {% for q in bs.quellen %}<a href="{{ q.url }}" rel="noopener">{{ q.text }}</a>{% if not loop.last %}, {% endif %}{% endfor %}. Wir übernehmen nur Namen, die dort öffentlich stehen. Ändert sich etwas, gilt die Quelle.</p>
+</section>
+{%- endif %}

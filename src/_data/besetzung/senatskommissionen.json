@@ -1,0 +1,37 @@
+{
+  "quellen": [
+    {
+      "text": "TU Dortmund: Ständige Kommissionen",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/vertretungen-und-kommissionen/kommissionen/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Vorsitz der Kommissionen",
+      "personen": [
+        {
+          "name": "Prof. Dr. Insa Melle",
+          "rolle": "Qualitätsentwicklung in Studium und Lehre (SK QSL)"
+        },
+        {
+          "name": "Darius Weitekamp",
+          "rolle": "Qualitätsverbesserungsmittel (SK QVM)"
+        },
+        {
+          "name": "Prof. Thomas Goll",
+          "rolle": "Finanzen (SK Fin)"
+        },
+        {
+          "name": "Prof. Janin Brandenburg",
+          "rolle": "Forschung und wissenschaftlicher Nachwuchs (SK FuN)"
+        },
+        {
+          "name": "Prof. Lorenz Schwachhöfer",
+          "rolle": "Gemeinsame Kommission für Strukturfragen"
+        }
+      ]
+    }
+  ],
+  "hinweis": "Die TU-Seite nennt nur Vorsitz und Geschäftsführung, nicht alle Mitglieder.",
+  "stand": "10. Dezember 2026"
+}

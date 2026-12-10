@@ -1,0 +1,84 @@
+{
+  "quellen": [
+    {
+      "text": "AStA: Referent*innen",
+      "url": "https://asta-dortmund.de/referentinnen/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Vorsitz",
+      "sg": "stud",
+      "personen": [
+        {
+          "name": "Darius Weitekamp",
+          "rolle": "Sprecher"
+        },
+        {
+          "name": "Annika Ricke",
+          "rolle": "stellvertretende Sprecherin"
+        }
+      ]
+    },
+    {
+      "titel": "Referate",
+      "sg": "stud",
+      "personen": [
+        {
+          "name": "Lara Witte",
+          "rolle": "Finanzen"
+        },
+        {
+          "name": "Annika Ricke",
+          "rolle": "Fachschaften"
+        },
+        {
+          "name": "Denise Brüßermann",
+          "rolle": "Presse & Öffentlichkeitsarbeit"
+        },
+        {
+          "name": "Gabriel Soltuianu",
+          "rolle": "Kultur"
+        },
+        {
+          "name": "Dario Piccolo",
+          "rolle": "Kultur"
+        },
+        {
+          "name": "Lara",
+          "rolle": "Kultur (Nachname nicht angegeben)"
+        },
+        {
+          "name": "Laura Marklewitz",
+          "rolle": "Soziales"
+        },
+        {
+          "name": "Fiona Fröhling",
+          "rolle": "Internationales"
+        },
+        {
+          "name": "Max Bendrat",
+          "rolle": "Nachhaltigkeit und Mobilität"
+        },
+        {
+          "name": "Carina Schmitt",
+          "rolle": "Hochschulpolitik und Lehre"
+        },
+        {
+          "name": "Elias Leinberger",
+          "rolle": "Hochschulpolitik und Lehre"
+        },
+        {
+          "name": "Torge First",
+          "rolle": "Hochschulpolitik und Lehre"
+        },
+        {
+          "name": "Pascal von Berg",
+          "rolle": "Politische Bildung"
+        }
+      ]
+    }
+  ],
+  "hinweis": "Unbesetzt laut Seite: ein Platz Presse, Diversität, ein Platz Nachhaltigkeit. Nur gewählte Referent*innen; Beschäftigte des AStA nennen wir nicht.",
+  "stand": "10. Dezember 2026"
+}

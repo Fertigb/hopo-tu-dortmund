@@ -26,6 +26,7 @@ aside:
       - "<a href=\"/gremien/rektorat/\">Rektorat</a>"
       - "<a href=\"/gremien/hochschulwahlversammlung/\">Hochschulwahlversammlung</a>"
 stand: "7. Dezember 2026"
+offiziell: ["tu-senat", "tu-senat-mitglieder"]
 ---
 
   <h2>1. Kompakt</h2>
@@ -58,6 +59,8 @@ stand: "7. Dezember 2026"
 
   <p class="note">Wer im Senat sitzt, gehört automatisch auch zur <a href="/gremien/hochschulwahlversammlung/">Hochschulwahlversammlung</a> und wählt dort das Rektorat mit (<a data-doc="grundordnung" data-seite="13" data-stelle="Die Hochschulwahlversammlung besteht in ihrer einen Hälfte aus sämtlichen Mitgliedern des">§ 7a Abs. 1 GO</a>). Es gibt keine eigene Wahl dafür.</p>
   {% set sitzeTitel = "So verteilen sich Sitze und Gewicht im Senat" %}{% set sitze = [["prof",12],["wm",5],["mtv",5],["stud",5]] %}{% set gewicht = [["prof",12],["wm",12],["mtv",12],["stud",12]] %}{% set sitzeText = "Mehr zu den <a href=\"/glossar/statusgruppen/\">Statusgruppen</a> und ihrem Gewicht." %}{% include "sitze.njk" %}
+
+  {% include "besetzung.njk" %}
   <h2>4. Aufgaben &amp; Beschlusskompetenzen</h2>
   <p>Der Senat ist zuständig für (<a data-doc="grundordnung" data-seite="10" data-stelle="Der Senat ist zuständig für" data-bis="unverändert zu beschließen.">§ 6 Abs. 3 GO</a>):</p>
   <ul>

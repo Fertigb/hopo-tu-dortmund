@@ -51,6 +51,11 @@ Namen aus Titel und `namen:` (und `namen` in `dokumente.json`) werden auf allen 
 - Sitzverteilung als farbige Kästchen: `{% set sitzeTitel = "…" %}{% set sitze = [["prof",8],["wm",3],["mtv",1],["stud",3]] %}{% set gewicht = false %}{% set sitzeText = "…" %}{% include "sitze.njk" %}` (optional `gewicht` wie `sitze` für gewichtete Stimmen; weitere Schlüssel `ext`, `ohne`). Alle vier Variablen jedes Mal setzen. `span.sg-chip.sg-stud` u. a.: Statusgruppe als farbiges Etikett.
 - Raster mit Weg: `{% set weg = "<schlüssel>" %}{% set aktiv = true %}{% set toggleId = "" %}{% include "raster.njk" %}`; Wege stehen in `src/_data/gremienraster.json` (die Datei heißt nicht `raster.json`, weil der Name sonst das Frontmatter-Feld `raster:` überdeckt). Das Raster der Gesetze und Ordnungen steht in `src/_data/ordnungsraster.json`; Ordnungsseiten verlinken sich dort ebenfalls über `raster: <Name>`.
 
+## Offizielle Seiten und „Wer sitzt drin“
+
+- **Offizielle Seiten:** Links zu TU, AStA, StuPa und Studierendenwerk stehen zentral in `src/_data/anlaufstellen.json` (Schlüssel → Quelle, Titel, URL, Kurztext, Thema; `gelesen` = Prüfdatum). Eine Seite bindet sie per Frontmatter ein: `offiziell: ["asta-hilfsfonds", "stw-notfallhilfe"]`; das Layout zeigt dann den Kasten „Offizielle Seiten“. Die Seite `/wegweiser/` listet alle Einträge nach Thema und zeigt, welche Seiten hier sie verwenden. In FAQ-Abschnitt „Wer hilft“ die passende Unterseite direkt verlinken.
+- **Wer sitzt drin:** eine Datei je Gremium `src/_data/besetzung/<dateiname der Seite>.json` mit `stand`, `quellen` (Text + URL), `gruppen` (`titel`, optional `sg` für die Farbe, `personen` mit `name`, `rolle`) und `hinweis`. Eingebunden am Ende von Abschnitt 3 mit `{% include "besetzung.njk" %}`. Nur Namen übernehmen, die auf der offiziellen Seite selbst stehen (im Browser gelesen, nicht aus Suchmaschinen-Zusammenfassungen), mit Lesedatum. Keine Namen von AStA-Beschäftigten (Stellenplan), nur gewählte Referent*innen.
+
 ## Inhaltliche Regeln
 
 - Interne Links immer absolut ohne Repo-Namen (`/gremien/studienbeirat/`); das Base-Plugin ergänzt den Pfad.

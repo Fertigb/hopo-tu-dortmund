@@ -18,6 +18,7 @@ skripte: ["doku-pdf.js", "doku.js", "netz.js"]
       {%- for box in aside %}
       <div><h4>{{ box.titel }}</h4><ul>{% for p in box.punkte %}<li>{{ p | safe }}</li>{% endfor %}</ul></div>
       {%- endfor %}
+      {% set offiziellKasten = true %}{% include "offiziell.njk" %}
       <div><h4>Stand</h4><p>{{ stand }}</p></div>
     </div>
   </header>

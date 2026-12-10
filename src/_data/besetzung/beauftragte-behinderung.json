@@ -1,0 +1,24 @@
+{
+  "quellen": [
+    {
+      "text": "TU Dortmund: Beauftragte & Vertrauenspersonen",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/beauftragte-vertrauenspersonen/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Beauftragte des Senats",
+      "personen": [
+        {
+          "name": "Melanie Vogler",
+          "rolle": "Beauftragte, derzeit in Elternzeit"
+        },
+        {
+          "name": "Prof. Barbara Welzel",
+          "rolle": "Vertretung"
+        }
+      ]
+    }
+  ],
+  "stand": "10. Dezember 2026"
+}

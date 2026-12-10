@@ -1,0 +1,41 @@
+{
+  "quellen": [
+    {
+      "text": "StuPa: Allgemeines",
+      "url": "https://stupa-dortmund.de/allgemeines/"
+    },
+    {
+      "text": "StuPa: Listen im StuPa",
+      "url": "https://stupa-dortmund.de/listen-im-stupa/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Sitze im 20. StuPa (23)",
+      "personen": [
+        {
+          "name": "Die Linke.SDS",
+          "rolle": "6 Sitze"
+        },
+        {
+          "name": "LIGA",
+          "rolle": "6 Sitze"
+        },
+        {
+          "name": "CampusGrün",
+          "rolle": "5 Sitze"
+        },
+        {
+          "name": "RCDS",
+          "rolle": "4 Sitze"
+        },
+        {
+          "name": "Gemischte Tüte",
+          "rolle": "2 Sitze"
+        }
+      ]
+    }
+  ],
+  "hinweis": "Die einzelnen Abgeordneten nennt die StuPa-Seite nicht; Präsidium siehe <a href=\"/gremien/stupa-praesidium/\">StuPa-Präsidium</a>.",
+  "stand": "10. Dezember 2026"
+}

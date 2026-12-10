@@ -1,0 +1,25 @@
+{
+  "quellen": [
+    {
+      "text": "TU Dortmund: Vertretungen",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/vertretungen-und-kommissionen/vertretungen/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Vorsitz",
+      "personen": [
+        {
+          "name": "Dr. Anja Szypulski",
+          "rolle": "Personalrat der wissenschaftlich und künstlerisch Beschäftigten"
+        },
+        {
+          "name": "Melanie Kozub",
+          "rolle": "Personalrat der nichtwissenschaftlich Beschäftigten"
+        }
+      ]
+    }
+  ],
+  "hinweis": "Die übrigen Mitglieder stehen auf den Seiten der Personalräte.",
+  "stand": "10. Dezember 2026"
+}

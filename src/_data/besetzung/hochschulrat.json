@@ -1,0 +1,43 @@
+{
+  "quellen": [
+    {
+      "text": "TU Dortmund: Hochschulrat",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/hochschulrat/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Mitglieder",
+      "sg": "ext",
+      "personen": [
+        {
+          "name": "Prof. Dr. Johanna Weber",
+          "rolle": "Vorsitzende"
+        },
+        {
+          "name": "Dr. Joann Halpern"
+        },
+        {
+          "name": "Oliver Hermes"
+        },
+        {
+          "name": "Prof. Dr. Dr. h.c. Karin Lochte"
+        },
+        {
+          "name": "Dr. Hendrik Neumann"
+        },
+        {
+          "name": "Elke Niermann"
+        },
+        {
+          "name": "Isabel Rothe"
+        },
+        {
+          "name": "Prof. Dr. Dr. h.c. mult. Joachim Treusch"
+        }
+      ]
+    }
+  ],
+  "hinweis": "Die TU-Seite sagt nicht, wer von ihnen der Hochschule angehört und wer von außen kommt.",
+  "stand": "10. Dezember 2026"
+}

@@ -15,6 +15,7 @@ layout: layouts/base.njk
   <h4>{{ box.titel }}</h4>
   <ul>{% for p in box.punkte %}<li>{{ p | safe }}</li>{% endfor %}</ul>
   {%- endfor %}
+  {% set offiziellKasten = false %}{% include "offiziell.njk" %}
   <h4>Stand</h4><p>{{ stand }}</p>
 </aside>
 </section>

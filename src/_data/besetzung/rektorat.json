@@ -1,0 +1,40 @@
+{
+  "quellen": [
+    {
+      "text": "TU Dortmund: Rektorat",
+      "url": "https://www.tu-dortmund.de/universitaet/organisation/hochschulleitung/rektorat/"
+    }
+  ],
+  "gruppen": [
+    {
+      "titel": "Mitglieder",
+      "personen": [
+        {
+          "name": "Prof. Dr. Manfred Bayer",
+          "rolle": "Rektor"
+        },
+        {
+          "name": "Prof. Sabine Hornberg",
+          "rolle": "Prorektorin Studium"
+        },
+        {
+          "name": "Prof. Petra Wiederkehr",
+          "rolle": "Prorektorin Forschung"
+        },
+        {
+          "name": "Prof. Dr. Gerhard Schembecker",
+          "rolle": "Prorektor Finanzen und Transfer"
+        },
+        {
+          "name": "Prof. Maximiliane Wilkesmann",
+          "rolle": "Prorektorin Internationales und Diversität"
+        },
+        {
+          "name": "Markus Neuhaus",
+          "rolle": "Kanzler"
+        }
+      ]
+    }
+  ],
+  "stand": "10. Dezember 2026"
+}
