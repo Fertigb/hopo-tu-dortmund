@@ -28,6 +28,10 @@
     "po-aendern": {
       "titel": "Prüfungsordnung ändern",
       "stationen": { "Fachschaftsrat": 1, "Studienbeirat": 2, "Rektorat": 3, "Fakultätsrat": 4 }
+    },
+    "studierendenschaft-regel": {
+      "titel": "Regel der Studierendenschaft ändern",
+      "stationen": { "Vollversammlung": 1, "Studierendenparlament": 2, "Rektorat": 3 }
     }
   }
 }
