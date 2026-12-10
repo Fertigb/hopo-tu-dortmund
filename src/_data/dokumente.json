@@ -78,12 +78,20 @@
       "titel": "Satzung der Studierendenschaft der TU Dortmund",
       "kurz": "Satzung Studierendenschaft",
       "gruppe": "Ordnungen der Studierendenschaft",
-      "stand": "30. Juni 2026, genehmigt 12. Oktober 2026 (nichtamtliche Lesefassung)",
+      "stand": "30. Juni 2026, Amtliche Mitteilungen Nr. 26/2026 (Lesefassung mit Textebene)",
       "datei": "/dokumente/satzung-studierendenschaft-2026-06-30.pdf",
       "info": "Die Verfassung der Studierendenschaft. Sie regelt StuPa, AStA, Fachschaften, Urabstimmung und Vollversammlung.",
       "namen": [
         "Satzung der Studierendenschaft"
       ]
+    },
+    "satzung-am": {
+      "titel": "Satzung der Studierendenschaft, amtliche Fassung",
+      "kurz": "Satzung (AM 26/2026)",
+      "gruppe": "Ordnungen der Studierendenschaft",
+      "stand": "Amtliche Mitteilungen Nr. 26/2026, S. 4–32, ausgefertigt 19. Oktober 2026",
+      "datei": "/dokumente/satzung-studierendenschaft-am-26-2026.pdf",
+      "info": "Die amtlich veröffentlichte Fassung der Satzung vom 30. Juni 2026. Für Markierungen im Text nutzt die Website die inhaltsgleiche Lesefassung."
     },
     "stupa-go": {
       "titel": "Geschäftsordnung des Studierendenparlaments",
@@ -100,7 +108,7 @@
       "titel": "Wahlordnung für die Wahlen zum StuPa",
       "kurz": "Wahlordnung StuPa",
       "gruppe": "Ordnungen der Studierendenschaft",
-      "stand": "Neufassung 7. April 2026",
+      "stand": "Neufassung 7. April 2026 (AM Nr. 9/2026)",
       "datei": "/dokumente/stupa-wahlordnung-2026-04-07.pdf",
       "info": "Wie das Studierendenparlament gewählt wird.",
       "namen": [
