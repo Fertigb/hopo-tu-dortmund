@@ -21,7 +21,7 @@ export default {
       info: "Das Hochschulgesetz des Landes. Es steht über allen Ordnungen der TU und der Studierendenschaft." },
     { id: "go", name: "Grundordnung", typ: "norm", ebene: "recht", spalte: 1, farbe: "a", url: "/ordnungen/grundordnung/",
       info: "Die Verfassung der TU. Sie regelt Senat, Rektorat, Fakultäten und Wahlen." },
-    { id: "wo", name: "Wahlordnung der TU", typ: "norm", ebene: "recht", spalte: 2, farbe: "a", url: "/texte/wahlordnung-tu/",
+    { id: "wo", name: "Wahlordnung der TU", typ: "norm", ebene: "recht", spalte: 2, farbe: "a", url: "/ordnungen/wahlordnung-tu/",
       info: "Regeln für die Wahlen zu Senat, Fakultätsräten und weiteren Gremien der TU." },
     { id: "po", name: "Prüfungs­ordnungen", typ: "norm", ebene: "recht", spalte: 3, farbe: "a", url: "/ordnungen/pruefungsordnung/",
       info: "Eine Satzung je Studiengang. Was in deinem Studium Pflicht sein darf, steht nur hier." },
