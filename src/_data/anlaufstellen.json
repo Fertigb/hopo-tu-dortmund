@@ -225,6 +225,13 @@
       "text": "Fragen zu Studienwahl, Wechsel, Abschluss.",
       "thema": "Beratung"
     },
+    "tu-studienkoordination": {
+      "quelle": "TU",
+      "titel": "Studienkoordination der Fakultäten",
+      "url": "https://www.tu-dortmund.de/studierende/beratung/studienkoordination/",
+      "text": "Koordiniert in jeder Fakultät die Stellen der Lehre. Weiß, wer im Prüfungsausschuss zuständig ist.",
+      "thema": "Studium & Prüfungen"
+    },
     "tu-psych": {
       "quelle": "TU",
       "titel": "Psychologische Studienberatung",

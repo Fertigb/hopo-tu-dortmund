@@ -1,1 +1,1 @@
-{ "layout": "layouts/page.njk", "tags": ["faq"], "typ": "FAQ", "farbe": "s", "stand": "2. Dezember 2026" }
+{ "layout": "layouts/breit.njk", "tags": ["faq"], "typ": "FAQ", "farbe": "s", "doku_start": "hg", "stand": "2. Dezember 2026" }
