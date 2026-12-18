@@ -14,6 +14,24 @@ skripte: ["doku-pdf.js", "doku.js", "texte.js", "unten.js", "netz.js"]
     <h1>{{ title }}</h1>
     <p>{{ intro }}</p>
   </div>
+  {%- if ansicht == "start" %}
+  <section class="start-beratung" aria-labelledby="beratung-titel">
+    <h2 id="beratung-titel">Ich habe ein Problem</h2>
+    <p class="legend">Die Uni hält sich nicht an eine Regel, ein Antrag wird abgelehnt, das Geld reicht nicht? Hier steht, was gilt, an wen du dich wendest und mit welcher Grundlage. Den allgemeinen Weg zeigt <a href="/faq/wenn-die-uni-regeln-bricht/">„Die Uni hält sich nicht an ihre eigenen Regeln“</a>; alle Beratungsstellen stehen im <a href="/wegweiser/">Wegweiser</a>.</p>
+    <div class="beratung-themen">
+    {%- for thema in ["Studium & Prüfungen", "Geld & Semesterbeitrag", "Arbeiten an der TU", "Mitreden in der Studierendenschaft"] %}
+      <div class="beratung-thema">
+        <h3>{{ thema }}</h3>
+        <ul>
+        {%- for p in collections.faq | byTitle %}{% if p.data.kicker and p.data.kicker.split(" · ")[1] == thema %}
+          <li><a href="{{ p.url }}">{{ p.data.title }}</a></li>
+        {%- endif %}{% endfor %}
+        </ul>
+      </div>
+    {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
   {%- if mitRaster %}
   <details class="netz-klapp">
     <summary>Vernetzungsgrafik zeigen</summary>

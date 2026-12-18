@@ -394,3 +394,11 @@ ul.offiziell{list-style:none;padding-left:0}ul.offiziell li{margin:0 0 6px}
 .q-asta,.q-stupa{color:var(--s)}.q-tu{color:var(--a)}.q-studierendenwerk{color:var(--w)}
 .wegweiser h2{margin-top:28px}.wegweiser td a{font-weight:600}
 .besetzung a.bs-n{font-weight:600;color:var(--ink);text-decoration-color:var(--rule)}.besetzung a.bs-n:hover{text-decoration-color:currentColor}
+
+/* Startseite: Einstieg Beratung */
+.start-beratung{border:1px solid var(--line,#e3e3e3);border-top:4px solid var(--s);border-radius:10px;padding:18px 22px 6px;margin:4px 0 28px;background:#fff}
+.start-beratung h2{margin:0 0 6px;font-size:24px;border:0;padding-top:0}
+.beratung-themen{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:4px 28px}
+.beratung-thema h3{font-size:15px;margin:14px 0 6px;color:var(--s)}
+.beratung-thema ul{margin:0 0 10px;padding-left:18px}
+.beratung-thema li{margin:0 0 6px;font-size:15px;line-height:1.35}
