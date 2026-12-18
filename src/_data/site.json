@@ -7,7 +7,8 @@
     { "label": "Gremien", "url": "/gremien/" },
     { "label": "Ordnungen", "url": "/ordnungen/" },
     { "label": "Playbooks", "url": "/playbooks/" },
-    { "label": "FAQ", "url": "/faq/" },
+    { "label": "Beratung", "url": "/faq/" },
+    { "label": "Handbuch", "url": "/handbuch/" },
     { "label": "Glossar", "url": "/glossar/" },
     { "label": "Wegweiser", "url": "/wegweiser/" },
     { "label": "Mitmachen", "url": null }

@@ -139,6 +139,8 @@
   function zeige(box, url, opt) {
     opt = opt || {};
     if (box._hopo && box._hopo.url === url && box.isConnected) {
+      // Dokument lädt noch: Sprung merken und nach dem Laden ausführen (sonst geht der Klick verloren).
+      if (!box._hopo.seiten.length) { box._hopo.ziel = opt; return; }
       springe(box._hopo, opt.seite, opt.stelle, opt.bis);
       return;
     }
@@ -149,7 +151,7 @@
     lade.textContent = "Dokument wird geladen …";
     box.appendChild(lade);
     if (!docs[url]) docs[url] = lib().then(function (pdfjs) { return pdfjs.getDocument(url).promise; });
-    var dies = box._hopo = { url: url, box: box, seiten: [], pdf: docs[url], weg: [] };
+    var dies = box._hopo = { url: url, box: box, seiten: [], pdf: docs[url], weg: [], ziel: opt };
     docs[url].then(function (pdf) {
       return pdf.getPage(1).then(function (p1) {
         if (box._hopo !== dies) return;
@@ -176,7 +178,8 @@
           beob.observe(el);
           weg.observe(el);
         }
-        springe(dies, opt.seite, opt.stelle, opt.bis);
+        var z = dies.ziel || {};
+        springe(dies, z.seite, z.stelle, z.bis);
       });
     }).catch(function () {
       lade.textContent = "Das Dokument konnte nicht geladen werden.";

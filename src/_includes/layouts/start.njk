@@ -14,6 +14,31 @@ skripte: ["doku-pdf.js", "doku.js", "texte.js", "unten.js", "netz.js"]
     <h1>{{ title }}</h1>
     <p>{{ intro }}</p>
   </div>
+  {%- if ansicht == "start" %}
+  <nav class="einstiege" aria-label="Einstieg nach Rolle">
+    <a class="einstieg" href="#beratung-titel"><b>Ich habe ein Problem</b><span>Die Uni hält sich nicht an eine Regel? Was gilt und wer hilft.</span></a>
+    <a class="einstieg" href="/handbuch/stupa/"><b>Ich bin im StuPa</b><span>Handbuch: jeder Tagesordnungspunkt mit Prüffragen und Mehrheit.</span></a>
+    <a class="einstieg" href="/handbuch/asta-hopo/"><b>Ich bin im AStA</b><span>Hochschulpolitik-Referat: Aufgaben, Termine, Übergabe.</span></a>
+    <a class="einstieg" href="/gremien/fachschaftsrat/"><b>Ich bin in einer Fachschaft</b><span>Fachschaftsrat erklärt. Ein eigener Bereich für Fachschaften folgt.</span></a>
+  </nav>
+  <p class="legend">Worum es auf dieser Seite geht und für wen sie gedacht ist: <a href="/ueber/">Über diese Seite</a>.</p>
+  <section class="start-beratung" aria-labelledby="beratung-titel">
+    <h2 id="beratung-titel">Ich habe ein Problem</h2>
+    <p class="legend">Die Uni hält sich nicht an eine Regel, ein Antrag wird abgelehnt, das Geld reicht nicht? Hier steht, was gilt, an wen du dich wendest und mit welcher Grundlage. Den allgemeinen Weg zeigt <a href="/faq/wenn-die-uni-regeln-bricht/">„Die Uni hält sich nicht an ihre eigenen Regeln“</a>; alle Beratungsstellen stehen im <a href="/wegweiser/">Wegweiser</a>.</p>
+    <div class="beratung-themen">
+    {%- for thema in ["Studium & Prüfungen", "Geld & Semesterbeitrag", "Arbeiten an der TU", "Mitreden in der Studierendenschaft"] %}
+      <div class="beratung-thema">
+        <h3>{{ thema }}</h3>
+        <ul>
+        {%- for p in collections.faq | byTitle %}{% if p.data.kicker and p.data.kicker.split(" · ")[1] == thema %}
+          <li><a href="{{ p.url }}">{{ p.data.title }}</a></li>
+        {%- endif %}{% endfor %}
+        </ul>
+      </div>
+    {%- endfor %}
+    </div>
+  </section>
+  {%- endif %}
   {%- if mitRaster %}
   <details class="netz-klapp">
     <summary>Vernetzungsgrafik zeigen</summary>
@@ -32,7 +57,7 @@ skripte: ["doku-pdf.js", "doku.js", "texte.js", "unten.js", "netz.js"]
   {%- elif ansicht == "ordnungen" %}
   <div class="start-raster">
     <h2>Alle Gesetze und Ordnungen im Raster</h2>
-    <p class="legend">Oben steht, was mehr Gewicht hat: Landesgesetze gehen allem vor, die Verfassung einer Ebene (Grundordnung, Satzung) geht ihren Ordnungen vor. Klicke auf ein Feld: Darunter steht die Erklärung, daneben der Text. <a class="chip" style="--c:var(--a)">so</a> = Erklärseite, <a class="chip pdf" style="--c:var(--a)">so</a> = Text mit Gliederung, <span class="chip" style="--c:var(--l)">so</span> = fehlt uns noch.</p>
+    <p class="legend">Oben steht, was mehr Gewicht hat: Landesgesetze gehen allem vor, die Verfassung einer Ebene (Grundordnung, Satzung) geht ihren Ordnungen vor. Klicke auf ein Feld: Darunter steht die Erklärung, daneben der Text. <a class="chip" style="--c:var(--a)">so</a> = Erklärseite, <a class="chip pdf" style="--c:var(--a)">so</a> = Text mit Gliederung, <span class="chip" style="--c:var(--l)">so</span> = Text liegt noch nicht vor.</p>
     {% include "ordnungsraster.njk" %}
   </div>
   {%- endif %}

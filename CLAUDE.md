@@ -1,6 +1,6 @@
 # HoPo-Website: Regeln für Änderungen
 
-Statische Seite mit Eleventy 3 (`src/` → `_site/`), per GitHub Actions gebaut und auf den Branch `gh-pages` gelegt, den GitHub Pages anzeigt. `gh-pages` nie von Hand ändern. Sprache der Inhalte: Deutsch, du-Form, einfache Sätze.
+Statische Seite mit Eleventy 3 (`src/` → `_site/`), per GitHub Actions gebaut und auf den Branch `gh-pages` gelegt, den GitHub Pages anzeigt. `gh-pages` nie von Hand ändern. Sprache der Inhalte: Deutsch, du-Form, einfache Sätze. Ton beratend und informierend: nie „wir“, „uns“ oder „unser“ (also nicht „haben wir gelesen“, sondern „steht in …“ oder „ist hier noch nicht ausgewertet“). Keine Bedienhinweise wie Strg+F; Suchwörter einfach nennen.
 
 ## Seitentypen und Gliederung (aus dem Inhaltskonzept)
 
@@ -11,11 +11,13 @@ Jede Inhaltsseite ist eine `.html`-Datei mit Frontmatter im passenden Ordner. Or
 - **Ordnung** (`src/ordnungen/`): 1. Worum geht es? · 2. Rang und wer sie erlässt · 3. Die wichtigsten Regeln · 4. Wie sie geändert wird · 5. Welche Gremien sie anwenden · 6. Aktuelle Fassung. Wie Gremien im Layout `layouts/breit.njk` (Erklärung links, PDF rechts) mit `doc: <id>`, `doku_start: <id>`, `raster: <Name im Ordnungsraster>`; Abschnitt 6 bindet die Gliederung ein: `{% set glDoc = "<id>" %}{% set glOffen = false %}{% include "gliederung.njk" %}` (Daten: `src/_data/gliederung.json`, automatisch aus den PDFs gezogen).
 - **FAQ** (`src/faq/`): Die Situation · Was gilt · Was du tun kannst · Wer hilft · Passiert das öfter? (Link zum Playbook). Layout breit (Ordner-Default) mit `doku_start: <id>` des meistzitierten Dokuments, sonst öffnen `data-doc`-Links nichts.
 - **Playbook** (`src/playbooks/`): Wo entschieden wird (Raster mit Weg + Route) · Welche Regel im Weg steht · Mehrheiten · Schritte im Semester
+- **Handbuch** (`src/handbuch/`, Layout breit): für Amtsträger*innen, z. B. `/handbuch/stupa/`. Gliederung: Rolle (Rechte und Pflichten) · Ablauf vor/in/nach der Sitzung · Tagesordnungspunkte (je Punkt: Aufgabe · Worauf achten · Mehrheit) · Mehrheiten · Ideen für Anträge (mit Grundlage) · Wie es im Alltag läuft.
 - **Glossar** (`src/glossar/`, Layout breit): Begriffserklärung mit `namen:`, damit der Begriff überall anklickbar wird (z. B. `Statusgruppe`).
 - Geplant: Mitmachen (Hochschulgruppen). Menüpunkte in `src/_data/site.json` haben dann eine URL.
 
 - **Texte** (`src/texte/texte.njk`): Für jedes Dokument mit `datei` in `src/_data/dokumente.json` entsteht automatisch `/texte/<id>/` mit dem PDF eingebettet (Link zum Original nur klein). Das Ordnungs-Raster verlinkt dorthin, solange es keine Erklärseite gibt. Sprung zu einer Seite: `/texte/satzung/#seite=9`. Gibt es eine Ordnungsseite mit `doc: <id>`, verweist die Textseite darauf.
 - **Startseite und Reiter** (`layouts/start.njk`, Feld `ansicht`): Start, Gremien, Ordnungen und Playbooks sind dieselbe Seite. Gremien/Ordnungen: Grafik eingeklappt, Raster offen; Playbooks: scrollt zu `#playbooks`. Ein Klick auf Grafikfeld oder Rasterchip lädt die Seite darunter (`src/assets/unten.js`, URL `?zeige=`); zweiter Klick auf dasselbe Feld hebt die Markierung auf. Links mit `data-merken` (z. B. „Ganze Seite öffnen“) merken die Stelle; auf der Zielseite erscheint „← Zurück zu …“.
+- **Beratung auf der Startseite:** Der Kasten „Ich habe ein Problem“ (`layouts/start.njk`, nur Ansicht `start`) listet alle FAQs nach Thema; das Thema ist der zweite Teil von `kicker` (`FAQ · <Thema>`). Gültige Themen: Studium & Prüfungen, Geld & Semesterbeitrag, Arbeiten an der TU, Mitreden in der Studierendenschaft. Der Menüpunkt zu `/faq/` heißt „Beratung“.
 - **Gremium, Abschnitt 5** enthält immer zusätzlich `<h3>Wie es im Alltag läuft</h3>` (mit `<p class="note">Aus der Praxis, keine Vorschrift.</p>`) und `<h3>Wenn du drin sitzt: worauf achten</h3>`: ein realistisches Bild von Routine und echtem Spielraum, tauglich für eine öffentliche Seite. Rechtsaussagen darin trotzdem mit Paragraf.
 
 Faustregel: FAQ = Einzelne*r setzt eine bestehende Regel durch. Playbook = Gruppe ändert eine Regel. Jede FAQ verlinkt ihr Playbook über die gemeinsame Ordnung.

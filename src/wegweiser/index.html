@@ -5,18 +5,18 @@ summary: "Die wichtigsten offiziellen Seiten von TU Dortmund, AStA, StuPa und St
 eleventyExcludeFromCollections: true
 ---
 <section class="wrap wegweiser">
-  <div class="hero"><h1>Wegweiser</h1><p>Hier erklären wir Regeln und Gremien. Anträge, Sprechzeiten und Formulare findest du bei den Stellen selbst. Diese Liste führt dich direkt hin, sortiert nach deinem Anliegen.</p></div>
-  <p class="legend">Alle Links haben wir am {{ anlaufstellen.gelesen }} geprüft. Zeiten und Zuständigkeiten ändern sich; im Zweifel gilt die verlinkte Seite. Legende: <span class="q q-tu">TU</span> TU Dortmund, <span class="q q-asta">AStA</span> AStA, <span class="q q-stupa">StuPa</span> Studierendenparlament, <span class="q q-studierendenwerk">Studierendenwerk</span> Studierendenwerk Dortmund.</p>
+  <div class="hero"><h1>Wegweiser</h1><p>Diese Seite erklärt Regeln und Gremien. Anträge, Sprechzeiten und Formulare findest du bei den Stellen selbst. Diese Liste führt dich direkt hin, sortiert nach deinem Anliegen.</p></div>
+  <p class="legend">Alle Links geprüft am {{ anlaufstellen.gelesen }}. Zeiten und Zuständigkeiten ändern sich; im Zweifel gilt die verlinkte Seite. Legende: <span class="q q-tu">TU</span> TU Dortmund, <span class="q q-asta">AStA</span> AStA, <span class="q q-stupa">StuPa</span> Studierendenparlament, <span class="q q-studierendenwerk">Studierendenwerk</span> Studierendenwerk Dortmund.</p>
   {%- for thema in ["Geld", "Studium & Prüfungen", "Beratung", "Mitreden", "Vertretung", "Hochschule"] %}
   <h2>{{ thema }}</h2>
   <table class="stack">
-    <thead><tr><th>Stelle</th><th>Wofür</th><th>Erklärt bei uns</th></tr></thead>
+    <thead><tr><th>Stelle</th><th>Wofür</th><th>Erklärt auf dieser Seite</th></tr></thead>
     <tbody>
     {%- for id, o in anlaufstellen.stellen %}{% if o.thema == thema %}
       <tr>
         <td data-l="Stelle"><span class="q q-{{ o.quelle | slugify }}">{{ o.quelle }}</span> <a href="{{ o.url }}" rel="noopener">{{ o.titel }}</a></td>
         <td data-l="Wofür">{{ o.text }}</td>
-        <td data-l="Bei uns">{% set n = 0 %}{% for p in collections.all %}{% if p.data.offiziell and (id in p.data.offiziell) %}{% if n > 0 %}, {% endif %}<a href="{{ p.url }}">{{ p.data.title }}</a>{% set n = n + 1 %}{% endif %}{% endfor %}</td>
+        <td data-l="Erklärt hier">{% set n = 0 %}{% for p in collections.all %}{% if p.data.offiziell and (id in p.data.offiziell) %}{% if n > 0 %}, {% endif %}<a href="{{ p.url }}">{{ p.data.title }}</a>{% set n = n + 1 %}{% endif %}{% endfor %}</td>
       </tr>
     {%- endif %}{% endfor %}
     </tbody>
