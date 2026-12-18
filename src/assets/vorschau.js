@@ -112,8 +112,8 @@
       var id = text.dataset.textId;
       if (window.HoPoDoku && id) teile += '<p><button type="button" class="vs-doku" data-vs-doc="' + esc(id) + '">Text daneben lesen</button></p>';
     } else {
-      var kompakt = abschnitt(doc, "Kompakt") || abschnitt(doc, "Worum geht es");
-      if (kompakt) teile += '<p class="vs-h">Kompakt</p><div class="vs-text">' + kompakt + "</div>";
+      var kompakt = abschnitt(doc, "Kompakt") || abschnitt(doc, "Worum geht es") || abschnitt(doc, "Kurz gesagt") || abschnitt(doc, "Die Situation");
+      if (kompakt) teile += '<p class="vs-h">Kurz</p><div class="vs-text">' + kompakt + "</div>";
     }
     inhalt.innerHTML = teile;
     box.setAttribute("style", farbe || "");
@@ -126,7 +126,7 @@
     quelle = a || null;
     if (quelle) quelle.classList.add("vs-an");
     offenUrl = url;
-    gross.href = url;
+    gross.href = url + (a && a.hash ? a.hash : "");
     box.hidden = false;
     inhalt.scrollTop = 0;
     if (cache[url]) { zeigeHtml(url, cache[url]); return; }
@@ -141,8 +141,8 @@
     if (b && window.HoPoDoku) { window.HoPoDoku.oeffne(b.dataset.vsDoc); schliesse(); }
   });
 
-  // Welche Links bekommen eine Vorschau? Gremien, Ordnungen und Texte, aber nur im Lesetext.
-  var ZIEL = new RegExp("^" + base.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(gremien|ordnungen|texte)/[^/]+/$");
+  // Welche Links bekommen eine Vorschau? Alle Inhaltsseiten (Gremien, Ordnungen, Texte, Glossar, Handbuch, FAQ, Playbooks), aber nur im Lesetext.
+  var ZIEL = new RegExp("^" + base.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(gremien|ordnungen|texte|glossar|handbuch|faq|playbooks)/[^/]+/$");
   document.addEventListener("click", function (e) {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     var a = e.target.closest && e.target.closest("a[href]");
@@ -159,7 +159,11 @@
   function lies(k) { try { return JSON.parse(sessionStorage.getItem(k) || "null"); } catch (e) { return null; } }
   function schreib(k, v) { try { if (v) sessionStorage.setItem(k, JSON.stringify(v)); else sessionStorage.removeItem(k); } catch (e) {} }
   document.addEventListener("click", function (e) {
-    var a = e.target.closest && e.target.closest("a[data-merken]");
+    var a = e.target.closest && e.target.closest("a[href]");
+    if (a && !a.hasAttribute("data-merken")) {
+      // Auch normale Links im Lesetext auf andere Seiten merken die Stelle.
+      if (a.hasAttribute("data-doc") || a.origin !== location.origin || a.pathname === location.pathname || !a.closest(BEREICH + ", .eckdaten, .page > aside, .vs-inhalt, .seite-unten, .start, .handbuch, main")) a = null;
+    }
     if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || a.target === "_blank") return;
     var titel = (document.querySelector("h1") || {}).textContent || document.title;
     var unten = document.querySelector("#seite-unten:not([hidden]) h1");
