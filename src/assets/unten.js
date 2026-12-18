@@ -40,6 +40,7 @@
         if (unten.dataset.key !== o.key) return;
         var doc = new DOMParser().parseFromString(html, "text/html");
         var teile = doc.querySelectorAll(".breit-kopf, .breit-text, main > section.page, .text-seite");
+        if (!teile.length) teile = doc.querySelectorAll("main > section.wrap"); // Übersichtsseiten wie /faq/
         ziel.innerHTML = "";
         var breit = doc.querySelector(".breit[style]");
         if (breit) ziel.setAttribute("style", breit.getAttribute("style"));
@@ -70,6 +71,19 @@
     a.classList.add("sel");
   });
 
+  // Einstiege nach Rolle (Startseite): Seite ebenfalls darunter zeigen.
+  document.addEventListener("click", function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest("a.einstieg[href]");
+    if (!a) return;
+    e.preventDefault();
+    var war = a.classList.contains("sel");
+    document.querySelectorAll("a.einstieg.sel").forEach(function (x) { x.classList.remove("sel"); });
+    if (war && !unten.hidden) { unten.querySelector(".unten-zu").click(); return; }
+    a.classList.add("sel");
+    zeige({ key: "e:" + a.pathname, url: a.pathname, kicker: a.querySelector("b").textContent, farbe: "s", zu: function () { a.classList.remove("sel"); } });
+  });
+
   // Aufruf mit ?zeige=r:/pfad/ (aus dem Raster) direkt wiederherstellen; Grafik-Felder macht netz.js.
   var m = /[?&]zeige=([^&#]+)/.exec(location.search);
   if (m) {
@@ -78,6 +92,12 @@
       window.addEventListener("DOMContentLoaded", function () {
         var a = [].find.call(document.querySelectorAll(".start-raster a.chip[href]"), function (x) { return "r:" + x.pathname === key; });
         if (a) { a.classList.add("sel"); zeige({ key: key, url: a.pathname, kicker: "Im Raster ausgewählt", still: true }); }
+      });
+    }
+    if (key.indexOf("e:") === 0) {
+      window.addEventListener("DOMContentLoaded", function () {
+        var a = [].find.call(document.querySelectorAll("a.einstieg[href]"), function (x) { return "e:" + x.pathname === key; });
+        if (a) { a.classList.add("sel"); zeige({ key: key, url: a.pathname, kicker: a.querySelector("b").textContent, farbe: "s", still: true, zu: function () { a.classList.remove("sel"); } }); }
       });
     }
   }
