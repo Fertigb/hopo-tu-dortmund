@@ -1,6 +1,6 @@
 # HoPo-Website: Regeln für Änderungen
 
-Statische Seite mit Eleventy 3 (`src/` → `_site/`), per GitHub Actions gebaut und auf den Branch `gh-pages` gelegt, den GitHub Pages anzeigt. `gh-pages` nie von Hand ändern. Sprache der Inhalte: Deutsch, du-Form, einfache Sätze.
+Statische Seite mit Eleventy 3 (`src/` → `_site/`), per GitHub Actions gebaut und auf den Branch `gh-pages` gelegt, den GitHub Pages anzeigt. `gh-pages` nie von Hand ändern. Sprache der Inhalte: Deutsch, du-Form, einfache Sätze. Ton beratend und informierend: nie „wir“, „uns“ oder „unser“ (also nicht „haben wir gelesen“, sondern „steht in …“ oder „ist hier noch nicht ausgewertet“). Keine Bedienhinweise wie Strg+F; Suchwörter einfach nennen.
 
 ## Seitentypen und Gliederung (aus dem Inhaltskonzept)
 
@@ -11,6 +11,7 @@ Jede Inhaltsseite ist eine `.html`-Datei mit Frontmatter im passenden Ordner. Or
 - **Ordnung** (`src/ordnungen/`): 1. Worum geht es? · 2. Rang und wer sie erlässt · 3. Die wichtigsten Regeln · 4. Wie sie geändert wird · 5. Welche Gremien sie anwenden · 6. Aktuelle Fassung. Wie Gremien im Layout `layouts/breit.njk` (Erklärung links, PDF rechts) mit `doc: <id>`, `doku_start: <id>`, `raster: <Name im Ordnungsraster>`; Abschnitt 6 bindet die Gliederung ein: `{% set glDoc = "<id>" %}{% set glOffen = false %}{% include "gliederung.njk" %}` (Daten: `src/_data/gliederung.json`, automatisch aus den PDFs gezogen).
 - **FAQ** (`src/faq/`): Die Situation · Was gilt · Was du tun kannst · Wer hilft · Passiert das öfter? (Link zum Playbook). Layout breit (Ordner-Default) mit `doku_start: <id>` des meistzitierten Dokuments, sonst öffnen `data-doc`-Links nichts.
 - **Playbook** (`src/playbooks/`): Wo entschieden wird (Raster mit Weg + Route) · Welche Regel im Weg steht · Mehrheiten · Schritte im Semester
+- **Handbuch** (`src/handbuch/`, Layout breit): für Amtsträger*innen, z. B. `/handbuch/stupa/`. Gliederung: Rolle (Rechte und Pflichten) · Ablauf vor/in/nach der Sitzung · Tagesordnungspunkte (je Punkt: Aufgabe · Worauf achten · Mehrheit) · Mehrheiten · Ideen für Anträge (mit Grundlage) · Wie es im Alltag läuft.
 - **Glossar** (`src/glossar/`, Layout breit): Begriffserklärung mit `namen:`, damit der Begriff überall anklickbar wird (z. B. `Statusgruppe`).
 - Geplant: Mitmachen (Hochschulgruppen). Menüpunkte in `src/_data/site.json` haben dann eine URL.
 

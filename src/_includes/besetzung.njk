@@ -13,6 +13,6 @@
   </div>
   {%- endfor %}
   {% if bs.hinweis %}<p class="bs-h">{{ bs.hinweis | safe }}</p>{% endif %}
-  <p class="bs-q">Quelle: {% for q in bs.quellen %}<a href="{{ q.url }}" rel="noopener">{{ q.text }}</a>{% if not loop.last %}, {% endif %}{% endfor %}. Wir übernehmen nur Namen, die dort öffentlich stehen. Ändert sich etwas, gilt die Quelle.</p>
+  <p class="bs-q">Quelle: {% for q in bs.quellen %}<a href="{{ q.url }}" rel="noopener">{{ q.text }}</a>{% if not loop.last %}, {% endif %}{% endfor %}. Hier stehen nur Namen, die dort öffentlich genannt sind. Ändert sich etwas, gilt die Quelle.</p>
 </section>
 {%- endif %}

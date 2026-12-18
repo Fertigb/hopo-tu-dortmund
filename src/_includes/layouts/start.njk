@@ -32,7 +32,7 @@ skripte: ["doku-pdf.js", "doku.js", "texte.js", "unten.js", "netz.js"]
   {%- elif ansicht == "ordnungen" %}
   <div class="start-raster">
     <h2>Alle Gesetze und Ordnungen im Raster</h2>
-    <p class="legend">Oben steht, was mehr Gewicht hat: Landesgesetze gehen allem vor, die Verfassung einer Ebene (Grundordnung, Satzung) geht ihren Ordnungen vor. Klicke auf ein Feld: Darunter steht die Erklärung, daneben der Text. <a class="chip" style="--c:var(--a)">so</a> = Erklärseite, <a class="chip pdf" style="--c:var(--a)">so</a> = Text mit Gliederung, <span class="chip" style="--c:var(--l)">so</span> = fehlt uns noch.</p>
+    <p class="legend">Oben steht, was mehr Gewicht hat: Landesgesetze gehen allem vor, die Verfassung einer Ebene (Grundordnung, Satzung) geht ihren Ordnungen vor. Klicke auf ein Feld: Darunter steht die Erklärung, daneben der Text. <a class="chip" style="--c:var(--a)">so</a> = Erklärseite, <a class="chip pdf" style="--c:var(--a)">so</a> = Text mit Gliederung, <span class="chip" style="--c:var(--l)">so</span> = Text liegt noch nicht vor.</p>
     {% include "ordnungsraster.njk" %}
   </div>
   {%- endif %}
